@@ -21,7 +21,7 @@ from src.stats import paired_cluster_ci_diff
 
 V12 = ROOT / "outputs_v12"
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
-MTOP_SCORES = Path(r"E:\mtop_outputs")
+MTOP_SCORES = ROOT / "outputs" / "mtop_outputs"  # unpack scores_mtop.zip here (see README)
 MTOP_DATA = ROOT / "data" / "mtop" / "mtop"
 CACHE_M = V12 / "topk_cache_massive.npz"
 CACHE_T = V12 / "topk_cache_mtop.npz"
