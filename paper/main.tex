@@ -23,19 +23,19 @@
 \maketitle
 
 \begin{abstract}
-Retrieval-augmented systems are often evaluated with gold-included (oracle) candidate sets, in which the correct answer is guaranteed to appear among the $k$ candidates. In an audit of 40 recent retrieval-augmented papers, 31 report such diagnostics (16 as labeled upper bounds, 15 alongside retriever comparisons), but none was confirmed to use them as the sole selection criterion. We therefore stress-test this measurement protocol: when these shortlists are used for retriever selection, gold-forced accuracy can rank retrievers backwards: a retriever with poor cross-lingual coverage leaves semantically weak distractors in the shortlist, inflating gold-forced accuracy while end-to-end accuracy collapses. Across two intent-classification datasets, three classifier architectures and 13 target locales, the retriever preferred by gold-forced accuracy loses 21--65 percentage points end-to-end at $k{=}4$, confirmed by a one-shot test and a held-out seed replication. A controlled distractor-difficulty intervention, direct measurement on uncovered queries and a natural-candidate swap isolate the mechanism. The effect is governed by coverage asymmetry: it is small (1--2 points in our pools, replicated out-of-sample on MTOP) among retrievers with comparable coverage, and selection regret in a realistic six-retriever pool grows with coverage spread (robust to leave-one-retriever-out), reaching 15--33 points when a low-coverage retriever enters. The inversion is not task-specific: on open-domain question answering (WiTQA, five public retriever runs, a fixed Flan-T5 reader) gold-forced scoring again reverses the natural retriever ranking and anti-correlates with coverage. A coverage-weighted diagnostic restores the correct ranking at $k{\le}4$ but not at $k{=}8$. Retriever selection should report coverage and end-to-end accuracy alongside gold-forced scores.
+Retrieval-augmented systems are often evaluated with gold-included (oracle) candidate sets, in which the correct answer is guaranteed to appear among the $k$ candidates. In an audit of 40 recent retrieval-augmented papers, 31 report such diagnostics (16 as labeled upper bounds, 15 alongside retriever comparisons), but none was confirmed to use them as the sole selection criterion. We therefore stress-test this measurement protocol: when these shortlists are used for retriever selection, gold-forced accuracy can rank retrievers backwards: a retriever with poor cross-lingual coverage leaves semantically weak distractors in the shortlist, inflating gold-forced accuracy while end-to-end accuracy collapses. Across two intent-classification datasets, three classifier architectures and 13 target locales, the retriever preferred by gold-forced accuracy loses 21--65 percentage points end-to-end at $k{=}4$, confirmed by a one-shot test and a held-out seed replication. A controlled distractor-difficulty intervention, direct measurement on uncovered queries and a natural-candidate swap isolate the mechanism. The effect is governed by coverage asymmetry: it is small (1--2 points in our pools, replicated out-of-sample on MTOP) among retrievers with comparable coverage, and selection regret in a realistic six-retriever pool grows with coverage spread (robust to leave-one-retriever-out), reaching 15--33 points when a low-coverage retriever enters. The inversion is not task-specific: on open-domain question answering (WiTQA, five public retriever runs, two Flan-T5 readers) an oracle+retrieved-context protocol again reverses the natural retriever ranking, with costly selection errors of 10--16 points and oracle scores anti-correlating with coverage. A coverage-weighted diagnostic restores the correct ranking at $k{\le}4$ but not at $k{=}8$. Retriever selection should report coverage and end-to-end accuracy alongside gold-forced scores.
 \end{abstract}
 
 \section{Introduction}
 
-Task-oriented dialogue systems increasingly classify user intent with a retrieval-augmented pipeline: a dense retriever shortlists $k$ candidate intents from a large label inventory, and a classifier selects among the candidates \citep{zhang-etal-2025-reic,hu-etal-2022-icdst}. A common diagnostic for such pipelines is the gold-included (oracle) candidate set, in which the correct intent is guaranteed to appear among the $k$ candidates. The diagnostic is common: in a targeted audit of 40 recent retrieval-augmented papers, 16 report gold-included upper bounds and 15 compare retrievers alongside an oracle row (Appendix~\ref{app:audit}). These sets are usually presented as ceilings, and no audited paper was confirmed to select retrievers by gold-included scores alone. Our contribution is therefore a stress test of the measurement protocol: the same gold-included shortlists are what a practitioner obtains when they force the gold label into the candidate set to compare retrievers or choose top-$k$, and we quantify what that protocol choice does to the resulting ranking.
-
-\begin{figure}[t]
+\begin{figure}[!t]
 \centering
 \includegraphics[width=\columnwidth]{figures/fig0_teaser.pdf}
 \caption{Overview. (a) Gold forcing removes coverage from the measurement: a weak-coverage retriever leaves weak distractors in the shortlist and scores high gold-forced accuracy $F$ while end-to-end accuracy $E$ collapses; a strong retriever shows the opposite pattern (MASSIVE low-resource locales, $k{=}4$, test, seeds 42--46). (b) Selection regret in a realistic six-retriever pool grows with coverage spread; among comparable-coverage retrievers it stays at 1--2 pp.}
 \label{fig:teaser}
 \end{figure}
+
+Task-oriented dialogue systems increasingly classify user intent with a retrieval-augmented pipeline: a dense retriever shortlists $k$ candidate intents from a large label inventory, and a classifier selects among the candidates \citep{zhang-etal-2025-reic,hu-etal-2022-icdst}. A common diagnostic for such pipelines is the gold-included (oracle) candidate set, in which the correct intent is guaranteed to appear among the $k$ candidates. The diagnostic is common: in a targeted audit of 40 recent retrieval-augmented papers, 16 report gold-included upper bounds and 15 compare retrievers alongside an oracle row (Appendix~\ref{app:audit}). These sets are usually presented as ceilings, and no audited paper was confirmed to select retrievers by gold-included scores alone. Our contribution is therefore a stress test of the measurement protocol: the same gold-included shortlists are what a practitioner obtains when they force the gold label into the candidate set to compare retrievers or choose top-$k$, and we quantify what that protocol choice does to the resulting ranking.
 
 We show that gold-forced accuracy can rank retrievers backwards. Consider a retriever with poor cross-lingual coverage. It frequently fails to retrieve the gold intent; on the queries where it does, the remaining $k{-}1$ candidates tend to be semantically distant, weak distractors, and the classifier picks gold easily. Gold-forced accuracy is therefore high. A strong retriever covers gold far more often but fills the shortlist with hard negatives that genuinely confuse the classifier, so its gold-forced accuracy is lower even though its end-to-end accuracy is far higher. Selection by gold-forced accuracy then prefers the retriever that fails in deployment.
 
@@ -44,7 +44,7 @@ The effect is large. On MASSIVE \citep{fitzgerald-etal-2023-massive} low-resourc
 The mismatch is governed by coverage asymmetry. Rebuilding the index in the target language removes most of the effect; restricting the comparison to retrievers with comparable coverage reduces it to 1--2 points; and in a realistic pool of six multilingual retrievers, selection regret grows with the pool's coverage spread. A controlled intervention that varies distractor difficulty while holding candidate construction fixed, together with a natural-candidate swap at fixed coverage, confirms the weak-distractor mechanism directly. Figure~\ref{fig:teaser} summarizes the phenomenon and its boundary.
 
 Our contributions are three.
-(1) \textbf{Formalize.} The gold-forced inversion and an exact account $F=E+U$, $U=(1-C)F_{unc}$, with a selection-inversion condition verified on all 112 retriever pairs (\S\ref{sec:phenomenon}, \S\ref{sec:mechanism}).
+(1) \textbf{Formalize.} The gold-forced inversion and an exact account $F=E+U$, $U=(1-C)F_{unc}$, with a selection-inversion condition that holds by construction and is numerically verified on all 112 retriever pairs (\S\ref{sec:phenomenon}, \S\ref{sec:mechanism}).
 (2) \textbf{Explain.} The weak-distractor mechanism, validated by distractor-strength measurement, a 3-architecture $\times$ 3-seed $\times$ 5-level intervention, a fixed-coverage natural swap, and $k$/coverage dose-responses across two datasets, three classifiers and 13 locales (\S\ref{sec:mechanism}--\S\ref{sec:generalization}).
 (3) \textbf{Delimit and audit.} The coverage-asymmetry boundary (native-index controls, comparable-coverage subsets, realistic-pool regret), a cross-task replication on open-domain QA, and an L0--L3 audit of 40 papers showing gold-included diagnostics are common but almost always labeled ceilings (\S\ref{sec:boundary}--\S\ref{sec:qa}, \S\ref{sec:related}).
 
@@ -178,7 +178,7 @@ xlmr\_pairwise & 39.12 & 37.58 & 43.17 \\
 \label{tab:causal-seeds}
 \end{table}
 
-The weaker classifier starts lower and ends lower (Figure~\ref{fig:causal}), consistent with the architecture gradient in \S\ref{sec:generalization}. Because the construction rule is held fixed, the only varying factor is distractor similarity; together with the natural-candidate swap above, the monotone response provides controlled causal evidence that distractor difficulty, rather than candidate-set size or position, drives the gold-forced gap. The decomposition also yields an exact selection-inversion condition: with $U=(1-C)F_{unc}$, $F_i-F_j=(E_i-E_j)+(U_i-U_j)$, so when $E_j>E_i$ the gold-forced protocol prefers $i$ iff $U_i-U_j>E_j-E_i$; it holds in 112/112 retriever pairs (85--89 inversions per seed; Appendix~\ref{app:invert}).
+The weaker classifier starts lower and ends lower (Figure~\ref{fig:causal}), consistent with the architecture gradient in \S\ref{sec:generalization}. Because the construction rule is held fixed, the only varying factor is distractor similarity; together with the natural-candidate swap above, the monotone response provides controlled causal evidence that distractor difficulty, rather than candidate-set size or position, drives the gold-forced gap. The decomposition also yields an exact selection-inversion condition: with $U=(1-C)F_{unc}$, $F_i-F_j=(E_i-E_j)+(U_i-U_j)$, so when $E_j>E_i$ the gold-forced protocol prefers $i$ iff $U_i-U_j>E_j-E_i$. This condition holds by construction (it is an algebraic consequence of $F=E+U$) and is numerically verified on all 112 pairs; the empirical content is that 85--89 of the 112 pairs actually invert per seed (Appendix~\ref{app:invert}).
 
 \begin{figure}[t]
 \centering
@@ -264,23 +264,25 @@ The inversion is governed by coverage asymmetry. Four controls establish the bou
 \subsection{Cross-task replication on question answering}
 \label{sec:qa}
 
-To test whether the inversion is specific to intent classification, we replicate it on open-domain QA using the public WiTQA benchmark and retriever runs of \citet{maekawa-etal-2024-retrieval}. We fix a Flan-T5-small reader and score five retrievers' public top-1 passages on a 5{,}000-query sample (seed 20261128): $E$ is exact-match on the natural top-1 passage, $F$ on the gold support passage with the retriever's top-1 as distractor, and $C$ is gold-answer coverage of the top-1. Table~\ref{tab:qa} shows the same signature: the natural ranking (GTR-xl first) is reversed under gold forcing (Contriever first), with 2/10 retriever pairs inverted. The headline pair Contriever vs.\ GTR-xl is near-tied naturally ($\Delta E=-0.14$ pp) but separates by 17.1 pp under gold forcing. Crucially $F$ anti-correlates with coverage: Contriever has the lowest coverage (55.6\%) yet the highest $F$ (53.3), while BGE-large has the highest coverage (76.8\%) yet the lowest $F$ (34.7). Gold-forced scoring thus rewards the quality of the top-1 passage as reader context, not retrieval quality, exactly as in intent classification.
+The inversion is not specific to intent classification. We replicate it on open-domain QA with the public WiTQA benchmark and retriever runs of \citet{maekawa-etal-2024-retrieval}. Because the public runs are top-one, this is an \emph{oracle+retrieved-context} protocol, distinct from the intent top-$k$ gold-forced protocol of \S\ref{sec:background}: the natural context is the retriever's top-1 passage, and the oracle context prepends the gold supporting passage (dropped when it duplicates the top-1). We fix a Flan-T5 reader and score $E{=}\mathrm{EM}$(natural) and $F{=}\mathrm{EM}$(oracle+retrieved) on 5{,}000 queries (seed 20261128), reporting two coverages: $C_{\mathrm{ans}}$ (gold answer string in the top-1) and $C_{\mathrm{supp}}$ (gold support text contained in the top-1). The prompt and context order are in Appendix~\ref{app:qa}.
+
+Table~\ref{tab:qa} (Flan-T5-base) shows the same signature as intent classification: the natural winner BGE-large ($E{=}71.8$, highest coverage $C_{\mathrm{supp}}{=}38.1$) is ranked only second under oracle forcing, while Contriever---the \emph{lowest}-coverage retriever ($C_{\mathrm{supp}}{=}23.3$)---is ranked first ($F{=}79.0$). Selecting by $F$ thus prefers Contriever over BGE-large at a deployment cost of 15.7 pp (95\% CI $[14.4, 17.0]$); 3 of 10 retriever pairs invert with regret CIs excluding 1 pp (Appendix~\ref{app:qa}, Table~\ref{tab:qa-pairs}). A second reader (Flan-T5-small) replicates the effect (Contriever-over-BGE regret 14.4 pp $[13.1, 15.7]$), so the costly inversion is not reader-specific. As in intent classification, $F$ anti-correlates with coverage: the retriever leaving the weakest retrieved context is rewarded by oracle forcing. We do not claim the intent $F=E+U$ decomposition transfers verbatim---the QA oracle injects a support passage, not a candidate label---so this is a replication of the coverage-asymmetry mechanism under its own protocol, not of the identical estimator.
 
 \begin{table}[t]
 \centering
 \small
-\begin{tabular}{lccc}
+\begin{tabular}{lcccc}
 \toprule
-Retriever & $E$ & $F$ & $C$ \\
+Retriever & $E$ & $F$ & $C_{\mathrm{ans}}$ & $C_{\mathrm{supp}}$ \\
 \midrule
-BM25 & 27.78 & 29.20 & 58.30 \\
-Contriever & 39.46 & \textbf{53.34} & 55.64 \\
-BGE-large & 39.04 & 34.72 & \textbf{76.80} \\
-GTR-large & 38.98 & 36.08 & 69.66 \\
-GTR-xl & \textbf{39.60} & 36.24 & 73.08 \\
+BM25 & 55.8 & 68.6 & 70.7 & 24.3 \\
+Contriever & 56.1 & \textbf{79.0} & 65.1 & 23.3 \\
+BGE-large & \textbf{71.8} & 76.9 & \textbf{86.2} & \textbf{38.1} \\
+GTR-large & 66.0 & 74.8 & 80.1 & 31.4 \\
+GTR-xl & 67.9 & 74.6 & 82.8 & 33.7 \\
 \bottomrule
 \end{tabular}
-\caption{WiTQA top-1 replication (Flan-T5-small reader, $n{=}5{,}000$, EM \%). Natural $E$ ranking: GTR-xl $>$ Contriever $>$ BGE-large $>$ GTR-large $>$ BM25; gold-forced $F$ ranking: Contriever $>$ GTR-xl $>$ GTR-large $>$ BGE-large $>$ BM25. $F$ anti-correlates with coverage $C$.}
+\caption{WiTQA oracle+retrieved-context protocol (Flan-T5-base, $n{=}5{,}000$, EM \%). Natural $E$ winner BGE-large (highest coverage); oracle $F$ winner Contriever (lowest coverage). Flan-T5-small replicates the costly inversion (regret 14.4 pp).}
 \label{tab:qa}
 \end{table}
 
@@ -312,7 +314,7 @@ Gold-forced rankings misrank retrievers when coverage asymmetry is large (21--65
 
 \section*{Limitations}
 
-The mismatch is a boundary phenomenon, strongest in low-resource cross-lingual transfer with an English index. In high-resource locales it attenuates (still ${\approx}25$ pp at $k{=}4$ when coverage gaps remain) and it narrows as $k$ grows; effects at $k{=}8$ are point estimates without separate CIs. The classifier-competence evidence consists of one weak zero-shot generative LLM (a single model and setting) together with the trained-architecture gradient; a broader sweep of generative LLMs is left to future work. The literature audit is a targeted sample ($n{=}40$, 31 classifiable) and found no confirmed case of gold-included candidates used for selection (category b in Appendix~\ref{app:audit}); the paper therefore stress-tests a prospective selection risk rather than documenting its prevalence. Model weights were obtained through a mirror with revisions distinct from upstream commits, as disclosed in \S\ref{sec:setup}.
+The mismatch is a boundary phenomenon, strongest in low-resource cross-lingual transfer with an English index. In high-resource locales it attenuates (still ${\approx}25$ pp at $k{=}4$ when coverage gaps remain) and it narrows as $k$ grows; effects at $k{=}8$ are point estimates without separate CIs. The classifier-competence evidence consists of one weak zero-shot generative LLM (a single model and setting) together with the trained-architecture gradient; a broader sweep of generative LLMs is left to future work. The literature audit is a targeted sample ($n{=}40$, 31 classifiable) and found no confirmed case of gold-included candidates used for selection (category b in Appendix~\ref{app:audit}); the paper therefore stress-tests a prospective selection risk rather than documenting its prevalence. The cross-task QA evidence is a single benchmark (WiTQA) under a top-1 oracle+retrieved-context protocol that differs from the intent top-$k$ gold-forced protocol, with two Flan-T5 readers and one 5{,}000-query sample; it replicates the coverage-asymmetry mechanism and costly inversions but does not establish the identical $F=E+U$ estimator outside intent classification. Model weights were obtained through a mirror with revisions distinct from upstream commits, as disclosed in \S\ref{sec:setup}.
 
 \bibliography{references}
 
@@ -325,7 +327,7 @@ For each paper that compares retrievers/rerankers or reports retrieval-augmented
 (a) gold-included/oracle reported only as a labeled upper bound;
 (b) gold-included candidates used to compare or select retrievers/rerankers or top-$k$, without an oracle label;
 (c) both a retriever comparison and an oracle upper-bound row.
-Papers whose inference candidates are natural (no gold forcing) are excluded. Classification is snippet-level. Counts over $n{=}40$ audited papers (31 classifiable): (a)${=}16$, (c)${=}15$, (b)${=}0$ confirmed; 9 excluded.
+Papers whose inference candidates are natural (no gold forcing) are excluded. The a/b/c counts are snippet-level; the comparison-plus-oracle (c) cases were additionally upgraded to a full-text L0--L3 selection-protocol audit (below). Counts over $n{=}40$ audited papers (31 classifiable): (a)${=}16$, (c)${=}15$, (b)${=}0$ confirmed; 9 excluded.
 
 \begin{table*}[t]
 \centering
@@ -380,6 +382,25 @@ Papers whose inference candidates are natural (no gold forcing) are excluded. Cl
 \label{tab:audit}
 \end{table*}
 
+\paragraph{Full-text L0--L3 selection-protocol audit.} To move beyond snippet classification, we read the full text of the comparison-plus-oracle cases and assign a selection-protocol level: L0, oracle reported only as a separated ceiling; L1, retriever comparison and an oracle row coexist but no joint conclusion uses the oracle; L2, gold-included results enter a cross-cutting argument (bias gap, correlation, bottleneck claim), not merely a ceiling; L3, authors explicitly select a retriever or top-$k$ by gold-included scores. Table~\ref{tab:fulltext} lists the four confirmed L2 cases with verbatim evidence. We find L2${=}4$, L3${=}0$ (the remaining cases are L1, two full-text confirmed and nine provisional from snippets). No audited paper selects a retriever by gold-included scores alone, so our claim remains a prospective stress test; but the L2 cases show gold-included results already entering cross-cutting arguments, one relabeling away from a selection rule.
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabularx}{\textwidth}{l l X}
+\toprule
+Paper & Level & Full-text evidence (cross-cutting use of gold-included results) \\
+\midrule
+Maekawa et al. (2402.13492) & L2 & Oracle included in the same agreement-ratio correlation analysis as BM25/Contriever/GTR/BGE (\S4.3). \\
+All Languages Matter (2604.20199) & L2 & Per-language Oracle$-$reranker gap used to argue language bias (Table 1). \\
+EPR (2112.08633) & L2 & ``EPR outperforms BM25-Oracle'' benchmarked against a gold-output oracle (\S4.4). \\
+Can Small LMs (2603.11513) & L2 & Utilization-bottleneck conclusion derived from oracle-retrieval failures (abstract/conclusion). \\
+\bottomrule
+\end{tabularx}
+\caption{Confirmed full-text L2 cases: gold-included results used in a cross-cutting argument rather than only as a ceiling. L3${=}0$.}
+\label{tab:fulltext}
+\end{table*}
+
 \section{Additional Statistics}
 \label{app:stats}
 
@@ -409,7 +430,7 @@ Gold forcing reveals coverage: the evaluator injected gold, so it knows whether 
 
 \section{Selection-inversion condition}
 \label{app:invert}
-With $U=(1-C)F_{unc}$ the identity $F=E+U$ holds per query (max abs.\ error $5.9\times10^{-8}$), so $F_i-F_j=(E_i-E_j)+(U_i-U_j)$ and a gold-forced inversion occurs exactly when the uncovered-inflation difference outweighs the end-to-end difference. The condition holds in 112/112 pairs; 85--89 of 112 pairs invert per seed. Table~\ref{tab:invert} gives the seed-mean decomposition for the two anchor retrievers; the full 8-retriever $\times$ 4-locale table and all 28 pairwise rows are in \texttt{reports/mechanism/pairwise\_condition\_report.json}. For jv-ID, bge-m3 vs e5-base-v2: $\Delta E=+29.73$pp, $\Delta U=-41.80$pp, margin $+12.07$pp $\Rightarrow$ inversion with end-to-end regret 29.73pp.
+With $U=(1-C)F_{unc}$ the identity $F=E+U$ holds per query (max abs.\ error $5.9\times10^{-8}$), so $F_i-F_j=(E_i-E_j)+(U_i-U_j)$ and a gold-forced inversion occurs exactly when the uncovered-inflation difference outweighs the end-to-end difference. The condition holds by construction and is numerically verified on all 112 pairs; the empirical result is that 85--89 of 112 pairs invert per seed. Table~\ref{tab:invert} gives the seed-mean decomposition for the two anchor retrievers; the full 8-retriever $\times$ 4-locale table and all 28 pairwise rows are in \texttt{reports/mechanism/pairwise\_condition\_report.json}. For jv-ID, bge-m3 vs e5-base-v2: $\Delta E=+29.73$pp, $\Delta U=-41.80$pp, margin $+12.07$pp $\Rightarrow$ inversion with end-to-end regret 29.73pp.
 
 \begin{table}[h]
 \centering
@@ -509,6 +530,36 @@ fr & 0.975 & 0.723 \\
 \end{tabular}
 \caption{Coverage $C$ at $k{=}4$ on MTOP (test). Low-resource locales hi/th show the largest coverage gap and the largest inversion.}
 \label{tab:mtop-cov}
+\end{table}
+
+\section{WiTQA protocol and full pairwise results}
+\label{app:qa}
+
+\paragraph{Protocol.} Public WiTQA runs are top-one, so the natural context is a single retrieved passage. The oracle context is the gold supporting passage (\texttt{extracted\_text}) prepended to the natural top-1; if the two are equal after normalization the duplicate is dropped (one context), otherwise two contexts in order [gold support, natural top-1]. Reader prompt: ``Read the passage and answer the question with a short entity name.\textbackslash n Passage: \{ctx\}\textbackslash n Question: \{q\}\textbackslash n Answer:''; input truncated at 384 tokens, greedy decoding, $\le$12 new tokens, prediction matched to answer aliases by normalized exact match. $C_{\mathrm{ans}}$: gold answer string in the top-1; $C_{\mathrm{supp}}$: gold support text contained in the top-1 (normalized). This is an oracle+retrieved-context protocol, not the intent top-$k$ gold-forced protocol; the $F=E+U$ decomposition of \S\ref{sec:background} does not transfer verbatim.
+
+\paragraph{Full pairwise results (Flan-T5-base).} Table~\ref{tab:qa-pairs} reports all 10 retriever pairs with paired query-bootstrap 95\% CIs (2{,}000 draws). Regret is $E(\text{E-winner})-E(\text{F-winner})$; a pair is a \emph{costly} inversion when it inverts and its regret CI lower bound exceeds 1 pp. Three pairs are costly (Contriever over BGE-large/GTR-large/GTR-xl, 9.9--15.7 pp); the GTR-large--GTR-xl inversion is near-tied (regret CI $[0.86, 2.9]$). Flan-T5-small replicates the three costly inversions (14.4/9.2/11.0 pp). An earlier 256-token truncation saturated reader accuracy and produced only near-tied inversions; the 384-token protocol used here removes that artifact.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+Pair & $\Delta E$ & $\Delta F$ & Regret (95\% CI) & Costly \\
+\midrule
+BM25--Contriever & $-0.26$ & $-10.38$ & 0 & no \\
+BM25--BGE-large & $-15.98$ & $-8.24$ & 0 & no \\
+BM25--GTR-large & $-10.18$ & $-6.12$ & 0 & no \\
+BM25--GTR-xl & $-12.06$ & $-5.98$ & 0 & no \\
+Contriever--BGE-large & $-15.72$ & $+2.14$ & 15.72 [14.38, 16.96] & yes \\
+Contriever--GTR-large & $-9.92$ & $+4.26$ & 9.92 [8.62, 11.24] & yes \\
+Contriever--GTR-xl & $-11.80$ & $+4.40$ & 11.80 [10.48, 13.10] & yes \\
+BGE-large--GTR-large & $+5.80$ & $+2.12$ & 0 & no \\
+BGE-large--GTR-xl & $+3.92$ & $+2.26$ & 0 & no \\
+GTR-large--GTR-xl & $-1.88$ & $+0.14$ & 1.88 [0.86, 2.90] & no \\
+\bottomrule
+\end{tabular}
+\caption{All 10 WiTQA retriever pairs (Flan-T5-base, pp). $\Delta E{=}E_a{-}E_b$, $\Delta F{=}F_a{-}F_b$ for the ordered pair. Costly: inverted with regret CI lower bound $>1$ pp.}
+\label{tab:qa-pairs}
 \end{table}
 
 \end{document}
