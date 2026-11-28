@@ -1,0 +1,282 @@
+{
+  "design": "realistic pool regret vs coverage spread (en-index, val-select/test-eval); two curves with/without MiniLM; per-locale bootstrap CI",
+  "pool": [
+    "multilingual-e5-small",
+    "multilingual-e5-base",
+    "multilingual-e5-large",
+    "bge-m3",
+    "LaBSE",
+    "paraphrase-multilingual-MiniLM-L12-v2"
+  ],
+  "coverage_K4": {
+    "am-ET": {
+      "multilingual-e5-small": 0.795,
+      "multilingual-e5-base": 0.807,
+      "multilingual-e5-large": 0.843,
+      "bge-m3": 0.857,
+      "LaBSE": 0.914,
+      "paraphrase-multilingual-MiniLM-L12-v2": 0.334
+    },
+    "my-MM": {
+      "multilingual-e5-small": 0.832,
+      "multilingual-e5-base": 0.861,
+      "multilingual-e5-large": 0.879,
+      "bge-m3": 0.887,
+      "LaBSE": 0.909,
+      "paraphrase-multilingual-MiniLM-L12-v2": 0.808
+    },
+    "jv-ID": {
+      "multilingual-e5-small": 0.75,
+      "multilingual-e5-base": 0.815,
+      "multilingual-e5-large": 0.867,
+      "bge-m3": 0.819,
+      "LaBSE": 0.881,
+      "paraphrase-multilingual-MiniLM-L12-v2": 0.52
+    },
+    "sw-KE": {
+      "multilingual-e5-small": 0.764,
+      "multilingual-e5-base": 0.817,
+      "multilingual-e5-large": 0.837,
+      "bge-m3": 0.849,
+      "LaBSE": 0.906,
+      "paraphrase-multilingual-MiniLM-L12-v2": 0.3
+    }
+  },
+  "bins_with_minilm": [
+    {
+      "spread_bin": [
+        0,
+        0.1
+      ],
+      "n_draws": 513,
+      "mean_regret_pp": 1.45,
+      "div_rate": 0.68
+    },
+    {
+      "spread_bin": [
+        0.1,
+        0.2
+      ],
+      "n_draws": 402,
+      "mean_regret_pp": 3.32,
+      "div_rate": 0.91
+    },
+    {
+      "spread_bin": [
+        0.2,
+        0.3
+      ],
+      "n_draws": 63,
+      "mean_regret_pp": 14.57,
+      "div_rate": 1.0
+    },
+    {
+      "spread_bin": [
+        0.3,
+        0.5
+      ],
+      "n_draws": 170,
+      "mean_regret_pp": 17.3,
+      "div_rate": 1.0
+    },
+    {
+      "spread_bin": [
+        0.5,
+        1.0
+      ],
+      "n_draws": 452,
+      "mean_regret_pp": 29.05,
+      "div_rate": 1.0
+    }
+  ],
+  "bins_without_minilm": [
+    {
+      "spread_bin": [
+        0,
+        0.1
+      ],
+      "n_draws": 414,
+      "mean_regret_pp": 1.28,
+      "div_rate": 0.628
+    },
+    {
+      "spread_bin": [
+        0.1,
+        0.2
+      ],
+      "n_draws": 279,
+      "mean_regret_pp": 3.15,
+      "div_rate": 0.921
+    }
+  ],
+  "per_locale_regret_ci": {
+    "am-ET": {
+      "mean_regret_pp": 15.97,
+      "ci_low_pp": 14.75,
+      "ci_high_pp": 17.19,
+      "n_draws": 400
+    },
+    "my-MM": {
+      "mean_regret_pp": 2.6,
+      "ci_low_pp": 2.42,
+      "ci_high_pp": 2.77,
+      "n_draws": 400
+    },
+    "jv-ID": {
+      "mean_regret_pp": 10.36,
+      "ci_low_pp": 9.64,
+      "ci_high_pp": 11.05,
+      "n_draws": 400
+    },
+    "sw-KE": {
+      "mean_regret_pp": 18.75,
+      "ci_low_pp": 17.33,
+      "ci_high_pp": 20.11,
+      "n_draws": 400
+    }
+  },
+  "full_pool": [
+    {
+      "loc": "am-ET",
+      "seed": 42,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 28.95
+    },
+    {
+      "loc": "am-ET",
+      "seed": 43,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 28.11
+    },
+    {
+      "loc": "am-ET",
+      "seed": 44,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "multilingual-e5-large",
+      "regret_pp": 25.22
+    },
+    {
+      "loc": "am-ET",
+      "seed": 45,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "multilingual-e5-large",
+      "regret_pp": 27.47
+    },
+    {
+      "loc": "am-ET",
+      "seed": 46,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 28.68
+    },
+    {
+      "loc": "my-MM",
+      "seed": 42,
+      "F_winner": "multilingual-e5-small",
+      "E2E_winner": "multilingual-e5-base",
+      "regret_pp": 0.81
+    },
+    {
+      "loc": "my-MM",
+      "seed": 43,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 5.45
+    },
+    {
+      "loc": "my-MM",
+      "seed": 44,
+      "F_winner": "multilingual-e5-small",
+      "E2E_winner": "multilingual-e5-large",
+      "regret_pp": 2.35
+    },
+    {
+      "loc": "my-MM",
+      "seed": 45,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 5.25
+    },
+    {
+      "loc": "my-MM",
+      "seed": 46,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 4.34
+    },
+    {
+      "loc": "jv-ID",
+      "seed": 42,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "multilingual-e5-large",
+      "regret_pp": 17.89
+    },
+    {
+      "loc": "jv-ID",
+      "seed": 43,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 16.91
+    },
+    {
+      "loc": "jv-ID",
+      "seed": 44,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "multilingual-e5-large",
+      "regret_pp": 16.61
+    },
+    {
+      "loc": "jv-ID",
+      "seed": 45,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "multilingual-e5-large",
+      "regret_pp": 16.24
+    },
+    {
+      "loc": "jv-ID",
+      "seed": 46,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "multilingual-e5-large",
+      "regret_pp": 17.38
+    },
+    {
+      "loc": "sw-KE",
+      "seed": 42,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 31.88
+    },
+    {
+      "loc": "sw-KE",
+      "seed": 43,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 32.11
+    },
+    {
+      "loc": "sw-KE",
+      "seed": 44,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 31.17
+    },
+    {
+      "loc": "sw-KE",
+      "seed": 45,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 31.71
+    },
+    {
+      "loc": "sw-KE",
+      "seed": 46,
+      "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+      "E2E_winner": "LaBSE",
+      "regret_pp": 33.19
+    }
+  ],
+  "n_draws": 1600,
+  "note": "bin n_draws are sub-pool draws (pseudo-replication); inference uses per-locale bootstrap CI"
+}

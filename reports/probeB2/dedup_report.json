@@ -1,0 +1,61 @@
+{
+  "locales": {
+    "am-ET": {
+      "label_conflicts_in_test_dups": 3,
+      "removed_train": 253,
+      "removed_val": 26,
+      "test": 2974,
+      "test_internal_dup_groups": 21,
+      "train_after": 11261,
+      "train_before": 11514,
+      "val_after": 2007,
+      "val_before": 2033
+    },
+    "en-US": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 33,
+      "removed_val": 5,
+      "test": 2974,
+      "test_internal_dup_groups": 4,
+      "train_after": 11481,
+      "train_before": 11514,
+      "val_after": 2028,
+      "val_before": 2033
+    },
+    "jv-ID": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 360,
+      "removed_val": 49,
+      "test": 2974,
+      "test_internal_dup_groups": 36,
+      "train_after": 11154,
+      "train_before": 11514,
+      "val_after": 1984,
+      "val_before": 2033
+    },
+    "my-MM": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 179,
+      "removed_val": 16,
+      "test": 2974,
+      "test_internal_dup_groups": 13,
+      "train_after": 11335,
+      "train_before": 11514,
+      "val_after": 2017,
+      "val_before": 2033
+    },
+    "sw-KE": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 399,
+      "removed_val": 56,
+      "test": 2974,
+      "test_internal_dup_groups": 30,
+      "train_after": 11115,
+      "train_before": 11514,
+      "val_after": 1977,
+      "val_before": 2033
+    }
+  },
+  "removed_train_total": 1224,
+  "removed_val_total": 152
+}

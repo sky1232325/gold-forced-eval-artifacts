@@ -1,0 +1,10 @@
+{
+  "decision": "PROCEED",
+  "files": {
+    "outputs_v12\\alignment_report.json": "17b6decb2a5ee0bb96d8e2e4a18b320afc288f27da8b026a4aad65230f93f82f",
+    "outputs_v12\\coverage_cells_validation.json": "4d8fbbb31d8a2aab41a936dd5e1021def5b7f3e02b00513a870bd07cf99fbd79",
+    "outputs_v12\\dedup_report.json": "a24b15d1df92ea866feea29b99bdeb9ee1fccad457f328f9f0105eda16a6a4dc",
+    "outputs_v12\\phase2a_gate_report.json": "ff644d3bbe915ddf5945a9e10d331868296840ad86c209047d42b9e8f4e66212"
+  },
+  "phase": "2A"
+}

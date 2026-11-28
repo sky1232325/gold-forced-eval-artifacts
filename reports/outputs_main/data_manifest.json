@@ -1,0 +1,10 @@
+{
+  "decision": "STOP_LOSS",
+  "files": {
+    "outputs\\alignment_report.json": "7723ae446754963a3924ccca9b0411ce89d597486949b21ef569010e7bcb1bb4",
+    "outputs\\coverage_cells_validation.json": "116127f92bf6167a8893c366736bfd9b9efa898d703ffd3f0455b2597311c327",
+    "outputs\\dedup_report.json": "9d1b47cbc95098ea0755d569f7b8bc2ba81bbc1152a7c4b8410aaf26d653a48a",
+    "outputs\\phase2a_gate_report.json": "0928fa0c2a5ebfeaaebca7d5aef982542f84f3fb8f06b9d1fcaa2b07c491f19e"
+  },
+  "phase": "2A"
+}

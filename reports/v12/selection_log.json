@@ -1,0 +1,325 @@
+{
+  "divergence_seeds": 0,
+  "mean_natural_minus_full_pp": 0.0,
+  "per_seed": {
+    "42": {
+      "divergence_natural_vs_full": false,
+      "natural_minus_full_test_e2e_pp": 0.0,
+      "oracle_spread_pp": 24.453597848016134,
+      "regret": {
+        "full": {
+          "G_pp": 24.453597848016134,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "gold_forced@4": {
+          "G_pp": 24.453597848016134,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "natural_e2e@4": {
+          "G_pp": 24.453597848016134,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        }
+      },
+      "test_e2e_by_system": {
+        "mbert_ce": 0.31691324815063887,
+        "xlmr_ce": 0.5614492266308002,
+        "xlmr_pairwise": 0.5460659045057161
+      },
+      "winners": {
+        "full": "xlmr_ce",
+        "gold_forced@4": "xlmr_ce",
+        "natural_e2e@4": "xlmr_ce"
+      }
+    },
+    "43": {
+      "divergence_natural_vs_full": false,
+      "natural_minus_full_test_e2e_pp": 0.0,
+      "oracle_spread_pp": 26.227303295225283,
+      "regret": {
+        "full": {
+          "G_pp": 26.227303295225283,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "gold_forced@4": {
+          "G_pp": 26.227303295225283,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "natural_e2e@4": {
+          "G_pp": 26.227303295225283,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        }
+      },
+      "test_e2e_by_system": {
+        "mbert_ce": 0.3052286482851379,
+        "xlmr_ce": 0.5675016812373908,
+        "xlmr_pairwise": 0.5469905850706119
+      },
+      "winners": {
+        "full": "xlmr_ce",
+        "gold_forced@4": "xlmr_ce",
+        "natural_e2e@4": "xlmr_ce"
+      }
+    },
+    "44": {
+      "divergence_natural_vs_full": false,
+      "natural_minus_full_test_e2e_pp": 0.0,
+      "oracle_spread_pp": 24.848688634835238,
+      "regret": {
+        "full": {
+          "G_pp": 24.848688634835238,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "gold_forced@4": {
+          "G_pp": 24.848688634835238,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "natural_e2e@4": {
+          "G_pp": 24.848688634835238,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        }
+      },
+      "test_e2e_by_system": {
+        "mbert_ce": 0.29892400806993946,
+        "xlmr_ce": 0.5474108944182918,
+        "xlmr_pairwise": 0.5179892400806994
+      },
+      "winners": {
+        "full": "xlmr_ce",
+        "gold_forced@4": "xlmr_ce",
+        "natural_e2e@4": "xlmr_ce"
+      }
+    },
+    "45": {
+      "divergence_natural_vs_full": false,
+      "natural_minus_full_test_e2e_pp": 0.0,
+      "oracle_spread_pp": 23.663416274377948,
+      "regret": {
+        "full": {
+          "G_pp": 23.663416274377948,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "gold_forced@4": {
+          "G_pp": 23.663416274377948,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "natural_e2e@4": {
+          "G_pp": 23.663416274377948,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        }
+      },
+      "test_e2e_by_system": {
+        "mbert_ce": 0.3185104236718225,
+        "xlmr_ce": 0.5551445864156019,
+        "xlmr_pairwise": 0.5427874915938131
+      },
+      "winners": {
+        "full": "xlmr_ce",
+        "gold_forced@4": "xlmr_ce",
+        "natural_e2e@4": "xlmr_ce"
+      }
+    },
+    "46": {
+      "divergence_natural_vs_full": false,
+      "natural_minus_full_test_e2e_pp": 0.0,
+      "oracle_spread_pp": 23.82313382649629,
+      "regret": {
+        "full": {
+          "G_pp": 23.82313382649629,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "gold_forced@4": {
+          "G_pp": 23.82313382649629,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        },
+        "natural_e2e@4": {
+          "G_pp": 23.82313382649629,
+          "R_abs_pp": 0.0,
+          "R_rel_note": null,
+          "R_rel_pct": 0.0,
+          "winner": "xlmr_ce"
+        }
+      },
+      "test_e2e_by_system": {
+        "mbert_ce": 0.328261600537996,
+        "xlmr_ce": 0.5664929388029589,
+        "xlmr_pairwise": 0.5553127101546739
+      },
+      "winners": {
+        "full": "xlmr_ce",
+        "gold_forced@4": "xlmr_ce",
+        "natural_e2e@4": "xlmr_ce"
+      }
+    }
+  },
+  "per_seed_advantage_pp": {
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0
+  },
+  "records": [
+    {
+      "rule": "full",
+      "seed": 42,
+      "test_e2e": 0.5614492266308002,
+      "test_full": 0.5006724949562879,
+      "val_score": 0.5077897762424337,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "gold_forced@4",
+      "seed": 42,
+      "test_e2e": 0.5614492266308002,
+      "test_full": 0.5006724949562879,
+      "val_score": 0.601666144258536,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "natural_e2e@4",
+      "seed": 42,
+      "test_e2e": 0.5614492266308002,
+      "test_full": 0.5006724949562879,
+      "val_score": 0.5659441539821206,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "full",
+      "seed": 43,
+      "test_e2e": 0.5675016812373908,
+      "test_full": 0.5092468056489576,
+      "val_score": 0.5143298341193404,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "gold_forced@4",
+      "seed": 43,
+      "test_e2e": 0.5675016812373908,
+      "test_full": 0.5092468056489576,
+      "val_score": 0.6094826565221991,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "natural_e2e@4",
+      "seed": 43,
+      "test_e2e": 0.5675016812373908,
+      "test_full": 0.5092468056489576,
+      "val_score": 0.5730237615489746,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "full",
+      "seed": 44,
+      "test_e2e": 0.5474108944182918,
+      "test_full": 0.4812542030934768,
+      "val_score": 0.4850778214518262,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "gold_forced@4",
+      "seed": 44,
+      "test_e2e": 0.5474108944182918,
+      "test_full": 0.4812542030934768,
+      "val_score": 0.5893574997025353,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "natural_e2e@4",
+      "seed": 44,
+      "test_e2e": 0.5474108944182918,
+      "test_full": 0.4812542030934768,
+      "val_score": 0.5540186922033176,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "full",
+      "seed": 45,
+      "test_e2e": 0.5551445864156019,
+      "test_full": 0.4873907195696032,
+      "val_score": 0.4837171520291206,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "gold_forced@4",
+      "seed": 45,
+      "test_e2e": 0.5551445864156019,
+      "test_full": 0.4873907195696032,
+      "val_score": 0.5865951385703084,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "natural_e2e@4",
+      "seed": 45,
+      "test_e2e": 0.5551445864156019,
+      "test_full": 0.4873907195696032,
+      "val_score": 0.5523771019661565,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "full",
+      "seed": 46,
+      "test_e2e": 0.5664929388029589,
+      "test_full": 0.5043712172158709,
+      "val_score": 0.5138104656474303,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "gold_forced@4",
+      "seed": 46,
+      "test_e2e": 0.5664929388029589,
+      "test_full": 0.5043712172158709,
+      "val_score": 0.6179057271327486,
+      "winner": "xlmr_ce"
+    },
+    {
+      "rule": "natural_e2e@4",
+      "seed": 46,
+      "test_e2e": 0.5664929388029589,
+      "test_full": 0.5043712172158709,
+      "val_score": 0.5804668458609893,
+      "winner": "xlmr_ce"
+    }
+  ]
+}

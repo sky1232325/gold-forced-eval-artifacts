@@ -1,0 +1,72 @@
+{
+  "locales": {
+    "de": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 126,
+      "removed_val": 19,
+      "test": 3549,
+      "test_internal_dup_groups": 11,
+      "train_after": 13298,
+      "train_before": 13424,
+      "val_after": 1796,
+      "val_before": 1815
+    },
+    "en": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 75,
+      "removed_val": 12,
+      "test": 4386,
+      "test_internal_dup_groups": 5,
+      "train_after": 15592,
+      "train_before": 15667,
+      "val_after": 2223,
+      "val_before": 2235
+    },
+    "es": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 191,
+      "removed_val": 24,
+      "test": 2998,
+      "test_internal_dup_groups": 16,
+      "train_after": 10743,
+      "train_before": 10934,
+      "val_after": 1503,
+      "val_before": 1527
+    },
+    "fr": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 101,
+      "removed_val": 10,
+      "test": 3193,
+      "test_internal_dup_groups": 6,
+      "train_after": 11713,
+      "train_before": 11814,
+      "val_after": 1567,
+      "val_before": 1577
+    },
+    "hi": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 57,
+      "removed_val": 12,
+      "test": 2789,
+      "test_internal_dup_groups": 4,
+      "train_after": 11273,
+      "train_before": 11330,
+      "val_after": 2000,
+      "val_before": 2012
+    },
+    "th": {
+      "label_conflicts_in_test_dups": 2,
+      "removed_train": 126,
+      "removed_val": 8,
+      "test": 2765,
+      "test_internal_dup_groups": 10,
+      "train_after": 10633,
+      "train_before": 10759,
+      "val_after": 1663,
+      "val_before": 1671
+    }
+  },
+  "removed_train_total": 676,
+  "removed_val_total": 85
+}

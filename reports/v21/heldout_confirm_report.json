@@ -1,0 +1,64 @@
+{
+  "ci_excludes_zero": true,
+  "confirmed_strong": true,
+  "design": "fresh held-out seeds 47-51, one-shot TEST, validation-frozen winners",
+  "dose_response_coverage_vs_Q": {
+    "coverage_range": 0.792871553463349,
+    "n_cells": 80,
+    "p_descriptive": 1.8398958028800754e-19,
+    "range_restricted": false,
+    "rho": 0.8062133978154316
+  },
+  "frozen_E2E_winner": "bge-m3",
+  "frozen_F_winner": "e5-base-v2",
+  "per_K": {
+    "2": {
+      "mean_test_advantage_pp": 49.03160726294552,
+      "per_seed_test_advantage_pp": {
+        "47": 48.57935440484196,
+        "48": 49.310692669804986,
+        "49": 49.01647612642904,
+        "50": 48.722259583053116,
+        "51": 49.529253530598524
+      },
+      "test_divergence_seeds": 5
+    },
+    "4": {
+      "mean_test_advantage_pp": 41.089441829186285,
+      "per_seed_test_advantage_pp": {
+        "47": 40.87928715534633,
+        "48": 41.34162743779422,
+        "49": 41.358439811701416,
+        "50": 40.70275722932079,
+        "51": 41.16509751176866
+      },
+      "test_divergence_seeds": 5
+    },
+    "8": {
+      "mean_test_advantage_pp": 29.84868863483524,
+      "per_seed_test_advantage_pp": {
+        "47": 30.186617350369875,
+        "48": 30.152992602555486,
+        "49": 29.917619367854737,
+        "50": 29.144250168123747,
+        "51": 29.841963685272365
+      },
+      "test_divergence_seeds": 5
+    }
+  },
+  "primary_K": 4,
+  "primary_advantage_cluster_ci_pp": {
+    "ci_high": 42.23772696704774,
+    "ci_low": 39.942837928715534,
+    "draws": 10000,
+    "n_clusters": 2974,
+    "point": 41.08944182918628
+  },
+  "seeds": [
+    47,
+    48,
+    49,
+    50,
+    51
+  ]
+}

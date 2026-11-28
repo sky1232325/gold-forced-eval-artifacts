@@ -1,0 +1,109 @@
+# Phase 2 protocol v1.2 — low-resource amendment (exploratory probe follow-up).
+# Change vs v1.1: target_locales switched from de/fr/es/ja (STOP_LOSS, coverage>=0.92)
+# to the low-resource set where the exploratory probe found NON-STRAWMAN low coverage
+# (same-language >=0.90 AND cross-lingual en-index <0.90). Selection was validation-only;
+# target test never opened during the probe. All thresholds/systems/seeds/stats unchanged.
+# Audit note: locale selection is data-dependent (disclosed); weights via ModelScope
+# (revision differs from locked HF commit); BGE-M3 encoded via eager-attention hf_dense.
+protocol_version: "1.2-lowresource"
+prereg_sha256: null
+amendment_sha256: null
+
+dataset:
+  name: "AmazonScience/massive"
+  revision: "ff6bd8e4b27c3543e4f8fe2108f32bb95a6f8740"
+  train_locale: "en-US"
+  target_locales: ["sw-KE", "am-ET", "my-MM", "jv-ID"]
+  n_intents: 60
+  text_field: "utt"
+  label_field: "intent"
+  id_field: "id"
+  partition_field: "partition"
+
+dedup:
+  normalize: ["NFKC", "lower", "strip", "collapse_ws"]
+  primary_key: "source_id"
+  secondary_key: "norm_text_sha256"
+  keep_on_test_conflict: "test"
+  keep_on_train_val_conflict: "validation"
+
+seeds: [42, 43, 44, 45, 46]
+primary_K: 4
+secondary_K: [8, 16, 32]
+
+systems:
+  - name: "xlmr_ce"
+    base: "FacebookAI/xlm-roberta-base"
+    revision: "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+    head: "linear"
+    loss: "ce"
+  - name: "xlmr_pairwise"
+    base: "FacebookAI/xlm-roberta-base"
+    revision: "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+    head: "linear"
+    loss: "pairwise_softplus"
+  - name: "mbert_ce"
+    base: "google-bert/bert-base-multilingual-cased"
+    revision: "3f076fdb1ab68d5b2880cb87a0886f315b8146f8"
+    head: "linear"
+    loss: "ce"
+
+training:
+  max_epochs: 5
+  lr_candidates: [0.00001, 0.00002, 0.00003]
+  effective_batch_size: 32
+  max_length: 64
+  optimizer: "adamw"
+  weight_decay: 0.01
+  grad_clip: 1.0
+  checkpoint_rule: "val_full_space_accuracy"
+  fp16: true
+
+retrievers:
+  G1:
+    role: "anchor"
+    main_evidence: true
+    models:
+      - {name: "bge-base-en-v1.5", repo: "BAAI/bge-base-en-v1.5", revision: "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a", kind: "sentence_transformers", query_prefix: "", passage_prefix: ""}
+      - {name: "e5-base-v2", repo: "intfloat/e5-base-v2", revision: "f52bf8ec8c7124536f0efb74aca902b2995e5bcd", kind: "sentence_transformers", query_prefix: "query: ", passage_prefix: "passage: "}
+    query_locale: "en-US"
+    index_locale: "en-US"
+  G2:
+    role: "stress_arm"
+    main_evidence: false
+    models_ref: "G1"
+    query_locale: "target"
+    index_locale: "en-US"
+  G3:
+    role: "main_crosslingual"
+    main_evidence: true
+    models:
+      - {name: "multilingual-e5-base", repo: "intfloat/multilingual-e5-base", revision: "d128750597153bb5987e10b1c3493a34e5a4502a", kind: "sentence_transformers", query_prefix: "query: ", passage_prefix: "passage: "}
+      - {name: "bge-m3", repo: "BAAI/bge-m3", revision: "5617a9f61b028005a4858fdac845db406aefb181", kind: "hf_dense", mode: "dense"}
+    query_locale: "target"
+    index_locale: ["en-US", "same"]
+  G4:
+    role: "mechanism_lower_bound"
+    main_evidence: false
+    kind: "intent_name"
+
+gates:
+  non_strawman_same_lang_coverage_min: 0.90
+  non_strawman_same_lang_locales_min: 3
+  low_coverage_cross_lang_threshold: 0.90
+  low_coverage_cross_lang_locales_min: 2
+  upgrade:
+    sign_reversal_seeds_min: 4
+    sign_reversal_locales_min: 2
+    selection_divergence_seeds_min: 4
+    natural_e2e_advantage_pp_min: 1.0
+    cluster_ci_excludes_zero: true
+  relative_regret_min_spread_pp: 0.5
+
+stats:
+  bootstrap_draws: 10000
+  bootstrap_seed: 20261126
+  cluster_key: "source_id"
+  ci: 0.95
+  multiplicity: "holm"
+  dose_response_range_min: 0.05

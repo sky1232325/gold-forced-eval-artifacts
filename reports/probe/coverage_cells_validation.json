@@ -1,0 +1,5114 @@
+[
+  {
+    "K": 4,
+    "coverage": 0.9659763313609467,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9659763313609467,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9659763313609467,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9659763313609467,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9590729783037475,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9590729783037475,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9590729783037475,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9590729783037475,
+    "group": "G1",
+    "index_locale": "en-US",
+    "n_queries": 2028,
+    "query_locale": "en-US",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.3043917213528521,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.3043917213528521,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.3043917213528521,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.3043917213528521,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.35507246376811596,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.35507246376811596,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.35507246376811596,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.35507246376811596,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.14818548387096775,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.14818548387096775,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.14818548387096775,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.14818548387096775,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.12442631310555839,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.12442631310555839,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.12442631310555839,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.12442631310555839,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2978293791014639,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2978293791014639,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2978293791014639,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2978293791014639,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.18159079539769885,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.18159079539769885,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.18159079539769885,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.18159079539769885,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.1773226773226773,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.1773226773226773,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.1773226773226773,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.1773226773226773,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.15334665334665334,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.15334665334665334,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.15334665334665334,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.15334665334665334,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.11420059582919563,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.11420059582919563,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.11420059582919563,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.11420059582919563,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.10518369401107197,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.10518369401107197,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.10518369401107197,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.10518369401107197,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.34036144578313254,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.34036144578313254,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.34036144578313254,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.34036144578313254,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.09813789632611977,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.09813789632611977,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.09813789632611977,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.09813789632611977,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2172172172172172,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2172172172172172,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2172172172172172,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2172172172172172,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.3306532663316583,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.3306532663316583,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.3306532663316583,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.3306532663316583,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2578046324269889,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2578046324269889,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2578046324269889,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2578046324269889,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2276176024279211,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2276176024279211,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2276176024279211,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2276176024279211,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.10513203786746388,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.10513203786746388,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.10513203786746388,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.10513203786746388,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.10913978494623656,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.10913978494623656,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.10913978494623656,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.10913978494623656,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.12196331184928111,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.12196331184928111,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.12196331184928111,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.12196331184928111,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 8,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 16,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 32,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-base-en-v1.5"
+  },
+  {
+    "K": 4,
+    "coverage": 0.287228672387683,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.287228672387683,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.287228672387683,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.287228672387683,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.34575569358178054,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.34575569358178054,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.34575569358178054,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.34575569358178054,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.14717741935483872,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.14717741935483872,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.14717741935483872,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.14717741935483872,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.13972463029066803,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.13972463029066803,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.13972463029066803,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.13972463029066803,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.26804644119131754,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.26804644119131754,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.26804644119131754,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.26804644119131754,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.16808404202101052,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.16808404202101052,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.16808404202101052,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.16808404202101052,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.15784215784215785,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.15784215784215785,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.15784215784215785,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.15784215784215785,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.12787212787212787,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.12787212787212787,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.12787212787212787,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.12787212787212787,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.09285004965243297,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.09285004965243297,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.09285004965243297,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.09285004965243297,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.0926019124308002,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.0926019124308002,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.0926019124308002,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.0926019124308002,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.37650602409638556,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.37650602409638556,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.37650602409638556,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.37650602409638556,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.12481127327629592,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.12481127327629592,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.12481127327629592,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.12481127327629592,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.27177177177177175,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.27177177177177175,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.27177177177177175,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.27177177177177175,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.3522613065326633,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.3522613065326633,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.3522613065326633,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.3522613065326633,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.3323262839879154,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.3323262839879154,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.3323262839879154,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.3323262839879154,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.21143146181082448,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.21143146181082448,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.21143146181082448,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.21143146181082448,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.08769307424015944,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.08769307424015944,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.08769307424015944,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.08769307424015944,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.12365591397849462,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.12365591397849462,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.12365591397849462,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.12365591397849462,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.11650966782350025,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.11650966782350025,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.11650966782350025,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.11650966782350025,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 8,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 16,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 32,
+    "coverage": 0.3119959677419355,
+    "group": "G2",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "e5-base-v2"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9182231196365472,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9182231196365472,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9182231196365472,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9182231196365472,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9414437152953054,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9414437152953054,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9414437152953054,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9414437152953054,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9166666666666666,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9166666666666666,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9166666666666666,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9166666666666666,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9384057971014492,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9384057971014492,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9384057971014492,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9384057971014492,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9047379032258065,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9047379032258065,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9047379032258065,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9047379032258065,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9485887096774194,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9485887096774194,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9485887096774194,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9485887096774194,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9041305456399796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9041305456399796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9041305456399796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9041305456399796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9347271800101988,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9347271800101988,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9347271800101988,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9347271800101988,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9156991418475517,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9156991418475517,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9156991418475517,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9156991418475517,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9399293286219081,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9399293286219081,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9399293286219081,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9399293286219081,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9154577288644322,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9154577288644322,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9154577288644322,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9154577288644322,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9374687343671836,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9374687343671836,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9374687343671836,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9374687343671836,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8971028971028971,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8971028971028971,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8971028971028971,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8971028971028971,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.919080919080919,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.919080919080919,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.919080919080919,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.919080919080919,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8891108891108891,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8891108891108891,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8891108891108891,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8891108891108891,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9155844155844156,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9155844155844156,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9155844155844156,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9155844155844156,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8808341608738828,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8808341608738828,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8808341608738828,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8808341608738828,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9170804369414102,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9170804369414102,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9170804369414102,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9170804369414102,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9099144438852541,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9099144438852541,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9099144438852541,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9099144438852541,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9275289380976346,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9275289380976346,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9275289380976346,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9275289380976346,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9231927710843374,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9231927710843374,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9231927710843374,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9231927710843374,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9442771084337349,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9442771084337349,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9442771084337349,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9442771084337349,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8817312531454454,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8817312531454454,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8817312531454454,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8817312531454454,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.933568193256165,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.933568193256165,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.933568193256165,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.933568193256165,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9094094094094094,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9094094094094094,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9094094094094094,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9094094094094094,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9379379379379379,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9379379379379379,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9379379379379379,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9379379379379379,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9201005025125628,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9201005025125628,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9201005025125628,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9201005025125628,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9321608040201005,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9321608040201005,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9321608040201005,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9321608040201005,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9008056394763343,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9008056394763343,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9008056394763343,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9008056394763343,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9375629405840886,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9375629405840886,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9375629405840886,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9375629405840886,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8209408194233687,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8209408194233687,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8209408194233687,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8209408194233687,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8907435508345979,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8907435508345979,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8907435508345979,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8907435508345979,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8226208271051321,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8226208271051321,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8226208271051321,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8226208271051321,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8839063278525162,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8839063278525162,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8839063278525162,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8839063278525162,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.7435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.7435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.7435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.7435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8311827956989247,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8311827956989247,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8311827956989247,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8311827956989247,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8750619732275657,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8750619732275657,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8750619732275657,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8750619732275657,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9087754090233019,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9087754090233019,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9087754090233019,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9087754090233019,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8321572580645161,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8321572580645161,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8321572580645161,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8321572580645161,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9092741935483871,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9092741935483871,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9092741935483871,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9092741935483871,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9490156486622918,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9490156486622918,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9490156486622918,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9490156486622918,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9535588086824835,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9535588086824835,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9535588086824835,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9535588086824835,
+    "group": "G3",
+    "index_locale": "zh-CN",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9332298136645962,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9332298136645962,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9332298136645962,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9332298136645962,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9497929606625258,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9497929606625258,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9497929606625258,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9497929606625258,
+    "group": "G3",
+    "index_locale": "zh-TW",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9435483870967742,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9551411290322581,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9551411290322581,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9551411290322581,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9551411290322581,
+    "group": "G3",
+    "index_locale": "ko-KR",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9240183579806222,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9240183579806222,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9240183579806222,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9240183579806222,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9433962264150944,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9433962264150944,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9433962264150944,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9433962264150944,
+    "group": "G3",
+    "index_locale": "th-TH",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9379101463907118,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9379101463907118,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9379101463907118,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9379101463907118,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9444724886421,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9444724886421,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9444724886421,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9444724886421,
+    "group": "G3",
+    "index_locale": "vi-VN",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9379689844922461,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9379689844922461,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9379689844922461,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9379689844922461,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9484742371185593,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9484742371185593,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9484742371185593,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9484742371185593,
+    "group": "G3",
+    "index_locale": "hi-IN",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9210789210789211,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9210789210789211,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9210789210789211,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9210789210789211,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.939060939060939,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.939060939060939,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.939060939060939,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.939060939060939,
+    "group": "G3",
+    "index_locale": "bn-BD",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9165834165834166,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9165834165834166,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9165834165834166,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9165834165834166,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9315684315684316,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9315684315684316,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9315684315684316,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9315684315684316,
+    "group": "G3",
+    "index_locale": "ta-IN",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.929493545183714,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.929493545183714,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.929493545183714,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.929493545183714,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9404170804369414,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9404170804369414,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9404170804369414,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9404170804369414,
+    "group": "G3",
+    "index_locale": "te-IN",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9310518369401107,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9310518369401107,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9310518369401107,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9310518369401107,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9365878208354304,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9365878208354304,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9365878208354304,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9365878208354304,
+    "group": "G3",
+    "index_locale": "ml-IN",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9282128514056225,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9282128514056225,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9282128514056225,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9282128514056225,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9457831325301205,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9457831325301205,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9457831325301205,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9457831325301205,
+    "group": "G3",
+    "index_locale": "tr-TR",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9355812783090085,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9355812783090085,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9355812783090085,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9355812783090085,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9481630598892803,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9481630598892803,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9481630598892803,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9481630598892803,
+    "group": "G3",
+    "index_locale": "he-IL",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.944944944944945,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.944944944944945,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.944944944944945,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.944944944944945,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9469469469469469,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9469469469469469,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9469469469469469,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9469469469469469,
+    "group": "G3",
+    "index_locale": "el-GR",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9437185929648241,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9437185929648241,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9437185929648241,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9437185929648241,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.950251256281407,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.950251256281407,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.950251256281407,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.950251256281407,
+    "group": "G3",
+    "index_locale": "hu-HU",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9370594159113796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9370594159113796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9370594159113796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9370594159113796,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9496475327291037,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9496475327291037,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9496475327291037,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9496475327291037,
+    "group": "G3",
+    "index_locale": "fi-FI",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8603945371775418,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8603945371775418,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8603945371775418,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8603945371775418,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9200809307030855,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9200809307030855,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9200809307030855,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9200809307030855,
+    "group": "G3",
+    "index_locale": "sw-KE",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8799202790234181,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8799202790234181,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8799202790234181,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8799202790234181,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9133034379671151,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9133034379671151,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9133034379671151,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9133034379671151,
+    "group": "G3",
+    "index_locale": "am-ET",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8618279569892473,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8618279569892473,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8618279569892473,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8618279569892473,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9016129032258065,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9016129032258065,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9016129032258065,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9016129032258065,
+    "group": "G3",
+    "index_locale": "km-KH",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8859692612791275,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8859692612791275,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8859692612791275,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8859692612791275,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9291026276648487,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9291026276648487,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9291026276648487,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9291026276648487,
+    "group": "G3",
+    "index_locale": "my-MM",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.8397177419354839,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.8397177419354839,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.8397177419354839,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.8397177419354839,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9183467741935484,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 8,
+    "coverage": 0.9183467741935484,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 16,
+    "coverage": 0.9183467741935484,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 32,
+    "coverage": 0.9183467741935484,
+    "group": "G3",
+    "index_locale": "jv-ID",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2735991923271075,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2735991923271075,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2735991923271075,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2735991923271075,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "zh-CN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.30175983436853004,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.30175983436853004,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.30175983436853004,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.30175983436853004,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1932,
+    "query_locale": "zh-TW",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.109375,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.109375,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.109375,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.109375,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "ko-KR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.12646608873023968,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.12646608873023968,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.12646608873023968,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.12646608873023968,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1961,
+    "query_locale": "th-TH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.21504290762241293,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.21504290762241293,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.21504290762241293,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.21504290762241293,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1981,
+    "query_locale": "vi-VN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.18259129564782392,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.18259129564782392,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.18259129564782392,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.18259129564782392,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1999,
+    "query_locale": "hi-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.14035964035964035,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.14035964035964035,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.14035964035964035,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.14035964035964035,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "bn-BD",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.15084915084915085,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.15084915084915085,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.15084915084915085,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.15084915084915085,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2002,
+    "query_locale": "ta-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.09632571996027806,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.09632571996027806,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.09632571996027806,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.09632571996027806,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2014,
+    "query_locale": "te-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.08756919979869149,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.08756919979869149,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.08756919979869149,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.08756919979869149,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "ml-IN",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.29518072289156627,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.29518072289156627,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.29518072289156627,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.29518072289156627,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1992,
+    "query_locale": "tr-TR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.11273276295923502,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.11273276295923502,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.11273276295923502,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.11273276295923502,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1987,
+    "query_locale": "he-IL",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2197197197197197,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2197197197197197,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2197197197197197,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2197197197197197,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1998,
+    "query_locale": "el-GR",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2964824120603015,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2964824120603015,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2964824120603015,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2964824120603015,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1990,
+    "query_locale": "hu-HU",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.2326283987915408,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.2326283987915408,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.2326283987915408,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.2326283987915408,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1986,
+    "query_locale": "fi-FI",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.17046029337379867,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.17046029337379867,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.17046029337379867,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.17046029337379867,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1977,
+    "query_locale": "sw-KE",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.08918784255107125,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.08918784255107125,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.08918784255107125,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.08918784255107125,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2007,
+    "query_locale": "am-ET",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.09032258064516129,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.09032258064516129,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.09032258064516129,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.09032258064516129,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1860,
+    "query_locale": "km-KH",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.0961824491819534,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.0961824491819534,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.0961824491819534,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.0961824491819534,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 2017,
+    "query_locale": "my-MM",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 4,
+    "coverage": 0.24243951612903225,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 8,
+    "coverage": 0.24243951612903225,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 16,
+    "coverage": 0.24243951612903225,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "intent-name"
+  },
+  {
+    "K": 32,
+    "coverage": 0.24243951612903225,
+    "group": "G4",
+    "index_locale": "intent-name",
+    "n_queries": 1984,
+    "query_locale": "jv-ID",
+    "retriever": "intent-name"
+  }
+]

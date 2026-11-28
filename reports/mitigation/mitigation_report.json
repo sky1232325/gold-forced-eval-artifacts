@@ -1,0 +1,153 @@
+{
+  "claim": "naive gold-forced F frequently selects the lower-E2E retriever; C*F (and coverage C) agrees with the E2E winner, providing a free, deployable correction.",
+  "design": "coverage-aware correction C*F restores correct retriever ranking (free from gold-forced outputs)",
+  "per_K": {
+    "2": {
+      "CF_agrees_with_E2E_rate": 1.0,
+      "C_agrees_with_E2E_rate": 1.0,
+      "mean_spearman_CF_vs_E2E": 1.0,
+      "mean_spearman_F_vs_E2E": -0.7999999999999999,
+      "naive_F_trap_rate": 1.0,
+      "winner_log": [
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.6075991930060525,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.11701412239408204,
+          "seed": 42
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.6086919973100202,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.11667787491593813,
+          "seed": 43
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.5989408204438467,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.11617350369872226,
+          "seed": 44
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.6042367182246133,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.11617350369872226,
+          "seed": 45
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.609280430396772,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.11381977135171487,
+          "seed": 46
+        }
+      ]
+    },
+    "4": {
+      "CF_agrees_with_E2E_rate": 1.0,
+      "C_agrees_with_E2E_rate": 0.6,
+      "mean_spearman_CF_vs_E2E": 1.0,
+      "mean_spearman_F_vs_E2E": -0.72,
+      "naive_F_trap_rate": 1.0,
+      "winner_log": [
+        {
+          "CF_winner": "multilingual-e5-base",
+          "E2E_winner": "multilingual-e5-base",
+          "E2E_winner_E2E": 0.5637188971082716,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.1512273032952253,
+          "seed": 42
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.5675016812373908,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.15240416946872898,
+          "seed": 43
+        },
+        {
+          "CF_winner": "multilingual-e5-base",
+          "E2E_winner": "multilingual-e5-base",
+          "E2E_winner_E2E": 0.5540517821116342,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.14979825151311366,
+          "seed": 44
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.5551445864156019,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.15131136516476126,
+          "seed": 45
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.5664929388029589,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.1476967047747142,
+          "seed": 46
+        }
+      ]
+    },
+    "8": {
+      "CF_agrees_with_E2E_rate": 0.4,
+      "C_agrees_with_E2E_rate": 0.2,
+      "mean_spearman_CF_vs_E2E": 0.8799999999999999,
+      "mean_spearman_F_vs_E2E": -0.64,
+      "naive_F_trap_rate": 1.0,
+      "winner_log": [
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "multilingual-e5-base",
+          "E2E_winner_E2E": 0.5327000672494956,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.23352387357094823,
+          "seed": 42
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "multilingual-e5-base",
+          "E2E_winner_E2E": 0.5374075319435105,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.23554135843981172,
+          "seed": 43
+        },
+        {
+          "CF_winner": "multilingual-e5-base",
+          "E2E_winner": "multilingual-e5-base",
+          "E2E_winner_E2E": 0.5232010759919301,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.22755548083389376,
+          "seed": 44
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "multilingual-e5-base",
+          "E2E_winner_E2E": 0.523873570948218,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.23041358439811702,
+          "seed": 45
+        },
+        {
+          "CF_winner": "bge-m3",
+          "E2E_winner": "bge-m3",
+          "E2E_winner_E2E": 0.5371553463349025,
+          "F_winner": "e5-base-v2",
+          "F_winner_E2E": 0.23058170813718898,
+          "seed": 46
+        }
+      ]
+    }
+  }
+}

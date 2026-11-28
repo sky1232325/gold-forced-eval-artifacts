@@ -1,0 +1,40 @@
+{
+  "any_low_coverage": false,
+  "any_qualified": true,
+  "decision": "STOP_LOSS",
+  "low_coverage": {
+    "bge-m3": {
+      "locales_low": [],
+      "low_coverage_confirmed": false,
+      "n_low": 0
+    },
+    "multilingual-e5-base": {
+      "locales_low": [],
+      "low_coverage_confirmed": false,
+      "n_low": 0
+    }
+  },
+  "non_strawman": {
+    "bge-m3": {
+      "locales_passed": [
+        "de-DE",
+        "fr-FR",
+        "es-ES",
+        "ja-JP"
+      ],
+      "n_passed": 4,
+      "qualified": true
+    },
+    "multilingual-e5-base": {
+      "locales_passed": [
+        "de-DE",
+        "fr-FR",
+        "es-ES",
+        "ja-JP"
+      ],
+      "n_passed": 4,
+      "qualified": true
+    }
+  },
+  "proceed_to_phase2b": false
+}

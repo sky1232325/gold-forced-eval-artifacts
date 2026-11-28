@@ -1,0 +1,32 @@
+{
+  "cross_split_source_conflicts": {},
+  "locales": {
+    "bn-BD": {
+      "extra_vs_ref": 0,
+      "missing_vs_ref": 0,
+      "n_ids": 16521
+    },
+    "en-US": {
+      "extra_vs_ref": 0,
+      "missing_vs_ref": 0,
+      "n_ids": 16521
+    },
+    "km-KH": {
+      "extra_vs_ref": 0,
+      "missing_vs_ref": 0,
+      "n_ids": 16521
+    },
+    "ta-IN": {
+      "extra_vs_ref": 0,
+      "missing_vs_ref": 0,
+      "n_ids": 16521
+    },
+    "te-IN": {
+      "extra_vs_ref": 0,
+      "missing_vs_ref": 0,
+      "n_ids": 16521
+    }
+  },
+  "n_conflict_source_ids": 0,
+  "reference_locale": "en-US"
+}

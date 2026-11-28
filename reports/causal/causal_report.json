@@ -1,0 +1,41 @@
+{
+  "classifier": "xlmr_ce",
+  "design": "causal distractor-difficulty intervention (gold & coverage fixed)",
+  "per_K": {
+    "2": {
+      "F_easy": 0.96091123066577,
+      "F_hard": 0.6667787491593813,
+      "causal_confirmed": true,
+      "ci_high_pp": 30.464021519838603,
+      "ci_low_pp": 28.370670813718903,
+      "easy_minus_hard_pp": 29.41324815063887,
+      "manipulation_distractor_sim_easy": 0.42786912337351385,
+      "manipulation_distractor_sim_hard": 0.6671812944665361,
+      "n_queries": 11896
+    },
+    "4": {
+      "F_easy": 0.9282952252858103,
+      "F_hard": 0.5600201748486886,
+      "causal_confirmed": true,
+      "ci_high_pp": 37.95393409549428,
+      "ci_low_pp": 35.74310692669805,
+      "easy_minus_hard_pp": 36.82750504371217,
+      "manipulation_distractor_sim_easy": 0.4403428773132041,
+      "manipulation_distractor_sim_hard": 0.645408880471602,
+      "n_queries": 11896
+    },
+    "8": {
+      "F_easy": 0.894502353732347,
+      "F_hard": 0.5224445191661062,
+      "causal_confirmed": true,
+      "ci_high_pp": 38.2901815736382,
+      "ci_low_pp": 36.12138533960995,
+      "easy_minus_hard_pp": 37.205783456624076,
+      "manipulation_distractor_sim_easy": 0.45491791265392234,
+      "manipulation_distractor_sim_hard": 0.6216544221132172,
+      "n_queries": 11896
+    }
+  },
+  "primary_K": 4,
+  "seed": 42
+}

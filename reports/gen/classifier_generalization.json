@@ -1,0 +1,96 @@
+{
+  "n_classifiers": 3,
+  "n_classifiers_generalizing": 3,
+  "per_classifier": {
+    "mbert_ce": {
+      "K4_test_ci_pp": {
+        "ci_high": 22.004034969737727,
+        "ci_low": 20.421948554135845,
+        "draws": 10000,
+        "n_clusters": 2974,
+        "point": 21.207128446536654
+      },
+      "generalizes": true,
+      "per_K": {
+        "2": {
+          "frozen_E2E": "bge-m3|K2",
+          "frozen_F": "e5-base-v2|K2",
+          "mean_test_advantage_pp": 35.78009414929387,
+          "val_divergence_seeds": 5
+        },
+        "4": {
+          "frozen_E2E": "multilingual-e5-base|K4",
+          "frozen_F": "e5-base-v2|K4",
+          "mean_test_advantage_pp": 21.20712844653665,
+          "val_divergence_seeds": 5
+        },
+        "8": {
+          "frozen_E2E": "multilingual-e5-base|K8",
+          "frozen_F": "e5-base-v2|K8",
+          "mean_test_advantage_pp": 9.3728984532616,
+          "val_divergence_seeds": 5
+        }
+      }
+    },
+    "xlmr_ce": {
+      "K4_test_ci_pp": {
+        "ci_high": 41.9788584398117,
+        "ci_low": 39.61155010087424,
+        "draws": 10000,
+        "n_clusters": 2974,
+        "point": 40.79522528581035
+      },
+      "generalizes": true,
+      "per_K": {
+        "2": {
+          "frozen_E2E": "bge-m3|K2",
+          "frozen_F": "e5-base-v2|K2",
+          "mean_test_advantage_pp": 48.9778076664425,
+          "val_divergence_seeds": 5
+        },
+        "4": {
+          "frozen_E2E": "multilingual-e5-base|K4",
+          "frozen_F": "e5-base-v2|K4",
+          "mean_test_advantage_pp": 40.79522528581036,
+          "val_divergence_seeds": 5
+        },
+        "8": {
+          "frozen_E2E": "multilingual-e5-base|K8",
+          "frozen_F": "e5-base-v2|K8",
+          "mean_test_advantage_pp": 29.855413584398114,
+          "val_divergence_seeds": 5
+        }
+      }
+    },
+    "xlmr_pairwise": {
+      "K4_test_ci_pp": {
+        "ci_high": 40.519544384667114,
+        "ci_low": 38.180817081371885,
+        "draws": 10000,
+        "n_clusters": 2974,
+        "point": 39.344317417619365
+      },
+      "generalizes": true,
+      "per_K": {
+        "2": {
+          "frozen_E2E": "bge-m3|K2",
+          "frozen_F": "e5-base-v2|K2",
+          "mean_test_advantage_pp": 47.87995965030262,
+          "val_divergence_seeds": 5
+        },
+        "4": {
+          "frozen_E2E": "bge-m3|K4",
+          "frozen_F": "e5-base-v2|K4",
+          "mean_test_advantage_pp": 39.344317417619365,
+          "val_divergence_seeds": 5
+        },
+        "8": {
+          "frozen_E2E": "multilingual-e5-base|K8",
+          "frozen_F": "e5-base-v2|K8",
+          "mean_test_advantage_pp": 28.32044384667115,
+          "val_divergence_seeds": 5
+        }
+      }
+    }
+  }
+}

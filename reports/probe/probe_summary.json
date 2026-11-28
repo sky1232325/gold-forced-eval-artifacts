@@ -1,0 +1,382 @@
+{
+  "models": {
+    "bge-m3": {
+      "am-ET": {
+        "cross_en": 0.8799,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9133,
+        "sweet_spot": true
+      },
+      "bn-BD": {
+        "cross_en": 0.9211,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9391,
+        "sweet_spot": false
+      },
+      "el-GR": {
+        "cross_en": 0.9449,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9469,
+        "sweet_spot": false
+      },
+      "fi-FI": {
+        "cross_en": 0.9371,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9496,
+        "sweet_spot": false
+      },
+      "he-IL": {
+        "cross_en": 0.9356,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9482,
+        "sweet_spot": false
+      },
+      "hi-IN": {
+        "cross_en": 0.938,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9485,
+        "sweet_spot": false
+      },
+      "hu-HU": {
+        "cross_en": 0.9437,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9503,
+        "sweet_spot": false
+      },
+      "jv-ID": {
+        "cross_en": 0.8397,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9183,
+        "sweet_spot": true
+      },
+      "km-KH": {
+        "cross_en": 0.8618,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9016,
+        "sweet_spot": true
+      },
+      "ko-KR": {
+        "cross_en": 0.9435,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9551,
+        "sweet_spot": false
+      },
+      "ml-IN": {
+        "cross_en": 0.9311,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9366,
+        "sweet_spot": false
+      },
+      "my-MM": {
+        "cross_en": 0.886,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9291,
+        "sweet_spot": true
+      },
+      "sw-KE": {
+        "cross_en": 0.8604,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9201,
+        "sweet_spot": true
+      },
+      "ta-IN": {
+        "cross_en": 0.9166,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9316,
+        "sweet_spot": false
+      },
+      "te-IN": {
+        "cross_en": 0.9295,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9404,
+        "sweet_spot": false
+      },
+      "th-TH": {
+        "cross_en": 0.924,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9434,
+        "sweet_spot": false
+      },
+      "tr-TR": {
+        "cross_en": 0.9282,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9458,
+        "sweet_spot": false
+      },
+      "vi-VN": {
+        "cross_en": 0.9379,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9445,
+        "sweet_spot": false
+      },
+      "zh-CN": {
+        "cross_en": 0.949,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9536,
+        "sweet_spot": false
+      },
+      "zh-TW": {
+        "cross_en": 0.9332,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9498,
+        "sweet_spot": false
+      }
+    },
+    "multilingual-e5-base": {
+      "am-ET": {
+        "cross_en": 0.8226,
+        "low_cross": true,
+        "qualified_same": false,
+        "same": 0.8839,
+        "sweet_spot": false
+      },
+      "bn-BD": {
+        "cross_en": 0.8971,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9191,
+        "sweet_spot": true
+      },
+      "el-GR": {
+        "cross_en": 0.9094,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9379,
+        "sweet_spot": false
+      },
+      "fi-FI": {
+        "cross_en": 0.9008,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9376,
+        "sweet_spot": false
+      },
+      "he-IL": {
+        "cross_en": 0.8817,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9336,
+        "sweet_spot": true
+      },
+      "hi-IN": {
+        "cross_en": 0.9155,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9375,
+        "sweet_spot": false
+      },
+      "hu-HU": {
+        "cross_en": 0.9201,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9322,
+        "sweet_spot": false
+      },
+      "jv-ID": {
+        "cross_en": 0.8322,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9093,
+        "sweet_spot": true
+      },
+      "km-KH": {
+        "cross_en": 0.7435,
+        "low_cross": true,
+        "qualified_same": false,
+        "same": 0.8312,
+        "sweet_spot": false
+      },
+      "ko-KR": {
+        "cross_en": 0.9047,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9486,
+        "sweet_spot": false
+      },
+      "ml-IN": {
+        "cross_en": 0.9099,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9275,
+        "sweet_spot": false
+      },
+      "my-MM": {
+        "cross_en": 0.8751,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9088,
+        "sweet_spot": true
+      },
+      "sw-KE": {
+        "cross_en": 0.8209,
+        "low_cross": true,
+        "qualified_same": false,
+        "same": 0.8907,
+        "sweet_spot": false
+      },
+      "ta-IN": {
+        "cross_en": 0.8891,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9156,
+        "sweet_spot": true
+      },
+      "te-IN": {
+        "cross_en": 0.8808,
+        "low_cross": true,
+        "qualified_same": true,
+        "same": 0.9171,
+        "sweet_spot": true
+      },
+      "th-TH": {
+        "cross_en": 0.9041,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9347,
+        "sweet_spot": false
+      },
+      "tr-TR": {
+        "cross_en": 0.9232,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9443,
+        "sweet_spot": false
+      },
+      "vi-VN": {
+        "cross_en": 0.9157,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9399,
+        "sweet_spot": false
+      },
+      "zh-CN": {
+        "cross_en": 0.9182,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9414,
+        "sweet_spot": false
+      },
+      "zh-TW": {
+        "cross_en": 0.9167,
+        "low_cross": false,
+        "qualified_same": true,
+        "same": 0.9384,
+        "sweet_spot": false
+      }
+    }
+  },
+  "n_sweet_locales_per_model": {
+    "bge-m3": 5,
+    "multilingual-e5-base": 6
+  },
+  "probe_locales": [
+    "zh-CN",
+    "zh-TW",
+    "ko-KR",
+    "th-TH",
+    "vi-VN",
+    "hi-IN",
+    "bn-BD",
+    "ta-IN",
+    "te-IN",
+    "ml-IN",
+    "tr-TR",
+    "he-IL",
+    "el-GR",
+    "hu-HU",
+    "fi-FI",
+    "sw-KE",
+    "am-ET",
+    "km-KH",
+    "my-MM",
+    "jv-ID"
+  ],
+  "sweet_spot_cells": [
+    {
+      "cross_en": 0.8604,
+      "locale": "sw-KE",
+      "model": "bge-m3",
+      "same": 0.9201
+    },
+    {
+      "cross_en": 0.8799,
+      "locale": "am-ET",
+      "model": "bge-m3",
+      "same": 0.9133
+    },
+    {
+      "cross_en": 0.8618,
+      "locale": "km-KH",
+      "model": "bge-m3",
+      "same": 0.9016
+    },
+    {
+      "cross_en": 0.886,
+      "locale": "my-MM",
+      "model": "bge-m3",
+      "same": 0.9291
+    },
+    {
+      "cross_en": 0.8397,
+      "locale": "jv-ID",
+      "model": "bge-m3",
+      "same": 0.9183
+    },
+    {
+      "cross_en": 0.8971,
+      "locale": "bn-BD",
+      "model": "multilingual-e5-base",
+      "same": 0.9191
+    },
+    {
+      "cross_en": 0.8891,
+      "locale": "ta-IN",
+      "model": "multilingual-e5-base",
+      "same": 0.9156
+    },
+    {
+      "cross_en": 0.8808,
+      "locale": "te-IN",
+      "model": "multilingual-e5-base",
+      "same": 0.9171
+    },
+    {
+      "cross_en": 0.8817,
+      "locale": "he-IL",
+      "model": "multilingual-e5-base",
+      "same": 0.9336
+    },
+    {
+      "cross_en": 0.8751,
+      "locale": "my-MM",
+      "model": "multilingual-e5-base",
+      "same": 0.9088
+    },
+    {
+      "cross_en": 0.8322,
+      "locale": "jv-ID",
+      "model": "multilingual-e5-base",
+      "same": 0.9093
+    }
+  ]
+}

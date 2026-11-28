@@ -1,0 +1,201 @@
+{
+  "coverage_K4": {
+    "en": {
+      "bge-base-en-v1.5": {
+        "am-ET": 0.09952925353059852,
+        "jv-ID": 0.30968392737054473,
+        "my-MM": 0.1086079354404842,
+        "sw-KE": 0.21654337592468056
+      },
+      "bge-m3": {
+        "am-ET": 0.8570948217888366,
+        "jv-ID": 0.8187626092804304,
+        "my-MM": 0.886684599865501,
+        "sw-KE": 0.8490248823133827
+      },
+      "e5-base-v2": {
+        "am-ET": 0.09381304640215199,
+        "jv-ID": 0.3043039677202421,
+        "my-MM": 0.11566913248150638,
+        "sw-KE": 0.23234700739744452
+      },
+      "multilingual-e5-base": {
+        "am-ET": 0.8073301950235373,
+        "jv-ID": 0.8147276395427034,
+        "my-MM": 0.8607935440484197,
+        "sw-KE": 0.8170813718897109
+      }
+    },
+    "native": {
+      "bge-base-en-v1.5": {
+        "am-ET": 0.152320107599193,
+        "jv-ID": 0.8641560188298588,
+        "my-MM": 0.16476126429051782,
+        "sw-KE": 0.8601210490921318
+      },
+      "bge-m3": {
+        "am-ET": 0.9112306657700068,
+        "jv-ID": 0.9156018829858776,
+        "my-MM": 0.9273705447209146,
+        "sw-KE": 0.9233355749831876
+      },
+      "e5-base-v2": {
+        "am-ET": 0.16677874915938132,
+        "jv-ID": 0.8772696704774714,
+        "my-MM": 0.14929388029589777,
+        "sw-KE": 0.8503698722259583
+      },
+      "multilingual-e5-base": {
+        "am-ET": 0.8843308675184937,
+        "jv-ID": 0.8934095494283792,
+        "my-MM": 0.9061869535978481,
+        "sw-KE": 0.9018157363819771
+      }
+    }
+  },
+  "design": "native-index control + qualified subset (BUGFIX v2: val-select/test-eval, per-locale subset)",
+  "leakage_check": {
+    "am-ET": {
+      "norm_sha_overlap": 0,
+      "source_id_overlap": 0,
+      "test_n": 2974,
+      "train_n": 11261
+    },
+    "jv-ID": {
+      "norm_sha_overlap": 0,
+      "source_id_overlap": 0,
+      "test_n": 2974,
+      "train_n": 11154
+    },
+    "my-MM": {
+      "norm_sha_overlap": 0,
+      "source_id_overlap": 0,
+      "test_n": 2974,
+      "train_n": 11335
+    },
+    "sw-KE": {
+      "norm_sha_overlap": 0,
+      "source_id_overlap": 0,
+      "test_n": 2974,
+      "train_n": 11115
+    }
+  },
+  "per_K": {
+    "2": {
+      "en_all4": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "bge-m3|K2",
+        "frozen_F": "e5-base-v2|K2",
+        "mean_test_advantage_pp": 48.9778076664425
+      },
+      "en_multilingual_only": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "bge-m3|K2",
+        "frozen_F": "multilingual-e5-base|K2",
+        "mean_test_advantage_pp": 2.0376597175521183
+      },
+      "native_all4": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "bge-m3|K2",
+        "frozen_F": "bge-base-en-v1.5|K2",
+        "mean_test_advantage_pp": 32.05951580363147
+      },
+      "native_multilingual_only": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "bge-m3|K2",
+        "frozen_F": "multilingual-e5-base|K2",
+        "mean_test_advantage_pp": 1.7350369872225957
+      }
+    },
+    "4": {
+      "en_all4": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "multilingual-e5-base|K4",
+        "frozen_F": "e5-base-v2|K4",
+        "mean_test_advantage_pp": 40.79522528581036
+      },
+      "en_multilingual_only": {
+        "divergence_seeds": 2,
+        "frozen_E2E": "multilingual-e5-base|K4",
+        "frozen_F": "multilingual-e5-base|K4",
+        "mean_test_advantage_pp": 0.0
+      },
+      "native_all4": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "multilingual-e5-base|K4",
+        "frozen_F": "bge-base-en-v1.5|K4",
+        "mean_test_advantage_pp": 24.152656355077337
+      },
+      "native_multilingual_only": {
+        "divergence_seeds": 1,
+        "frozen_E2E": "multilingual-e5-base|K4",
+        "frozen_F": "multilingual-e5-base|K4",
+        "mean_test_advantage_pp": 0.0
+      }
+    },
+    "8": {
+      "en_all4": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "multilingual-e5-base|K8",
+        "frozen_F": "e5-base-v2|K8",
+        "mean_test_advantage_pp": 29.855413584398114
+      },
+      "en_multilingual_only": {
+        "divergence_seeds": 2,
+        "frozen_E2E": "multilingual-e5-base|K8",
+        "frozen_F": "multilingual-e5-base|K8",
+        "mean_test_advantage_pp": 0.0
+      },
+      "native_all4": {
+        "divergence_seeds": 5,
+        "frozen_E2E": "multilingual-e5-base|K8",
+        "frozen_F": "bge-base-en-v1.5|K8",
+        "mean_test_advantage_pp": 17.807666442501684
+      },
+      "native_multilingual_only": {
+        "divergence_seeds": 1,
+        "frozen_E2E": "multilingual-e5-base|K8",
+        "frozen_F": "multilingual-e5-base|K8",
+        "mean_test_advantage_pp": 0.0
+      }
+    }
+  },
+  "qualified_subset_native_K4": {
+    "am-ET": {
+      "divergence_seeds": 0,
+      "mean_adv_pp": 0.0,
+      "qualified": [
+        "multilingual-e5-base",
+        "bge-m3"
+      ]
+    },
+    "jv-ID": {
+      "divergence_seeds": 5,
+      "mean_adv_pp": 0.9818426361802324,
+      "qualified": [
+        "bge-base-en-v1.5",
+        "e5-base-v2",
+        "multilingual-e5-base",
+        "bge-m3"
+      ]
+    },
+    "my-MM": {
+      "divergence_seeds": 4,
+      "mean_adv_pp": 0.44384667114996335,
+      "qualified": [
+        "multilingual-e5-base",
+        "bge-m3"
+      ]
+    },
+    "sw-KE": {
+      "divergence_seeds": 5,
+      "mean_adv_pp": 0.3967720242098216,
+      "qualified": [
+        "bge-base-en-v1.5",
+        "e5-base-v2",
+        "multilingual-e5-base",
+        "bge-m3"
+      ]
+    }
+  }
+}

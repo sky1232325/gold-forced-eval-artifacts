@@ -1,0 +1,42 @@
+{
+  "per_seed": [
+    {
+      "seed": 42,
+      "F_winner": "multilingual-e5-base",
+      "E2E_winner": "bge-m3",
+      "divergent": true,
+      "adv_pp": 0.23
+    },
+    {
+      "seed": 43,
+      "F_winner": "multilingual-e5-base",
+      "E2E_winner": "multilingual-e5-base",
+      "divergent": false,
+      "adv_pp": 0.0
+    },
+    {
+      "seed": 44,
+      "F_winner": "multilingual-e5-base",
+      "E2E_winner": "multilingual-e5-base",
+      "divergent": false,
+      "adv_pp": 0.0
+    },
+    {
+      "seed": 45,
+      "F_winner": "multilingual-e5-base",
+      "E2E_winner": "multilingual-e5-base",
+      "divergent": false,
+      "adv_pp": 0.0
+    },
+    {
+      "seed": 46,
+      "F_winner": "multilingual-e5-base",
+      "E2E_winner": "multilingual-e5-base",
+      "divergent": false,
+      "adv_pp": 0.0
+    }
+  ],
+  "divergence_seeds": 1,
+  "mean_adv_all_pp": 0.05,
+  "mean_adv_on_divergent_seeds_pp": 0.23
+}

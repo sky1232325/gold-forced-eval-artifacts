@@ -1,0 +1,19 @@
+{
+  "Q_definition": "E2E(E2Ewinner)-E2E(Fwinner), en-index, K=4, MAIN prereg frozen pair",
+  "frozen_F": "e5-base-v2",
+  "frozen_E2E": "multilingual-e5-base",
+  "main_interval_source": "paired_cluster_ci_pp_seed20261127",
+  "paired_cluster_ci_pp_seed20261127": {
+    "point": 40.79522528581035,
+    "ci_low": 39.62336079354405,
+    "ci_high": 41.97881640887694,
+    "n_clusters": 2974,
+    "draws": 10000
+  },
+  "hierarchical_bootstrap_v3_shared_clusters": {
+    "point_pp": 40.80163971082717,
+    "ci_low_pp": 39.58637357094822,
+    "ci_high_pp": 42.03097679892401
+  },
+  "consistent": true
+}

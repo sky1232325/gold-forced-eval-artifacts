@@ -1,0 +1,146 @@
+[
+  {
+    "K": 4,
+    "coverage": 0.9245754245754245,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "de-DE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9370629370629371,
+    "group": "G3",
+    "index_locale": "de-DE",
+    "n_queries": 2002,
+    "query_locale": "de-DE",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9300804828973843,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1988,
+    "query_locale": "fr-FR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9426559356136821,
+    "group": "G3",
+    "index_locale": "fr-FR",
+    "n_queries": 1988,
+    "query_locale": "fr-FR",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9311903566047213,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1991,
+    "query_locale": "es-ES",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9487694625816173,
+    "group": "G3",
+    "index_locale": "es-ES",
+    "n_queries": 1991,
+    "query_locale": "es-ES",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9230769230769231,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1976,
+    "query_locale": "ja-JP",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9458502024291497,
+    "group": "G3",
+    "index_locale": "ja-JP",
+    "n_queries": 1976,
+    "query_locale": "ja-JP",
+    "retriever": "multilingual-e5-base"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9460539460539461,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 2002,
+    "query_locale": "de-DE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.948051948051948,
+    "group": "G3",
+    "index_locale": "de-DE",
+    "n_queries": 2002,
+    "query_locale": "de-DE",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9406438631790744,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1988,
+    "query_locale": "fr-FR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9476861167002012,
+    "group": "G3",
+    "index_locale": "fr-FR",
+    "n_queries": 1988,
+    "query_locale": "fr-FR",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9482672024108488,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1991,
+    "query_locale": "es-ES",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9497739829231542,
+    "group": "G3",
+    "index_locale": "es-ES",
+    "n_queries": 1991,
+    "query_locale": "es-ES",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.9473684210526315,
+    "group": "G3",
+    "index_locale": "en-US",
+    "n_queries": 1976,
+    "query_locale": "ja-JP",
+    "retriever": "bge-m3"
+  },
+  {
+    "K": 4,
+    "coverage": 0.951417004048583,
+    "group": "G3",
+    "index_locale": "ja-JP",
+    "n_queries": 1976,
+    "query_locale": "ja-JP",
+    "retriever": "bge-m3"
+  }
+]

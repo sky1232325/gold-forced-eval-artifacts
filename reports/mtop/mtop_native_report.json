@@ -1,0 +1,208 @@
+{
+  "dataset": "MTOP",
+  "leakage_check": {
+    "hi": {
+      "sid_overlap": 0,
+      "sha_overlap": 0
+    },
+    "th": {
+      "sid_overlap": 0,
+      "sha_overlap": 0
+    },
+    "de": {
+      "sid_overlap": 0,
+      "sha_overlap": 0
+    },
+    "es": {
+      "sid_overlap": 0,
+      "sha_overlap": 0
+    },
+    "fr": {
+      "sid_overlap": 0,
+      "sha_overlap": 0
+    }
+  },
+  "per_K": {
+    "K2": {
+      "en_all4": {
+        "F_winner": "bge-base-en-v1.5",
+        "E2E_winner": "bge-m3",
+        "div": 5,
+        "mean_adv_pp": 51.85
+      },
+      "en_multilingual_only": {
+        "F_winner": "multilingual-e5-base",
+        "E2E_winner": "bge-m3",
+        "div": 4,
+        "mean_adv_pp": 2.59
+      },
+      "native_all4": {
+        "F_winner": "bge-base-en-v1.5",
+        "E2E_winner": "bge-m3",
+        "div": 5,
+        "mean_adv_pp": 20.49
+      },
+      "native_multilingual_only": {
+        "F_winner": "multilingual-e5-base",
+        "E2E_winner": "bge-m3",
+        "div": 3,
+        "mean_adv_pp": 1.1
+      }
+    },
+    "K4": {
+      "en_all4": {
+        "F_winner": "bge-base-en-v1.5",
+        "E2E_winner": "bge-m3",
+        "div": 5,
+        "mean_adv_pp": 41.44
+      },
+      "en_multilingual_only": {
+        "F_winner": "multilingual-e5-base",
+        "E2E_winner": "bge-m3",
+        "div": 3,
+        "mean_adv_pp": 1.09
+      },
+      "native_all4": {
+        "F_winner": "bge-base-en-v1.5",
+        "E2E_winner": "bge-m3",
+        "div": 5,
+        "mean_adv_pp": 14.52
+      },
+      "native_multilingual_only": {
+        "F_winner": "bge-m3",
+        "E2E_winner": "bge-m3",
+        "div": 0,
+        "mean_adv_pp": 0.0
+      }
+    },
+    "K8": {
+      "en_all4": {
+        "F_winner": "bge-base-en-v1.5",
+        "E2E_winner": "bge-m3",
+        "div": 5,
+        "mean_adv_pp": 28.59
+      },
+      "en_multilingual_only": {
+        "F_winner": "bge-m3",
+        "E2E_winner": "bge-m3",
+        "div": 1,
+        "mean_adv_pp": 0.0
+      },
+      "native_all4": {
+        "F_winner": "e5-base-v2",
+        "E2E_winner": "bge-m3",
+        "div": 5,
+        "mean_adv_pp": 8.44
+      },
+      "native_multilingual_only": {
+        "F_winner": "bge-m3",
+        "E2E_winner": "bge-m3",
+        "div": 0,
+        "mean_adv_pp": 0.0
+      }
+    }
+  },
+  "qualified_subset": {
+    "hi": {
+      "subset": [
+        "bge-base-en-v1.5",
+        "e5-base-v2",
+        "multilingual-e5-base",
+        "bge-m3"
+      ],
+      "mean_adv_pp": 12.27
+    },
+    "th": {
+      "subset": [
+        "multilingual-e5-base",
+        "bge-m3"
+      ],
+      "mean_adv_pp": 0.11
+    },
+    "de": {
+      "subset": [
+        "bge-base-en-v1.5",
+        "e5-base-v2",
+        "multilingual-e5-base",
+        "bge-m3"
+      ],
+      "mean_adv_pp": 2.09
+    },
+    "es": {
+      "subset": [
+        "bge-base-en-v1.5",
+        "e5-base-v2",
+        "multilingual-e5-base",
+        "bge-m3"
+      ],
+      "mean_adv_pp": 1.01
+    },
+    "fr": {
+      "subset": [
+        "bge-base-en-v1.5",
+        "e5-base-v2",
+        "multilingual-e5-base",
+        "bge-m3"
+      ],
+      "mean_adv_pp": 1.19
+    }
+  },
+  "per_locale_coverage_native": {
+    "bge-base-en-v1.5": {
+      "hi": 0.779,
+      "th": 0.333,
+      "de": 0.93,
+      "es": 0.949,
+      "fr": 0.937
+    },
+    "e5-base-v2": {
+      "hi": 0.8,
+      "th": 0.36,
+      "de": 0.936,
+      "es": 0.947,
+      "fr": 0.936
+    },
+    "multilingual-e5-base": {
+      "hi": 0.97,
+      "th": 0.971,
+      "de": 0.97,
+      "es": 0.978,
+      "fr": 0.97
+    },
+    "bge-m3": {
+      "hi": 0.974,
+      "th": 0.98,
+      "de": 0.979,
+      "es": 0.984,
+      "fr": 0.979
+    }
+  },
+  "dose_response_5pt": [
+    {
+      "loc": "th",
+      "coverage_spread": 0.009,
+      "regret_pp": 0.11
+    },
+    {
+      "loc": "es",
+      "coverage_spread": 0.037,
+      "regret_pp": 1.01
+    },
+    {
+      "loc": "fr",
+      "coverage_spread": 0.043,
+      "regret_pp": 1.19
+    },
+    {
+      "loc": "de",
+      "coverage_spread": 0.049,
+      "regret_pp": 2.09
+    },
+    {
+      "loc": "hi",
+      "coverage_spread": 0.195,
+      "regret_pp": 12.27
+    }
+  ],
+  "boundary_statement": "regret scales with residual coverage spread (~40-60x spread); comparable-coverage subsets (spread<=0.05) give ~1-2 pp; th (spread 0.009) 0.11 pp"
+}

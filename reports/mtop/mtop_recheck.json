@@ -1,0 +1,51 @@
+{
+  "high_resource_de_es_fr": {
+    "coverage_K4_actual_winners": {
+      "de": {
+        "bge-base-en-v1.5": 0.6007326007326007,
+        "bge-m3": 0.9732318963088193,
+        "e5-base-v2": 0.6892082276697661
+      },
+      "es": {
+        "bge-base-en-v1.5": 0.6871247498332221,
+        "bge-m3": 0.9799866577718479,
+        "e5-base-v2": 0.7511674449633089
+      },
+      "fr": {
+        "bge-base-en-v1.5": 0.667710616974632,
+        "bge-m3": 0.9746320075164421,
+        "e5-base-v2": 0.722831193235202
+      }
+    },
+    "frozen_E2E": "bge-m3",
+    "frozen_F": "bge-base-en-v1.5",
+    "macro_mean_over_locales_pp": 25.471615862938926,
+    "pooled_cluster_ci_pp": [
+      24.591429923844085,
+      26.756903017559786
+    ],
+    "pooled_perexample_Q_pp": 25.6694045174538
+  },
+  "low_resource_hi_th": {
+    "coverage_K4_actual_winners": {
+      "hi": {
+        "bge-base-en-v1.5": 0.18501254930082467,
+        "bge-m3": 0.9741842954463966,
+        "e5-base-v2": 0.37755467909645035
+      },
+      "th": {
+        "bge-base-en-v1.5": 0.2112115732368897,
+        "bge-m3": 0.9714285714285713,
+        "e5-base-v2": 0.2824593128390597
+      }
+    },
+    "frozen_E2E": "bge-m3",
+    "frozen_F": "bge-base-en-v1.5",
+    "macro_mean_over_locales_pp": 65.39852572460784,
+    "pooled_cluster_ci_pp": [
+      64.04406035483056,
+      66.77699488319602
+    ],
+    "pooled_perexample_Q_pp": 65.39791141519625
+  }
+}

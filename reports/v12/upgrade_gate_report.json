@@ -1,0 +1,37 @@
+{
+  "advantage_cluster_ci": {
+    "ci_high": 0.0,
+    "ci_low": 0.0,
+    "draws": 10000,
+    "n_clusters": 2974,
+    "point": 0.0
+  },
+  "advantage_pp": 0.0,
+  "c2_detail": {
+    "mbert_ce": {
+      "locales_passed": 0,
+      "ok": false,
+      "seeds_passed": 0
+    },
+    "xlmr_ce": {
+      "locales_passed": 0,
+      "ok": false,
+      "seeds_passed": 0
+    },
+    "xlmr_pairwise": {
+      "locales_passed": 0,
+      "ok": false,
+      "seeds_passed": 0
+    }
+  },
+  "conditions": {
+    "C1_low_coverage_gate": true,
+    "C2_sign_reversal": false,
+    "C3_selection_divergence": false,
+    "C4_advantage_ci": false,
+    "C5_integrity": true
+  },
+  "decision": "KEEP_FINDINGS_VERSION",
+  "divergence_seeds": 0,
+  "upgrade_gate": "FAIL"
+}

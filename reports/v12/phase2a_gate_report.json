@@ -1,0 +1,38 @@
+{
+  "any_low_coverage": true,
+  "any_qualified": true,
+  "decision": "PROCEED",
+  "low_coverage": {
+    "bge-m3": {
+      "locales_low": [
+        "sw-KE",
+        "am-ET",
+        "my-MM",
+        "jv-ID"
+      ],
+      "low_coverage_confirmed": true,
+      "n_low": 4
+    }
+  },
+  "non_strawman": {
+    "bge-m3": {
+      "locales_passed": [
+        "sw-KE",
+        "am-ET",
+        "my-MM",
+        "jv-ID"
+      ],
+      "n_passed": 4,
+      "qualified": true
+    },
+    "multilingual-e5-base": {
+      "locales_passed": [
+        "my-MM",
+        "jv-ID"
+      ],
+      "n_passed": 2,
+      "qualified": false
+    }
+  },
+  "proceed_to_phase2b": true
+}

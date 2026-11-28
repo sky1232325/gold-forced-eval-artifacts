@@ -1,0 +1,167 @@
+{
+  "mbert_ce|42": {
+    "am-ET.test": "outputs_v12\\scores_mbert_ce_seed42_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_mbert_ce_seed42_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_mbert_ce_seed42_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_mbert_ce_seed42_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_mbert_ce_seed42_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_mbert_ce_seed42_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_mbert_ce_seed42_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_mbert_ce_seed42_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_mbert_ce_seed42_sw-KE_validation.npz"
+  },
+  "mbert_ce|43": {
+    "am-ET.test": "outputs_v12\\scores_mbert_ce_seed43_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_mbert_ce_seed43_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_mbert_ce_seed43_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_mbert_ce_seed43_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_mbert_ce_seed43_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_mbert_ce_seed43_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_mbert_ce_seed43_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_mbert_ce_seed43_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_mbert_ce_seed43_sw-KE_validation.npz"
+  },
+  "mbert_ce|44": {
+    "am-ET.test": "outputs_v12\\scores_mbert_ce_seed44_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_mbert_ce_seed44_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_mbert_ce_seed44_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_mbert_ce_seed44_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_mbert_ce_seed44_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_mbert_ce_seed44_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_mbert_ce_seed44_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_mbert_ce_seed44_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_mbert_ce_seed44_sw-KE_validation.npz"
+  },
+  "mbert_ce|45": {
+    "am-ET.test": "outputs_v12\\scores_mbert_ce_seed45_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_mbert_ce_seed45_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_mbert_ce_seed45_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_mbert_ce_seed45_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_mbert_ce_seed45_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_mbert_ce_seed45_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_mbert_ce_seed45_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_mbert_ce_seed45_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_mbert_ce_seed45_sw-KE_validation.npz"
+  },
+  "mbert_ce|46": {
+    "am-ET.test": "outputs_v12\\scores_mbert_ce_seed46_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_mbert_ce_seed46_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_mbert_ce_seed46_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_mbert_ce_seed46_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_mbert_ce_seed46_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_mbert_ce_seed46_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_mbert_ce_seed46_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_mbert_ce_seed46_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_mbert_ce_seed46_sw-KE_validation.npz"
+  },
+  "xlmr_ce|42": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_ce_seed42_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_ce_seed42_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_ce_seed42_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_ce_seed42_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_ce_seed42_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_ce_seed42_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_ce_seed42_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_ce_seed42_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_ce_seed42_sw-KE_validation.npz"
+  },
+  "xlmr_ce|43": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_ce_seed43_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_ce_seed43_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_ce_seed43_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_ce_seed43_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_ce_seed43_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_ce_seed43_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_ce_seed43_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_ce_seed43_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_ce_seed43_sw-KE_validation.npz"
+  },
+  "xlmr_ce|44": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_ce_seed44_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_ce_seed44_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_ce_seed44_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_ce_seed44_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_ce_seed44_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_ce_seed44_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_ce_seed44_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_ce_seed44_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_ce_seed44_sw-KE_validation.npz"
+  },
+  "xlmr_ce|45": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_ce_seed45_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_ce_seed45_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_ce_seed45_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_ce_seed45_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_ce_seed45_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_ce_seed45_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_ce_seed45_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_ce_seed45_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_ce_seed45_sw-KE_validation.npz"
+  },
+  "xlmr_ce|46": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_ce_seed46_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_ce_seed46_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_ce_seed46_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_ce_seed46_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_ce_seed46_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_ce_seed46_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_ce_seed46_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_ce_seed46_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_ce_seed46_sw-KE_validation.npz"
+  },
+  "xlmr_pairwise|42": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_pairwise_seed42_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_pairwise_seed42_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_pairwise_seed42_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_pairwise_seed42_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_pairwise_seed42_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_pairwise_seed42_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_pairwise_seed42_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_pairwise_seed42_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_pairwise_seed42_sw-KE_validation.npz"
+  },
+  "xlmr_pairwise|43": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_pairwise_seed43_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_pairwise_seed43_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_pairwise_seed43_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_pairwise_seed43_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_pairwise_seed43_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_pairwise_seed43_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_pairwise_seed43_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_pairwise_seed43_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_pairwise_seed43_sw-KE_validation.npz"
+  },
+  "xlmr_pairwise|44": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_pairwise_seed44_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_pairwise_seed44_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_pairwise_seed44_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_pairwise_seed44_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_pairwise_seed44_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_pairwise_seed44_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_pairwise_seed44_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_pairwise_seed44_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_pairwise_seed44_sw-KE_validation.npz"
+  },
+  "xlmr_pairwise|45": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_pairwise_seed45_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_pairwise_seed45_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_pairwise_seed45_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_pairwise_seed45_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_pairwise_seed45_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_pairwise_seed45_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_pairwise_seed45_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_pairwise_seed45_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_pairwise_seed45_sw-KE_validation.npz"
+  },
+  "xlmr_pairwise|46": {
+    "am-ET.test": "outputs_v12\\scores_xlmr_pairwise_seed46_am-ET_test.npz",
+    "am-ET.validation": "outputs_v12\\scores_xlmr_pairwise_seed46_am-ET_validation.npz",
+    "en-US.validation": "outputs_v12\\scores_xlmr_pairwise_seed46_en-US_validation.npz",
+    "jv-ID.test": "outputs_v12\\scores_xlmr_pairwise_seed46_jv-ID_test.npz",
+    "jv-ID.validation": "outputs_v12\\scores_xlmr_pairwise_seed46_jv-ID_validation.npz",
+    "my-MM.test": "outputs_v12\\scores_xlmr_pairwise_seed46_my-MM_test.npz",
+    "my-MM.validation": "outputs_v12\\scores_xlmr_pairwise_seed46_my-MM_validation.npz",
+    "sw-KE.test": "outputs_v12\\scores_xlmr_pairwise_seed46_sw-KE_test.npz",
+    "sw-KE.validation": "outputs_v12\\scores_xlmr_pairwise_seed46_sw-KE_validation.npz"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "locales": {
+    "am-ET": {
+      "label_conflicts_in_test_dups": 3,
+      "removed_train": 253,
+      "removed_val": 26,
+      "test": 2974,
+      "test_internal_dup_groups": 21,
+      "train_after": 11261,
+      "train_before": 11514,
+      "val_after": 2007,
+      "val_before": 2033
+    },
+    "bn-BD": {
+      "label_conflicts_in_test_dups": 2,
+      "removed_train": 305,
+      "removed_val": 31,
+      "test": 2974,
+      "test_internal_dup_groups": 27,
+      "train_after": 11209,
+      "train_before": 11514,
+      "val_after": 2002,
+      "val_before": 2033
+    },
+    "el-GR": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 315,
+      "removed_val": 35,
+      "test": 2974,
+      "test_internal_dup_groups": 22,
+      "train_after": 11199,
+      "train_before": 11514,
+      "val_after": 1998,
+      "val_before": 2033
+    },
+    "en-US": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 34,
+      "removed_val": 5,
+      "test": 2974,
+      "test_internal_dup_groups": 4,
+      "train_after": 11480,
+      "train_before": 11514,
+      "val_after": 2028,
+      "val_before": 2033
+    },
+    "fi-FI": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 410,
+      "removed_val": 47,
+      "test": 2974,
+      "test_internal_dup_groups": 33,
+      "train_after": 11104,
+      "train_before": 11514,
+      "val_after": 1986,
+      "val_before": 2033
+    },
+    "he-IL": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 313,
+      "removed_val": 46,
+      "test": 2974,
+      "test_internal_dup_groups": 25,
+      "train_after": 11201,
+      "train_before": 11514,
+      "val_after": 1987,
+      "val_before": 2033
+    },
+    "hi-IN": {
+      "label_conflicts_in_test_dups": 2,
+      "removed_train": 318,
+      "removed_val": 34,
+      "test": 2974,
+      "test_internal_dup_groups": 26,
+      "train_after": 11196,
+      "train_before": 11514,
+      "val_after": 1999,
+      "val_before": 2033
+    },
+    "hu-HU": {
+      "label_conflicts_in_test_dups": 2,
+      "removed_train": 400,
+      "removed_val": 43,
+      "test": 2974,
+      "test_internal_dup_groups": 44,
+      "train_after": 11114,
+      "train_before": 11514,
+      "val_after": 1990,
+      "val_before": 2033
+    },
+    "jv-ID": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 360,
+      "removed_val": 49,
+      "test": 2974,
+      "test_internal_dup_groups": 36,
+      "train_after": 11154,
+      "train_before": 11514,
+      "val_after": 1984,
+      "val_before": 2033
+    },
+    "km-KH": {
+      "label_conflicts_in_test_dups": 34,
+      "removed_train": 1217,
+      "removed_val": 173,
+      "test": 2974,
+      "test_internal_dup_groups": 94,
+      "train_after": 10297,
+      "train_before": 11514,
+      "val_after": 1860,
+      "val_before": 2033
+    },
+    "ko-KR": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 435,
+      "removed_val": 49,
+      "test": 2974,
+      "test_internal_dup_groups": 42,
+      "train_after": 11079,
+      "train_before": 11514,
+      "val_after": 1984,
+      "val_before": 2033
+    },
+    "ml-IN": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 349,
+      "removed_val": 46,
+      "test": 2974,
+      "test_internal_dup_groups": 30,
+      "train_after": 11165,
+      "train_before": 11514,
+      "val_after": 1987,
+      "val_before": 2033
+    },
+    "my-MM": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 179,
+      "removed_val": 16,
+      "test": 2974,
+      "test_internal_dup_groups": 13,
+      "train_after": 11335,
+      "train_before": 11514,
+      "val_after": 2017,
+      "val_before": 2033
+    },
+    "sw-KE": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 399,
+      "removed_val": 56,
+      "test": 2974,
+      "test_internal_dup_groups": 30,
+      "train_after": 11115,
+      "train_before": 11514,
+      "val_after": 1977,
+      "val_before": 2033
+    },
+    "ta-IN": {
+      "label_conflicts_in_test_dups": 3,
+      "removed_train": 317,
+      "removed_val": 31,
+      "test": 2974,
+      "test_internal_dup_groups": 25,
+      "train_after": 11197,
+      "train_before": 11514,
+      "val_after": 2002,
+      "val_before": 2033
+    },
+    "te-IN": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 172,
+      "removed_val": 19,
+      "test": 2974,
+      "test_internal_dup_groups": 8,
+      "train_after": 11342,
+      "train_before": 11514,
+      "val_after": 2014,
+      "val_before": 2033
+    },
+    "th-TH": {
+      "label_conflicts_in_test_dups": 8,
+      "removed_train": 609,
+      "removed_val": 72,
+      "test": 2974,
+      "test_internal_dup_groups": 47,
+      "train_after": 10905,
+      "train_before": 11514,
+      "val_after": 1961,
+      "val_before": 2033
+    },
+    "tr-TR": {
+      "label_conflicts_in_test_dups": 0,
+      "removed_train": 385,
+      "removed_val": 41,
+      "test": 2974,
+      "test_internal_dup_groups": 30,
+      "train_after": 11129,
+      "train_before": 11514,
+      "val_after": 1992,
+      "val_before": 2033
+    },
+    "vi-VN": {
+      "label_conflicts_in_test_dups": 1,
+      "removed_train": 472,
+      "removed_val": 52,
+      "test": 2974,
+      "test_internal_dup_groups": 36,
+      "train_after": 11042,
+      "train_before": 11514,
+      "val_after": 1981,
+      "val_before": 2033
+    },
+    "zh-CN": {
+      "label_conflicts_in_test_dups": 4,
+      "removed_train": 510,
+      "removed_val": 52,
+      "test": 2974,
+      "test_internal_dup_groups": 40,
+      "train_after": 11004,
+      "train_before": 11514,
+      "val_after": 1981,
+      "val_before": 2033
+    },
+    "zh-TW": {
+      "label_conflicts_in_test_dups": 11,
+      "removed_train": 764,
+      "removed_val": 101,
+      "test": 2974,
+      "test_internal_dup_groups": 61,
+      "train_after": 10750,
+      "train_before": 11514,
+      "val_after": 1932,
+      "val_before": 2033
+    }
+  },
+  "removed_train_total": 8516,
+  "removed_val_total": 1024
+}
