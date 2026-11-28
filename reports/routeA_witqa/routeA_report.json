@@ -1,0 +1,223 @@
+{
+ "design": "WiTQA top-1 public runs; reader Flan-T5-small (local); E=EM(natural top-1), F=EM(gold+top-1 distractor); C=gold-in-top1",
+ "model": "D:\\models\\flan-t5-small",
+ "n": 5000,
+ "seed": 20261128,
+ "per_retriever": {
+  "BM25": {
+   "E": 0.2777999937534332,
+   "F": 0.2919999957084656,
+   "C": 0.5830000042915344
+  },
+  "Contriever": {
+   "E": 0.3946000039577484,
+   "F": 0.5333999991416931,
+   "C": 0.5564000010490417
+  },
+  "BGE-large": {
+   "E": 0.3903999924659729,
+   "F": 0.3472000062465668,
+   "C": 0.7680000066757202
+  },
+  "GTR-large": {
+   "E": 0.3898000121116638,
+   "F": 0.36079999804496765,
+   "C": 0.6966000199317932
+  },
+  "GTR-xl": {
+   "E": 0.3959999978542328,
+   "F": 0.36239999532699585,
+   "C": 0.7307999730110168
+  }
+ },
+ "ci95": {
+  "BM25": {
+   "E95": [
+    0.265795,
+    0.2908
+   ],
+   "F95": [
+    0.2792,
+    0.3046
+   ]
+  },
+  "Contriever": {
+   "E95": [
+    0.38139500000000004,
+    0.408
+   ],
+   "F95": [
+    0.5192,
+    0.5478
+   ]
+  },
+  "BGE-large": {
+   "E95": [
+    0.37739500000000004,
+    0.404
+   ],
+   "F95": [
+    0.3344,
+    0.3604
+   ]
+  },
+  "GTR-large": {
+   "E95": [
+    0.376,
+    0.40380499999999997
+   ],
+   "F95": [
+    0.34759500000000004,
+    0.3746
+   ]
+  },
+  "GTR-xl": {
+   "E95": [
+    0.3826,
+    0.4098
+   ],
+   "F95": [
+    0.349,
+    0.3754
+   ]
+  }
+ },
+ "pairwise": [
+  {
+   "pair": [
+    "BM25",
+    "Contriever"
+   ],
+   "dE_pp": -11.68,
+   "dF_pp": -24.14,
+   "E_winner": "Contriever",
+   "F_winner": "Contriever",
+   "inverted": false,
+   "regret_pp": 11.68
+  },
+  {
+   "pair": [
+    "BM25",
+    "BGE-large"
+   ],
+   "dE_pp": -11.26,
+   "dF_pp": -5.52,
+   "E_winner": "BGE-large",
+   "F_winner": "BGE-large",
+   "inverted": false,
+   "regret_pp": 11.26
+  },
+  {
+   "pair": [
+    "BM25",
+    "GTR-large"
+   ],
+   "dE_pp": -11.2,
+   "dF_pp": -6.88,
+   "E_winner": "GTR-large",
+   "F_winner": "GTR-large",
+   "inverted": false,
+   "regret_pp": 11.2
+  },
+  {
+   "pair": [
+    "BM25",
+    "GTR-xl"
+   ],
+   "dE_pp": -11.82,
+   "dF_pp": -7.04,
+   "E_winner": "GTR-xl",
+   "F_winner": "GTR-xl",
+   "inverted": false,
+   "regret_pp": 11.82
+  },
+  {
+   "pair": [
+    "Contriever",
+    "BGE-large"
+   ],
+   "dE_pp": 0.42,
+   "dF_pp": 18.62,
+   "E_winner": "Contriever",
+   "F_winner": "Contriever",
+   "inverted": false,
+   "regret_pp": 0.42
+  },
+  {
+   "pair": [
+    "Contriever",
+    "GTR-large"
+   ],
+   "dE_pp": 0.48,
+   "dF_pp": 17.26,
+   "E_winner": "Contriever",
+   "F_winner": "Contriever",
+   "inverted": false,
+   "regret_pp": 0.48
+  },
+  {
+   "pair": [
+    "Contriever",
+    "GTR-xl"
+   ],
+   "dE_pp": -0.14,
+   "dF_pp": 17.1,
+   "E_winner": "GTR-xl",
+   "F_winner": "Contriever",
+   "inverted": true,
+   "regret_pp": 0.14
+  },
+  {
+   "pair": [
+    "BGE-large",
+    "GTR-large"
+   ],
+   "dE_pp": 0.06,
+   "dF_pp": -1.36,
+   "E_winner": "BGE-large",
+   "F_winner": "GTR-large",
+   "inverted": true,
+   "regret_pp": 0.06
+  },
+  {
+   "pair": [
+    "BGE-large",
+    "GTR-xl"
+   ],
+   "dE_pp": -0.56,
+   "dF_pp": -1.52,
+   "E_winner": "GTR-xl",
+   "F_winner": "GTR-xl",
+   "inverted": false,
+   "regret_pp": 0.56
+  },
+  {
+   "pair": [
+    "GTR-large",
+    "GTR-xl"
+   ],
+   "dE_pp": -0.62,
+   "dF_pp": -0.16,
+   "E_winner": "GTR-xl",
+   "F_winner": "GTR-xl",
+   "inverted": false,
+   "regret_pp": 0.62
+  }
+ ],
+ "inverted_pairs": 2,
+ "total_pairs": 10,
+ "E_ranking": [
+  "GTR-xl",
+  "Contriever",
+  "BGE-large",
+  "GTR-large",
+  "BM25"
+ ],
+ "F_ranking": [
+  "Contriever",
+  "GTR-xl",
+  "GTR-large",
+  "BGE-large",
+  "BM25"
+ ]
+}
