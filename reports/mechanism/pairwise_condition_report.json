@@ -1,0 +1,2000 @@
+{
+  "appendix_table_seed_mean": {
+    "am-ET": {
+      "LaBSE": {
+        "C": 0.9136,
+        "E": 0.563,
+        "F": 0.594,
+        "F_cov": 0.6163,
+        "F_unc": 0.3588,
+        "U": 0.031
+      },
+      "bge-base-en-v1.5": {
+        "C": 0.0995,
+        "E": 0.0856,
+        "F": 0.6915,
+        "F_cov": 0.8601,
+        "F_unc": 0.6728,
+        "U": 0.6059
+      },
+      "bge-m3": {
+        "C": 0.8571,
+        "E": 0.5399,
+        "F": 0.5764,
+        "F_cov": 0.63,
+        "F_unc": 0.2551,
+        "U": 0.0364
+      },
+      "e5-base-v2": {
+        "C": 0.0938,
+        "E": 0.0738,
+        "F": 0.7895,
+        "F_cov": 0.7871,
+        "F_unc": 0.7898,
+        "U": 0.7157
+      },
+      "multilingual-e5-base": {
+        "C": 0.8073,
+        "E": 0.5279,
+        "F": 0.5936,
+        "F_cov": 0.6539,
+        "F_unc": 0.341,
+        "U": 0.0657
+      },
+      "multilingual-e5-large": {
+        "C": 0.843,
+        "E": 0.5449,
+        "F": 0.6042,
+        "F_cov": 0.6464,
+        "F_unc": 0.3777,
+        "U": 0.0593
+      },
+      "multilingual-e5-small": {
+        "C": 0.7949,
+        "E": 0.5327,
+        "F": 0.6097,
+        "F_cov": 0.6701,
+        "F_unc": 0.3754,
+        "U": 0.077
+      },
+      "paraphrase-multilingual-MiniLM-L12-v2": {
+        "C": 0.3342,
+        "E": 0.2794,
+        "F": 0.7247,
+        "F_cov": 0.8358,
+        "F_unc": 0.669,
+        "U": 0.4454
+      }
+    },
+    "jv-ID": {
+      "LaBSE": {
+        "C": 0.8813,
+        "E": 0.5607,
+        "F": 0.5984,
+        "F_cov": 0.6362,
+        "F_unc": 0.3178,
+        "U": 0.0377
+      },
+      "bge-base-en-v1.5": {
+        "C": 0.3097,
+        "E": 0.2395,
+        "F": 0.6755,
+        "F_cov": 0.7733,
+        "F_unc": 0.6317,
+        "U": 0.436
+      },
+      "bge-m3": {
+        "C": 0.8188,
+        "E": 0.5313,
+        "F": 0.5767,
+        "F_cov": 0.6489,
+        "F_unc": 0.2508,
+        "U": 0.0455
+      },
+      "e5-base-v2": {
+        "C": 0.3043,
+        "E": 0.234,
+        "F": 0.6974,
+        "F_cov": 0.7688,
+        "F_unc": 0.6662,
+        "U": 0.4635
+      },
+      "multilingual-e5-base": {
+        "C": 0.8147,
+        "E": 0.5375,
+        "F": 0.5958,
+        "F_cov": 0.6597,
+        "F_unc": 0.3147,
+        "U": 0.0583
+      },
+      "multilingual-e5-large": {
+        "C": 0.8665,
+        "E": 0.5599,
+        "F": 0.601,
+        "F_cov": 0.6461,
+        "F_unc": 0.3083,
+        "U": 0.0412
+      },
+      "multilingual-e5-small": {
+        "C": 0.7498,
+        "E": 0.5235,
+        "F": 0.6161,
+        "F_cov": 0.6981,
+        "F_unc": 0.3704,
+        "U": 0.0927
+      },
+      "paraphrase-multilingual-MiniLM-L12-v2": {
+        "C": 0.5198,
+        "E": 0.3898,
+        "F": 0.6385,
+        "F_cov": 0.7499,
+        "F_unc": 0.5179,
+        "U": 0.2487
+      }
+    },
+    "my-MM": {
+      "LaBSE": {
+        "C": 0.9085,
+        "E": 0.6629,
+        "F": 0.6958,
+        "F_cov": 0.7297,
+        "F_unc": 0.3588,
+        "U": 0.0328
+      },
+      "bge-base-en-v1.5": {
+        "C": 0.1086,
+        "E": 0.0905,
+        "F": 0.8529,
+        "F_cov": 0.8328,
+        "F_unc": 0.8554,
+        "U": 0.7625
+      },
+      "bge-m3": {
+        "C": 0.8867,
+        "E": 0.6385,
+        "F": 0.6718,
+        "F_cov": 0.7201,
+        "F_unc": 0.2938,
+        "U": 0.0333
+      },
+      "e5-base-v2": {
+        "C": 0.1157,
+        "E": 0.0973,
+        "F": 0.8746,
+        "F_cov": 0.8413,
+        "F_unc": 0.879,
+        "U": 0.7773
+      },
+      "multilingual-e5-base": {
+        "C": 0.8608,
+        "E": 0.6354,
+        "F": 0.689,
+        "F_cov": 0.7381,
+        "F_unc": 0.3855,
+        "U": 0.0537
+      },
+      "multilingual-e5-large": {
+        "C": 0.8793,
+        "E": 0.6495,
+        "F": 0.6953,
+        "F_cov": 0.7387,
+        "F_unc": 0.3794,
+        "U": 0.0458
+      },
+      "multilingual-e5-small": {
+        "C": 0.8319,
+        "E": 0.627,
+        "F": 0.7,
+        "F_cov": 0.7538,
+        "F_unc": 0.434,
+        "U": 0.073
+      },
+      "paraphrase-multilingual-MiniLM-L12-v2": {
+        "C": 0.8077,
+        "E": 0.6143,
+        "F": 0.7071,
+        "F_cov": 0.7605,
+        "F_unc": 0.4825,
+        "U": 0.0928
+      }
+    },
+    "sw-KE": {
+      "LaBSE": {
+        "C": 0.9055,
+        "E": 0.5623,
+        "F": 0.598,
+        "F_cov": 0.621,
+        "F_unc": 0.3772,
+        "U": 0.0356
+      },
+      "bge-base-en-v1.5": {
+        "C": 0.2165,
+        "E": 0.1712,
+        "F": 0.6713,
+        "F_cov": 0.7907,
+        "F_unc": 0.6383,
+        "U": 0.5001
+      },
+      "bge-m3": {
+        "C": 0.849,
+        "E": 0.5286,
+        "F": 0.5675,
+        "F_cov": 0.6227,
+        "F_unc": 0.2575,
+        "U": 0.0389
+      },
+      "e5-base-v2": {
+        "C": 0.2323,
+        "E": 0.1968,
+        "F": 0.7184,
+        "F_cov": 0.8472,
+        "F_unc": 0.6795,
+        "U": 0.5216
+      },
+      "multilingual-e5-base": {
+        "C": 0.8171,
+        "E": 0.533,
+        "F": 0.5904,
+        "F_cov": 0.6523,
+        "F_unc": 0.3136,
+        "U": 0.0574
+      },
+      "multilingual-e5-large": {
+        "C": 0.8369,
+        "E": 0.5342,
+        "F": 0.5835,
+        "F_cov": 0.6382,
+        "F_unc": 0.3027,
+        "U": 0.0494
+      },
+      "multilingual-e5-small": {
+        "C": 0.7636,
+        "E": 0.5198,
+        "F": 0.6075,
+        "F_cov": 0.6807,
+        "F_unc": 0.371,
+        "U": 0.0877
+      },
+      "paraphrase-multilingual-MiniLM-L12-v2": {
+        "C": 0.2999,
+        "E": 0.2422,
+        "F": 0.6779,
+        "F_cov": 0.8076,
+        "F_unc": 0.6224,
+        "U": 0.4357
+      }
+    }
+  },
+  "design": "F=E+U with U=(1-C)*F_unc; inversion iff uncovered-inflation差 outweighs end-to-end差; all 28 pairs x 4 locales, seed-mean; per-seed census",
+  "identity_max_abs_error": 5.912363888055383e-08,
+  "inversion_census_per_seed": {
+    "42": {
+      "inverted": 88,
+      "total": 112
+    },
+    "43": {
+      "inverted": 87,
+      "total": 112
+    },
+    "44": {
+      "inverted": 85,
+      "total": 112
+    },
+    "45": {
+      "inverted": 89,
+      "total": 112
+    },
+    "46": {
+      "inverted": 88,
+      "total": 112
+    }
+  },
+  "inversion_counts_seed_mean": {
+    "am-ET": {
+      "inverted_pairs": 22,
+      "total_pairs": 28
+    },
+    "jv-ID": {
+      "inverted_pairs": 23,
+      "total_pairs": 28
+    },
+    "my-MM": {
+      "inverted_pairs": 22,
+      "total_pairs": 28
+    },
+    "sw-KE": {
+      "inverted_pairs": 21,
+      "total_pairs": 28
+    }
+  },
+  "pairwise_seed_mean": {
+    "am-ET": [
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 9.74,
+        "dE_pp": 47.74,
+        "dF_pp": -9.74,
+        "dU_pp": -57.48,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "bge-base-en-v1.5"
+        ],
+        "regret_pp": 47.74
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -1.76,
+        "dE_pp": 2.31,
+        "dF_pp": 1.76,
+        "dU_pp": -0.54,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "bge-m3"
+        ],
+        "regret_pp": 2.31
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 19.55,
+        "dE_pp": 48.92,
+        "dF_pp": -19.55,
+        "dU_pp": -68.47,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "e5-base-v2"
+        ],
+        "regret_pp": 48.92
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -0.04,
+        "dE_pp": 3.51,
+        "dF_pp": 0.04,
+        "dU_pp": -3.47,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 3.51
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": 1.02,
+        "dE_pp": 1.81,
+        "dF_pp": -1.02,
+        "dU_pp": -2.83,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 1.81
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 1.57,
+        "dE_pp": 3.03,
+        "dF_pp": -1.57,
+        "dU_pp": -4.6,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 3.03
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 13.07,
+        "dE_pp": 28.37,
+        "dF_pp": -13.07,
+        "dU_pp": -41.44,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 28.37
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 11.51,
+        "dE_pp": -45.43,
+        "dF_pp": 11.51,
+        "dU_pp": 56.94,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "bge-m3"
+        ],
+        "regret_pp": 45.43
+      },
+      {
+        "E_winner": "bge-base-en-v1.5",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 9.8,
+        "dE_pp": 1.18,
+        "dF_pp": -9.8,
+        "dU_pp": -10.98,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "e5-base-v2"
+        ],
+        "regret_pp": 1.18
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 9.78,
+        "dE_pp": -44.23,
+        "dF_pp": 9.78,
+        "dU_pp": 54.01,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 44.23
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 8.72,
+        "dE_pp": -45.93,
+        "dF_pp": 8.72,
+        "dU_pp": 54.65,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 45.93
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 8.18,
+        "dE_pp": -44.71,
+        "dF_pp": 8.18,
+        "dU_pp": 52.89,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 44.71
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": -3.33,
+        "dE_pp": -19.37,
+        "dF_pp": -3.33,
+        "dU_pp": 16.05,
+        "inverted": false,
+        "pair": [
+          "bge-base-en-v1.5",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 19.37
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 21.31,
+        "dE_pp": 46.61,
+        "dF_pp": -21.31,
+        "dU_pp": -67.92,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "e5-base-v2"
+        ],
+        "regret_pp": 46.61
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "multilingual-e5-base",
+        "condition_holds": true,
+        "condition_margin_pp": 1.72,
+        "dE_pp": 1.2,
+        "dF_pp": -1.72,
+        "dU_pp": -2.93,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 1.2
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": -2.78,
+        "dE_pp": -0.5,
+        "dF_pp": -2.78,
+        "dU_pp": -2.29,
+        "inverted": false,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 0.5
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 3.33,
+        "dE_pp": 0.73,
+        "dF_pp": -3.33,
+        "dU_pp": -4.06,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 0.73
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 14.84,
+        "dE_pp": 26.06,
+        "dF_pp": -14.84,
+        "dU_pp": -40.89,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 26.06
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 19.59,
+        "dE_pp": -45.41,
+        "dF_pp": 19.59,
+        "dU_pp": 65.0,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 45.41
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 18.53,
+        "dE_pp": -47.11,
+        "dF_pp": 18.53,
+        "dU_pp": 65.64,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 47.11
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 17.98,
+        "dE_pp": -45.88,
+        "dF_pp": 17.98,
+        "dU_pp": 63.87,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 45.88
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 6.48,
+        "dE_pp": -20.55,
+        "dF_pp": 6.48,
+        "dU_pp": 27.03,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 20.55
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": -1.06,
+        "dE_pp": -1.7,
+        "dF_pp": -1.06,
+        "dU_pp": 0.64,
+        "inverted": false,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 1.7
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": -1.61,
+        "dE_pp": -0.48,
+        "dF_pp": -1.61,
+        "dU_pp": -1.13,
+        "inverted": false,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 0.48
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 13.11,
+        "dE_pp": 24.86,
+        "dF_pp": -13.11,
+        "dU_pp": -37.97,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 24.86
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 0.54,
+        "dE_pp": 1.22,
+        "dF_pp": -0.54,
+        "dU_pp": -1.77,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 1.22
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 12.05,
+        "dE_pp": 26.56,
+        "dF_pp": -12.05,
+        "dU_pp": -38.61,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 26.56
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 11.51,
+        "dE_pp": 25.33,
+        "dF_pp": -11.51,
+        "dU_pp": -36.84,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-small",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 25.33
+      }
+    ],
+    "jv-ID": [
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 7.71,
+        "dE_pp": 32.12,
+        "dF_pp": -7.71,
+        "dU_pp": -39.83,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "bge-base-en-v1.5"
+        ],
+        "regret_pp": 32.12
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -2.17,
+        "dE_pp": 2.94,
+        "dF_pp": 2.17,
+        "dU_pp": -0.77,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "bge-m3"
+        ],
+        "regret_pp": 2.94
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 9.91,
+        "dE_pp": 32.67,
+        "dF_pp": -9.91,
+        "dU_pp": -42.58,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "e5-base-v2"
+        ],
+        "regret_pp": 32.67
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -0.26,
+        "dE_pp": 2.32,
+        "dF_pp": 0.26,
+        "dU_pp": -2.06,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 2.32
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": 0.26,
+        "dE_pp": 0.08,
+        "dF_pp": -0.26,
+        "dU_pp": -0.34,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 0.08
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 1.78,
+        "dE_pp": 3.72,
+        "dF_pp": -1.78,
+        "dU_pp": -5.49,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 3.72
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 4.01,
+        "dE_pp": 17.08,
+        "dF_pp": -4.01,
+        "dU_pp": -21.1,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 17.08
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 9.88,
+        "dE_pp": -29.18,
+        "dF_pp": 9.88,
+        "dU_pp": 39.06,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "bge-m3"
+        ],
+        "regret_pp": 29.18
+      },
+      {
+        "E_winner": "bge-base-en-v1.5",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 2.19,
+        "dE_pp": 0.55,
+        "dF_pp": -2.19,
+        "dU_pp": -2.74,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "e5-base-v2"
+        ],
+        "regret_pp": 0.55
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 7.98,
+        "dE_pp": -29.8,
+        "dF_pp": 7.98,
+        "dU_pp": 37.77,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 29.8
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 7.45,
+        "dE_pp": -32.04,
+        "dF_pp": 7.45,
+        "dU_pp": 39.49,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 32.04
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 5.94,
+        "dE_pp": -28.4,
+        "dF_pp": 5.94,
+        "dU_pp": 34.34,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 28.4
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 3.7,
+        "dE_pp": -15.04,
+        "dF_pp": 3.7,
+        "dU_pp": 18.74,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 15.04
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 12.07,
+        "dE_pp": 29.73,
+        "dF_pp": -12.07,
+        "dU_pp": -41.8,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "e5-base-v2"
+        ],
+        "regret_pp": 29.73
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "multilingual-e5-base",
+        "condition_holds": true,
+        "condition_margin_pp": -1.9,
+        "dE_pp": -0.62,
+        "dF_pp": -1.9,
+        "dU_pp": -1.28,
+        "inverted": false,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 0.62
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": -2.43,
+        "dE_pp": -2.86,
+        "dF_pp": -2.43,
+        "dU_pp": 0.43,
+        "inverted": false,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 2.86
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 3.94,
+        "dE_pp": 0.78,
+        "dF_pp": -3.94,
+        "dU_pp": -4.72,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 0.78
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 6.18,
+        "dE_pp": 14.14,
+        "dF_pp": -6.18,
+        "dU_pp": -20.32,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 14.14
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 10.17,
+        "dE_pp": -30.35,
+        "dF_pp": 10.17,
+        "dU_pp": 40.52,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 30.35
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 9.64,
+        "dE_pp": -32.59,
+        "dF_pp": 9.64,
+        "dU_pp": 42.23,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 32.59
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 8.13,
+        "dE_pp": -28.95,
+        "dF_pp": 8.13,
+        "dU_pp": 37.08,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 28.95
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 5.89,
+        "dE_pp": -15.59,
+        "dF_pp": 5.89,
+        "dU_pp": 21.48,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 15.59
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": -0.52,
+        "dE_pp": -2.24,
+        "dF_pp": -0.52,
+        "dU_pp": 1.71,
+        "inverted": false,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 2.24
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 2.04,
+        "dE_pp": 1.4,
+        "dF_pp": -2.04,
+        "dU_pp": -3.44,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 1.4
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 4.28,
+        "dE_pp": 14.76,
+        "dF_pp": -4.28,
+        "dU_pp": -19.04,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 14.76
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 1.51,
+        "dE_pp": 3.64,
+        "dF_pp": -1.51,
+        "dU_pp": -5.15,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 3.64
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 3.75,
+        "dE_pp": 17.0,
+        "dF_pp": -3.75,
+        "dU_pp": -20.75,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 17.0
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 2.24,
+        "dE_pp": 13.36,
+        "dF_pp": -2.24,
+        "dU_pp": -15.6,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-small",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 13.36
+      }
+    ],
+    "my-MM": [
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 15.72,
+        "dE_pp": 57.25,
+        "dF_pp": -15.72,
+        "dU_pp": -72.97,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "bge-base-en-v1.5"
+        ],
+        "regret_pp": 57.25
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -2.39,
+        "dE_pp": 2.44,
+        "dF_pp": 2.39,
+        "dU_pp": -0.05,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "bge-m3"
+        ],
+        "regret_pp": 2.44
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 17.89,
+        "dE_pp": 56.56,
+        "dF_pp": -17.89,
+        "dU_pp": -74.45,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "e5-base-v2"
+        ],
+        "regret_pp": 56.56
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -0.67,
+        "dE_pp": 2.76,
+        "dF_pp": 0.67,
+        "dU_pp": -2.08,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 2.76
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -0.05,
+        "dE_pp": 1.34,
+        "dF_pp": 0.05,
+        "dU_pp": -1.3,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 1.34
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 0.42,
+        "dE_pp": 3.59,
+        "dF_pp": -0.42,
+        "dU_pp": -4.01,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 3.59
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 1.13,
+        "dE_pp": 4.87,
+        "dF_pp": -1.13,
+        "dU_pp": -6.0,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 4.87
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 18.11,
+        "dE_pp": -54.81,
+        "dF_pp": 18.11,
+        "dU_pp": 72.92,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "bge-m3"
+        ],
+        "regret_pp": 54.81
+      },
+      {
+        "E_winner": "e5-base-v2",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": -2.17,
+        "dE_pp": -0.69,
+        "dF_pp": -2.17,
+        "dU_pp": -1.49,
+        "inverted": false,
+        "pair": [
+          "bge-base-en-v1.5",
+          "e5-base-v2"
+        ],
+        "regret_pp": 0.69
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 16.39,
+        "dE_pp": -54.49,
+        "dF_pp": 16.39,
+        "dU_pp": 70.88,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 54.49
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 15.76,
+        "dE_pp": -55.9,
+        "dF_pp": 15.76,
+        "dU_pp": 71.67,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 55.9
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 15.29,
+        "dE_pp": -53.66,
+        "dF_pp": 15.29,
+        "dU_pp": 68.95,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 53.66
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 14.59,
+        "dE_pp": -52.38,
+        "dF_pp": 14.59,
+        "dU_pp": 66.97,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 52.38
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 20.28,
+        "dE_pp": 54.12,
+        "dF_pp": -20.28,
+        "dU_pp": -74.4,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "e5-base-v2"
+        ],
+        "regret_pp": 54.12
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "multilingual-e5-base",
+        "condition_holds": true,
+        "condition_margin_pp": 1.72,
+        "dE_pp": 0.32,
+        "dF_pp": -1.72,
+        "dU_pp": -2.04,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 0.32
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": -2.35,
+        "dE_pp": -1.1,
+        "dF_pp": -2.35,
+        "dU_pp": -1.25,
+        "inverted": false,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 1.1
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 2.82,
+        "dE_pp": 1.15,
+        "dF_pp": -2.82,
+        "dU_pp": -3.97,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 1.15
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 3.52,
+        "dE_pp": 2.43,
+        "dF_pp": -3.52,
+        "dU_pp": -5.95,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 2.43
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 18.56,
+        "dE_pp": -53.81,
+        "dF_pp": 18.56,
+        "dU_pp": 72.37,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 53.81
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 17.94,
+        "dE_pp": -55.22,
+        "dF_pp": 17.94,
+        "dU_pp": 73.15,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 55.22
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 17.46,
+        "dE_pp": -52.97,
+        "dF_pp": 17.46,
+        "dU_pp": 70.44,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 52.97
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 16.76,
+        "dE_pp": -51.69,
+        "dF_pp": 16.76,
+        "dU_pp": 68.45,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 51.69
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": -0.63,
+        "dE_pp": -1.41,
+        "dF_pp": -0.63,
+        "dU_pp": 0.79,
+        "inverted": false,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 1.41
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 1.1,
+        "dE_pp": 0.83,
+        "dF_pp": -1.1,
+        "dU_pp": -1.93,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 0.83
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 1.8,
+        "dE_pp": 2.11,
+        "dF_pp": -1.8,
+        "dU_pp": -3.91,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 2.11
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 0.47,
+        "dE_pp": 2.25,
+        "dF_pp": -0.47,
+        "dU_pp": -2.72,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 2.25
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 1.18,
+        "dE_pp": 3.52,
+        "dF_pp": -1.18,
+        "dU_pp": -4.7,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 3.52
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 0.71,
+        "dE_pp": 1.28,
+        "dF_pp": -0.71,
+        "dU_pp": -1.98,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-small",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 1.28
+      }
+    ],
+    "sw-KE": [
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 7.33,
+        "dE_pp": 39.11,
+        "dF_pp": -7.33,
+        "dU_pp": -46.44,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "bge-base-en-v1.5"
+        ],
+        "regret_pp": 39.11
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -3.05,
+        "dE_pp": 3.37,
+        "dF_pp": 3.05,
+        "dU_pp": -0.32,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "bge-m3"
+        ],
+        "regret_pp": 3.37
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 12.04,
+        "dE_pp": 36.55,
+        "dF_pp": -12.04,
+        "dU_pp": -48.59,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "e5-base-v2"
+        ],
+        "regret_pp": 36.55
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -0.76,
+        "dE_pp": 2.93,
+        "dF_pp": 0.76,
+        "dU_pp": -2.17,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 2.93
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "LaBSE",
+        "condition_holds": true,
+        "condition_margin_pp": -1.45,
+        "dE_pp": 2.82,
+        "dF_pp": 1.45,
+        "dU_pp": -1.37,
+        "inverted": false,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 2.82
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 0.95,
+        "dE_pp": 4.26,
+        "dF_pp": -0.95,
+        "dU_pp": -5.21,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 4.26
+      },
+      {
+        "E_winner": "LaBSE",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 8.0,
+        "dE_pp": 32.01,
+        "dF_pp": -8.0,
+        "dU_pp": -40.01,
+        "inverted": true,
+        "pair": [
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 32.01
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 10.38,
+        "dE_pp": -35.74,
+        "dF_pp": 10.38,
+        "dU_pp": 46.12,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "bge-m3"
+        ],
+        "regret_pp": 35.74
+      },
+      {
+        "E_winner": "e5-base-v2",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": -4.71,
+        "dE_pp": -2.56,
+        "dF_pp": -4.71,
+        "dU_pp": -2.15,
+        "inverted": false,
+        "pair": [
+          "bge-base-en-v1.5",
+          "e5-base-v2"
+        ],
+        "regret_pp": 2.56
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 8.09,
+        "dE_pp": -36.18,
+        "dF_pp": 8.09,
+        "dU_pp": 44.27,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 36.18
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 8.78,
+        "dE_pp": -36.29,
+        "dF_pp": 8.78,
+        "dU_pp": 45.07,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 36.29
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "bge-base-en-v1.5",
+        "condition_holds": true,
+        "condition_margin_pp": 6.38,
+        "dE_pp": -34.86,
+        "dF_pp": 6.38,
+        "dU_pp": 41.24,
+        "inverted": true,
+        "pair": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 34.86
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": -0.67,
+        "dE_pp": -7.1,
+        "dF_pp": -0.67,
+        "dU_pp": 6.44,
+        "inverted": false,
+        "pair": [
+          "bge-base-en-v1.5",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 7.1
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 15.09,
+        "dE_pp": 33.18,
+        "dF_pp": -15.09,
+        "dU_pp": -48.27,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "e5-base-v2"
+        ],
+        "regret_pp": 33.18
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "multilingual-e5-base",
+        "condition_holds": true,
+        "condition_margin_pp": -2.29,
+        "dE_pp": -0.44,
+        "dF_pp": -2.29,
+        "dU_pp": -1.85,
+        "inverted": false,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 0.44
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-large",
+        "condition_holds": true,
+        "condition_margin_pp": -1.6,
+        "dE_pp": -0.55,
+        "dF_pp": -1.6,
+        "dU_pp": -1.05,
+        "inverted": false,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 0.55
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 3.99,
+        "dE_pp": 0.89,
+        "dF_pp": -3.99,
+        "dU_pp": -4.88,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 0.89
+      },
+      {
+        "E_winner": "bge-m3",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 11.04,
+        "dE_pp": 28.64,
+        "dF_pp": -11.04,
+        "dU_pp": -39.68,
+        "inverted": true,
+        "pair": [
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 28.64
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 12.8,
+        "dE_pp": -33.62,
+        "dF_pp": 12.8,
+        "dU_pp": 46.42,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-base"
+        ],
+        "regret_pp": 33.62
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 13.49,
+        "dE_pp": -33.73,
+        "dF_pp": 13.49,
+        "dU_pp": 47.22,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 33.73
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 11.1,
+        "dE_pp": -32.29,
+        "dF_pp": 11.1,
+        "dU_pp": 43.39,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 32.29
+      },
+      {
+        "E_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "F_winner": "e5-base-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 4.05,
+        "dE_pp": -4.54,
+        "dF_pp": 4.05,
+        "dU_pp": 8.59,
+        "inverted": true,
+        "pair": [
+          "e5-base-v2",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 4.54
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-base",
+        "condition_holds": true,
+        "condition_margin_pp": 0.69,
+        "dE_pp": -0.11,
+        "dF_pp": 0.69,
+        "dU_pp": 0.8,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-large"
+        ],
+        "regret_pp": 0.11
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 1.71,
+        "dE_pp": 1.32,
+        "dF_pp": -1.71,
+        "dU_pp": -3.03,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 1.32
+      },
+      {
+        "E_winner": "multilingual-e5-base",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 8.76,
+        "dE_pp": 29.08,
+        "dF_pp": -8.76,
+        "dU_pp": -37.83,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-base",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 29.08
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "multilingual-e5-small",
+        "condition_holds": true,
+        "condition_margin_pp": 2.39,
+        "dE_pp": 1.44,
+        "dF_pp": -2.39,
+        "dU_pp": -3.83,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "multilingual-e5-small"
+        ],
+        "regret_pp": 1.44
+      },
+      {
+        "E_winner": "multilingual-e5-large",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 9.44,
+        "dE_pp": 29.19,
+        "dF_pp": -9.44,
+        "dU_pp": -38.63,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-large",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 29.19
+      },
+      {
+        "E_winner": "multilingual-e5-small",
+        "F_winner": "paraphrase-multilingual-MiniLM-L12-v2",
+        "condition_holds": true,
+        "condition_margin_pp": 7.05,
+        "dE_pp": 27.75,
+        "dF_pp": -7.05,
+        "dU_pp": -34.8,
+        "inverted": true,
+        "pair": [
+          "multilingual-e5-small",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "regret_pp": 27.75
+      }
+    ]
+  }
+}

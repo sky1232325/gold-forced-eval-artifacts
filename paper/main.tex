@@ -43,11 +43,10 @@ The effect is large. On MASSIVE \citep{fitzgerald-etal-2023-massive} low-resourc
 
 The mismatch is governed by coverage asymmetry. Rebuilding the index in the target language removes most of the effect; restricting the comparison to retrievers with comparable coverage reduces it to 1--2 points; and in a realistic pool of six multilingual retrievers, selection regret grows with the pool's coverage spread. A controlled intervention that varies distractor difficulty while holding candidate construction fixed, together with a natural-candidate swap at fixed coverage, confirms the weak-distractor mechanism directly. Figure~\ref{fig:teaser} summarizes the phenomenon and its boundary.
 
-Our contributions are four.
-(1) We identify and formalize the gold-forced inversion (\S\ref{sec:phenomenon}).
-(2) We give a mechanistic account, weak-distractor inflation, validated by direct distractor-strength measurement, a 3-architecture $\times$ 3-seed $\times$ 5-level causal intervention, and dose-responses in $k$ and in the coverage gap (\S\ref{sec:mechanism}).
-(3) We establish the effect across two datasets, three classifier architectures, 13 target locales and three top-$k$, with a one-shot test confirmation and a held-out seed replication (\S\ref{sec:main}--\S\ref{sec:generalization}).
-(4) We delineate the coverage-asymmetry boundary through native-index controls, comparable-coverage subsets, a second-dataset dose-response and a realistic-pool regret curve (\S\ref{sec:boundary}).
+Our contributions are three.
+(1) \textbf{Formalize.} The gold-forced inversion and an exact account $F=E+U$, $U=(1-C)F_{unc}$, with a selection-inversion condition verified on all 112 retriever pairs (\S\ref{sec:phenomenon}, \S\ref{sec:mechanism}).
+(2) \textbf{Explain.} The weak-distractor mechanism, validated by distractor-strength measurement, a 3-architecture $\times$ 3-seed $\times$ 5-level intervention, a fixed-coverage natural swap, and $k$/coverage dose-responses across two datasets, three classifiers and 13 locales (\S\ref{sec:mechanism}--\S\ref{sec:generalization}).
+(3) \textbf{Delimit and audit.} The coverage-asymmetry boundary (native-index controls, comparable-coverage subsets, realistic-pool regret) and an L0--L3 audit of 40 papers showing gold-included diagnostics are common but almost always labeled ceilings (\S\ref{sec:boundary}, \S\ref{sec:related}).
 
 \section{Background and the Gold-Forced Protocol}
 \label{sec:background}
@@ -163,7 +162,7 @@ xlmr\_pairwise & 39.12 & 37.58 & 43.17 \\
 \label{tab:causal-seeds}
 \end{table}
 
-The weaker classifier starts lower and ends lower (Figure~\ref{fig:causal}), consistent with the architecture gradient in \S\ref{sec:generalization}. Because the construction rule is held fixed, the only varying factor is distractor similarity; together with the natural-candidate swap above, the monotone response provides controlled causal evidence that distractor difficulty, rather than candidate-set size or position, drives the gold-forced gap.
+The weaker classifier starts lower and ends lower (Figure~\ref{fig:causal}), consistent with the architecture gradient in \S\ref{sec:generalization}. Because the construction rule is held fixed, the only varying factor is distractor similarity; together with the natural-candidate swap above, the monotone response provides controlled causal evidence that distractor difficulty, rather than candidate-set size or position, drives the gold-forced gap. The decomposition also yields an exact selection-inversion condition: with $U=(1-C)F_{unc}$, $F_i-F_j=(E_i-E_j)+(U_i-U_j)$, so when $E_j>E_i$ the gold-forced protocol prefers $i$ iff $U_i-U_j>E_j-E_i$; it holds in 112/112 retriever pairs (85--89 inversions per seed; Appendix~\ref{app:invert}).
 
 \begin{figure}[t]
 \centering
@@ -296,6 +295,7 @@ my-MM & 2.60 & [2.42, 2.77] & 0.8--5.5 \\
 \paragraph{What the audit implies.} The 15 comparison-plus-oracle papers place an oracle row beside retriever comparisons (Appendix~\ref{app:audit}); none of the 40 audited papers uses gold-included scores as the sole selection criterion. The risk we quantify is therefore prospective rather than documented prevalence: the diagnostic is one relabeling away from a selection rule, and the boundary statement tells a practitioner when that relabeling is safe (coverage spread below ${\approx}0.1$ in our pools) and when it is not.
 
 \section{Related Work}
+\label{sec:related}
 
 \paragraph{Retrieval-augmented intent classification.} REIC \citep{zhang-etal-2025-reic} deploys retrieval-augmented intent classification at scale and, under a clean-candidate protocol, concludes that MPNet is the best retriever and top-$k{=}10$ optimal. REIC evaluates under natural candidates at inference, which preserves the coverage signal; its ranking is not in conflict with our result. Our finding is a property of the protocol: rankings obtained under gold forcing do not transfer to deployment when coverage asymmetry is large. IC-DST \citep{hu-etal-2022-icdst} compares retrievers alongside an oracle row in few-shot dialogue state tracking, one of the 15 comparison-plus-oracle cases in our audit.
 
@@ -305,7 +305,7 @@ my-MM & 2.60 & [2.42, 2.77] & 0.8--5.5 \\
 
 \section{Conclusion}
 
-Gold-forced evaluation can systematically misrank retrievers in low-resource intent classification when coverage asymmetry is large: 21--65 pp at $k{=}4$, robust across datasets, classifiers, locales, seeds and top-$k$, and mechanistically confirmed by direct distractor-strength measurement, a controlled intervention and a natural-candidate swap. It vanishes among comparable-coverage retrievers. Rankings are valid only under the protocol that produced them: gold-forced rankings must not transfer to deployment decisions, and retriever selection should report end-to-end or coverage-aware evaluation rather than oracle-injected accuracy alone.
+Gold-forced rankings misrank retrievers when coverage asymmetry is large (21--65 pp at $k{=}4$), because weak-coverage retrievers leave easy distractors on uncovered queries; the effect vanishes among comparable-coverage retrievers. Check it by reporting coverage and end-to-end accuracy alongside any gold-included diagnostic, and never transfer gold-forced rankings to deployment decisions.
 
 \section*{Limitations}
 
@@ -399,6 +399,31 @@ $k$ & Seed 42 & Seed 43 & Seed 44 & Seed 45 & Seed 46 \\
 \end{table}
 
 \paragraph{Hierarchical bootstrap.} The main interval in \S\ref{sec:main} is a paired cluster bootstrap over parallel-utterance clusters. The hierarchical variant resamples seeds first, then clusters, sharing the cluster resample across seeds within each replicate; it gives 40.80 pp, CI $[39.59, 42.03]$, consistent with the paired interval $[39.61, 41.98]$. We report it as an auxiliary check, not as a tighter interval.
+
+\section{Selection-inversion condition}
+\label{app:invert}
+With $U=(1-C)F_{unc}$ the identity $F=E+U$ holds per query (max abs.\ error $5.9\times10^{-8}$), so $F_i-F_j=(E_i-E_j)+(U_i-U_j)$ and a gold-forced inversion occurs exactly when the uncovered-inflation difference outweighs the end-to-end difference. The condition holds in 112/112 pairs; 85--89 of 112 pairs invert per seed. Table~\ref{tab:invert} gives the seed-mean decomposition for the two anchor retrievers; the full 8-retriever $\times$ 4-locale table and all 28 pairwise rows are in \texttt{reports/mechanism/pairwise\_condition\_report.json}. For jv-ID, bge-m3 vs e5-base-v2: $\Delta E=+29.73$pp, $\Delta U=-41.80$pp, margin $+12.07$pp $\Rightarrow$ inversion with end-to-end regret 29.73pp.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{llccccc}
+\toprule
+Locale & Retriever & $C$ & $F_{cov}$ & $F_{unc}$ & $U$ & $E$ \\
+\midrule
+am-ET & e5-base-v2 & 0.094 & 0.787 & 0.790 & 0.716 & 0.074 \\
+am-ET & bge-m3 & 0.857 & 0.630 & 0.255 & 0.036 & 0.540 \\
+my-MM & e5-base-v2 & 0.116 & 0.841 & 0.879 & 0.777 & 0.097 \\
+my-MM & bge-m3 & 0.887 & 0.720 & 0.294 & 0.033 & 0.639 \\
+jv-ID & e5-base-v2 & 0.304 & 0.769 & 0.666 & 0.464 & 0.234 \\
+jv-ID & bge-m3 & 0.819 & 0.649 & 0.251 & 0.046 & 0.531 \\
+sw-KE & e5-base-v2 & 0.232 & 0.847 & 0.680 & 0.522 & 0.197 \\
+sw-KE & bge-m3 & 0.849 & 0.623 & 0.258 & 0.039 & 0.529 \\
+\bottomrule
+\end{tabular}
+\caption{Seed-mean coverage decomposition for the anchor retrievers ($U=(1-C)F_{unc}$; $F=E+U$). Full table in the pairwise report.}
+\label{tab:invert}
+\end{table}
 
 \section{Reproducibility Details}
 \label{app:repro}
