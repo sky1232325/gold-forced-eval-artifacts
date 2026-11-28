@@ -1,26 +1,26 @@
 {
   "BAAI/bge-base-en-v1.5": {
     "modelscope_id": "BAAI/bge-base-en-v1.5",
-    "local_path": "D:\\models\\models\\BAAI--bge-base-en-v1.5\\snapshots\\master"
+    "local_path": "BAAI--bge-base-en-v1.5/snapshots/master"
   },
   "intfloat/e5-base-v2": {
     "modelscope_id": "intfloat/e5-base-v2",
-    "local_path": "D:\\models\\models\\intfloat--e5-base-v2\\snapshots\\master"
+    "local_path": "intfloat--e5-base-v2/snapshots/master"
   },
   "intfloat/multilingual-e5-base": {
     "modelscope_id": "intfloat/multilingual-e5-base",
-    "local_path": "D:\\models\\models\\intfloat--multilingual-e5-base\\snapshots\\master"
+    "local_path": "intfloat--multilingual-e5-base/snapshots/master"
   },
   "BAAI/bge-m3": {
     "modelscope_id": "BAAI/bge-m3",
-    "local_path": "D:\\models\\models\\BAAI--bge-m3\\snapshots\\master"
+    "local_path": "BAAI--bge-m3/snapshots/master"
   },
   "FacebookAI/xlm-roberta-base": {
     "modelscope_id": "AI-ModelScope/xlm-roberta-base",
-    "local_path": "D:\\models\\models\\AI-ModelScope--xlm-roberta-base\\snapshots\\master"
+    "local_path": "AI-ModelScope--xlm-roberta-base/snapshots/master"
   },
   "google-bert/bert-base-multilingual-cased": {
     "modelscope_id": "AI-ModelScope/bert-base-multilingual-cased",
-    "local_path": "D:\\models\\models\\AI-ModelScope--bert-base-multilingual-cased\\snapshots\\master"
+    "local_path": "AI-ModelScope--bert-base-multilingual-cased/snapshots/master"
   }
 }

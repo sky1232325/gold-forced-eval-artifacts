@@ -3,7 +3,7 @@ LLM-as-classifier (Qwen2.5-1.5B-Instruct, zero-shot)? Kills the "only encoder cl
 objection. Same 4 retrievers x en-index x MASSIVE low-resource test, K=4. For each query we
 prompt the LLM with (a) natural top-K candidate intent names and (b) gold-forced candidates
 (top K-1 non-gold + gold). Compute C / F / E2E and check F-winner vs E2E-winner divergence.
-Output: E:/llm_outputs/llm_report.json
+Output: outputs/llm/llm_report.json
 """
 from __future__ import annotations
 

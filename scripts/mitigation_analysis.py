@@ -5,7 +5,7 @@ was naturally covered). Hence C*F is a FREE correction computable from gold-forc
 We quantify: (1) how often naive F selects a retriever with lower E2E than the E2E-winner (the
 trap); (2) how often C*F (and C alone) agrees with the E2E-winner (the fix); (3) rank correlation
 of F vs E2E and C*F vs E2E across the 4 retrievers. Reuses v12 test scores + canonical_split.
-Output: E:/mitigation_outputs/mitigation_report.json
+Output: outputs/mitigation/mitigation_report.json
 """
 from __future__ import annotations
 
