@@ -1,0 +1,162 @@
+{
+  "design": "2x2: coverage regime {covered-by-both, uncovered-by-weak} x distractor source {weak=e5-base-v2, strong=bge-m3}; identical queries within each regime; plus same-query gold-injection contrast (forced vs natural) at fixed weak distractors",
+  "per_locale": {
+    "am-ET": {
+      "cell_means_pct": {
+        "cov_strong": 72.08,
+        "cov_weak": 80.98,
+        "unc_strong": 56.49,
+        "unc_weak": 78.98,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_strong": 1225,
+        "cov_weak": 1225,
+        "unc_strong": 13475,
+        "unc_weak": 13475,
+        "unc_weak_natural": 13475
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "ci_high": 0.11020408163265306,
+          "ci_low": -0.00816326530612245,
+          "draws": 10000,
+          "n_clusters": 245,
+          "point": 0.04897959183673469
+        },
+        "unc_weak_minus_unc_strong": {
+          "ci_high": 0.18441558441558442,
+          "ci_low": 0.14953617810760667,
+          "draws": 10000,
+          "n_clusters": 2695,
+          "point": 0.16697588126159554
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "ci_high": 0.7647495361781076,
+          "ci_low": 0.7317254174397032,
+          "draws": 10000,
+          "n_clusters": 2695,
+          "point": 0.7484230055658627
+        }
+      }
+    },
+    "jv-ID": {
+      "cell_means_pct": {
+        "cov_strong": 76.43,
+        "cov_weak": 80.24,
+        "unc_strong": 51.15,
+        "unc_weak": 66.62,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_strong": 4150,
+        "cov_weak": 4150,
+        "unc_strong": 10345,
+        "unc_weak": 10345,
+        "unc_weak_natural": 10345
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "ci_high": 0.06626506024096386,
+          "ci_low": 0.02891566265060241,
+          "draws": 10000,
+          "n_clusters": 830,
+          "point": 0.046987951807228916
+        },
+        "unc_weak_minus_unc_strong": {
+          "ci_high": 0.17013049782503625,
+          "ci_low": 0.13146447559207347,
+          "draws": 10000,
+          "n_clusters": 2069,
+          "point": 0.15079748670855486
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "ci_high": 0.6897051715804736,
+          "ci_low": 0.6491058482358627,
+          "draws": 10000,
+          "n_clusters": 2069,
+          "point": 0.6698888351860802
+        }
+      }
+    },
+    "my-MM": {
+      "cell_means_pct": {
+        "cov_strong": 77.1,
+        "cov_weak": 85.41,
+        "unc_strong": 66.52,
+        "unc_weak": 87.9,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_strong": 1515,
+        "cov_weak": 1515,
+        "unc_strong": 13150,
+        "unc_weak": 13150,
+        "unc_weak_natural": 13150
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "ci_high": 0.036303630363036306,
+          "ci_low": -0.056105610561056105,
+          "draws": 10000,
+          "n_clusters": 303,
+          "point": -0.009900990099009901
+        },
+        "unc_weak_minus_unc_strong": {
+          "ci_high": 0.19657794676806084,
+          "ci_low": 0.16273764258555132,
+          "draws": 10000,
+          "n_clusters": 2630,
+          "point": 0.17946768060836502
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "ci_high": 0.8642585551330798,
+          "ci_low": 0.8368821292775666,
+          "draws": 10000,
+          "n_clusters": 2630,
+          "point": 0.8505703422053232
+        }
+      }
+    },
+    "sw-KE": {
+      "cell_means_pct": {
+        "cov_strong": 77.86,
+        "cov_weak": 85.87,
+        "unc_strong": 50.91,
+        "unc_weak": 67.95,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_strong": 3220,
+        "cov_weak": 3220,
+        "unc_strong": 11415,
+        "unc_weak": 11415,
+        "unc_weak_natural": 11415
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "ci_high": 0.10559006211180125,
+          "ci_low": 0.05124223602484472,
+          "draws": 10000,
+          "n_clusters": 644,
+          "point": 0.07763975155279502
+        },
+        "unc_weak_minus_unc_strong": {
+          "ci_high": 0.19316688567674112,
+          "ci_low": 0.15637319316688567,
+          "draws": 10000,
+          "n_clusters": 2283,
+          "point": 0.1747700394218134
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "ci_high": 0.7148488830486203,
+          "ci_low": 0.6763031099430574,
+          "draws": 10000,
+          "n_clusters": 2283,
+          "point": 0.6955759964958388
+        }
+      }
+    }
+  },
+  "primary_K": 4
+}

@@ -1,0 +1,140 @@
+{
+  "contribution_decomposition_weak_minus_strong": {
+    "am-ET": {
+      "F_gap_pp": 21.31,
+      "coverage_weight_term_pp": -14.21,
+      "uncovered_component_pp": 67.92,
+      "uncovered_share_of_gap": 3.187,
+      "within_regime_rate_term_pp": 49.93
+    },
+    "jv-ID": {
+      "F_gap_pp": 12.07,
+      "coverage_weight_term_pp": -12.88,
+      "uncovered_component_pp": 41.8,
+      "uncovered_share_of_gap": 3.463,
+      "within_regime_rate_term_pp": 32.55
+    },
+    "my-MM": {
+      "F_gap_pp": 20.28,
+      "coverage_weight_term_pp": -14.98,
+      "uncovered_component_pp": 74.4,
+      "uncovered_share_of_gap": 3.668,
+      "within_regime_rate_term_pp": 53.16
+    },
+    "sw-KE": {
+      "F_gap_pp": 15.09,
+      "coverage_weight_term_pp": -16.43,
+      "uncovered_component_pp": 48.27,
+      "uncovered_share_of_gap": 3.199,
+      "within_regime_rate_term_pp": 37.61
+    }
+  },
+  "design": "F = C*F_cov + (1-C)*F_unc; F_cov = accuracy on covered queries (gold natural), F_unc = gold-forced accuracy on uncovered queries; distractor similarity by regime (bge-m3 prototypes)",
+  "macro": {
+    "LaBSE": {
+      "C": 0.9022360457296568,
+      "E": 0.5872394025325776,
+      "F": 0.6215366512537003,
+      "F_cov": 0.6507841289043427,
+      "F_unc": 0.3531624048948288,
+      "distractor_sim_covered": 0.6145326363836439,
+      "distractor_sim_uncovered": 0.5792712825923967
+    },
+    "bge-base-en-v1.5": {
+      "C": 0.18359112306657696,
+      "E": 0.1466879617422819,
+      "F": 0.7227975815534592,
+      "F_cov": 0.8142313987016678,
+      "F_unc": 0.6995337843894959,
+      "distractor_sim_covered": 0.5774491093999886,
+      "distractor_sim_uncovered": 0.5575374801975569
+    },
+    "bge-m3": {
+      "C": 0.8528917283120379,
+      "E": 0.5595998585224151,
+      "F": 0.5981170117855072,
+      "F_cov": 0.655408290028572,
+      "F_unc": 0.2642808221280575,
+      "distractor_sim_covered": 0.6290351221559816,
+      "distractor_sim_uncovered": 0.5889729813408088
+    },
+    "e5-base-v2": {
+      "C": 0.1865332885003362,
+      "E": 0.15048755891621113,
+      "F": 0.7700067311525345,
+      "F_cov": 0.8110984116792679,
+      "F_unc": 0.7536106556653976,
+      "distractor_sim_covered": 0.5652408963229479,
+      "distractor_sim_uncovered": 0.5511716481052791
+    },
+    "multilingual-e5-base": {
+      "C": 0.8249831876260927,
+      "E": 0.5584398090839386,
+      "F": 0.617199057340622,
+      "F_cov": 0.6760107398033142,
+      "F_unc": 0.3387057393789291,
+      "distractor_sim_covered": 0.6130843571440282,
+      "distractor_sim_uncovered": 0.5828493153246332
+    },
+    "multilingual-e5-large": {
+      "C": 0.8564223268325486,
+      "E": 0.572108268737793,
+      "F": 0.621015465259552,
+      "F_cov": 0.6673599898815155,
+      "F_unc": 0.3420275330543518,
+      "distractor_sim_covered": 0.6159085002767508,
+      "distractor_sim_uncovered": 0.5826474265466903
+    },
+    "multilingual-e5-small": {
+      "C": 0.7850537995965032,
+      "E": 0.5507397443056107,
+      "F": 0.633322125673294,
+      "F_cov": 0.7006700873374939,
+      "F_unc": 0.38770536333322525,
+      "distractor_sim_covered": 0.6121945832818214,
+      "distractor_sim_uncovered": 0.5806085047892777
+    },
+    "paraphrase-multilingual-MiniLM-L12-v2": {
+      "C": 0.4904169468728986,
+      "E": 0.381422321498394,
+      "F": 0.6870712876319885,
+      "F_cov": 0.7884766042232514,
+      "F_unc": 0.5729542180895806,
+      "distractor_sim_covered": 0.5934342406737552,
+      "distractor_sim_uncovered": 0.5563226137783681
+    }
+  },
+  "paired_ci_uncovered_distractor_sim_strong_minus_weak": {
+    "am-ET": {
+      "ci_high": 0.08152908119979506,
+      "ci_low": 0.07792146361852843,
+      "draws": 10000,
+      "n_clusters": 2695,
+      "point": 0.07971125838929072
+    },
+    "jv-ID": {
+      "ci_high": 0.06217511585797015,
+      "ci_low": 0.05877862777029794,
+      "draws": 10000,
+      "n_clusters": 2069,
+      "point": 0.06047350825060387
+    },
+    "my-MM": {
+      "ci_high": 0.08330311109669535,
+      "ci_low": 0.07987866172885713,
+      "draws": 10000,
+      "n_clusters": 2630,
+      "point": 0.08156145509658204
+    },
+    "sw-KE": {
+      "ci_high": 0.07397616312260226,
+      "ci_low": 0.07053860996572844,
+      "draws": 10000,
+      "n_clusters": 2283,
+      "point": 0.07224186735355796
+    }
+  },
+  "primary_K": 4,
+  "r_Func_vs_distractor_sim_uncovered": -0.6833,
+  "spearman_note": "pearson r across retriever x locale between uncovered distractor sim and F_unc"
+}

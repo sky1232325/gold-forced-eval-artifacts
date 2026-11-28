@@ -7,6 +7,7 @@ Companion code and results for "Coverage Asymmetry Makes Gold-Forced Evaluation 
 - `scripts/`: experiment + analysis entry points (see `MAP.md` for script → report → paper table/figure).
 - `config/protocol_v1.2.yaml`: locked protocol (retrievers + revisions, splits, gates, stats). `config/training.yaml`: classifier hyperparameters.
 - `reports/`: JSON results per experiment (v12, v21, probeB2, mtop, mechanism, mitigation, llm, causal, native, stats, pool, gen).
+- `paper/LITERATURE_AUDIT.md`: 40-paper audit (a/b/c counts) behind §6 and Appendix A.
 - `paper/`: compileable LaTeX (`main.tex`, `acl.sty`, `acl_natbib.bst`, `references.bib`, `main.pdf`) + `figures/` (Fig 1 teaser, Fig 2 causal, Fig 3 regret; PDF+SVG) + `make_teaser.py`.
 - `outputs/model_paths.json`: repo → local ModelScope snapshot mapping (relative to `$MODEL_ROOT`).
 - `SHA256SUMS.txt`: checksums of every tracked file (LF-normalized; see Verification).
@@ -39,11 +40,11 @@ Validation selects winners; test touched once. Seeds 42-46 primary, 47-51 held-o
 1. `train_classifier.py` (or unpack provided scores) → `outputs_v12/scores_*.npz`
 2. `probeB2_confirm_test.py` → §5.1, T1/T4
 3. `confirm_heldout_seeds.py` → held-out replication
-4. `mechanism_distractor.py`, `causal_expand.py` → §5.2, Fig 2, T3
+4. `mechanism_distractor.py`, `causal_expand.py`, `mechanism_full.py` (`cache` then `analyze`) → §5.2 (covered/uncovered decomposition + natural-candidate 2×2 swap), Fig 2, T3
 5. `generalize_classifiers.py`, `generalize_languages.py`, `mtop_experiment.py` → §5.3–5.4, T5
 6. `mitigation_analysis.py` → §5.5
 7. `native_and_stats.py`, `stats_only.py`, `mtop_native.py`, `compute_extras.py` → §5.6, T6
-8. `regret_pool.py` → Fig 3, T7
+8. `regret_pool.py` + `mechanism_full.py analyze` → Fig 3, T7, §5.5 independence (leave-one-retriever-out, unique sub-pools, MTOP out-of-sample)
 9. `llm_classifier.py` → competence boundary
 10. `make_figures.py`, `paper/make_teaser.py` → figures; `cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main`
 
