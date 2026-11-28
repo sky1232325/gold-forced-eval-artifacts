@@ -242,49 +242,13 @@ The inversion is governed by coverage asymmetry. Four controls establish the bou
 
 \paragraph{Native-index control.} Rebuilding the index in the target locale (MASSIVE, $k{=}4$, validation-select / test-eval) removes the cross-lingual coverage penalty and shrinks the all-four advantage from 40.80 pp (English index) to 24.15 pp; the native all-four advantage is 32.06 pp at $k{=}2$ and 17.81 pp at $k{=}8$, so the attenuation holds across shortlist sizes. Restricting to the two multilingual retrievers, whose coverage is comparable, gives ${\approx}0$ pp under both indices (divergence 1--2/5 seeds); only seed 42 diverges with a cost of 0.23 pp (mean over seeds 0.05 pp), since their end-to-end accuracies are nearly tied. The 40-point flip is driven by coverage asymmetry, not by gold forcing per se. The residual native advantage concentrates on am/my, where the native index barely lifts monolingual coverage (Table~\ref{tab:native-cov}: \texttt{e5-base-v2} $0.09 \to 0.17$, $0.12 \to 0.15$, vs.\ $0.30 \to 0.88$, $0.23 \to 0.85$ on jv/sw).
 
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{lcccc}
-\toprule
- & \multicolumn{2}{c}{e5-base-v2} & \multicolumn{2}{c}{bge-m3} \\
-\cmidrule(lr){2-3}\cmidrule(lr){4-5}
-Locale & en & native & en & native \\
-\midrule
-am-ET & 0.094 & 0.167 & 0.857 & 0.911 \\
-jv-ID & 0.304 & 0.877 & 0.819 & 0.916 \\
-my-MM & 0.116 & 0.149 & 0.887 & 0.927 \\
-sw-KE & 0.232 & 0.850 & 0.849 & 0.923 \\
-\bottomrule
-\end{tabular}
-\caption{Coverage $C$ at $k{=}4$ under the English vs.\ native index (MASSIVE test). The native index removes the coverage gap on jv/sw but not on am/my.}
-\label{tab:native-cov}
-\end{table}
-
 \paragraph{Comparable-coverage subsets.} Within each MASSIVE locale, restricting to retrievers with native coverage ${\ge}0.5$ yields per-locale advantages ${\le}1$ pp (am 0.0, my 0.44, jv 0.98, sw 0.40), even though divergence remains frequent on jv/sw (5/5 seeds) and my (4/5): again, disagreement between protocols is cheap when the candidates are nearly tied.
 
 \paragraph{Second-dataset dose-response.} On MTOP ($k{=}4$), the native-index all-four advantage is 14.52 pp (vs.\ 41.44 with the English index). Qualified-subset regret scales roughly linearly with residual coverage spread, about 30--60 pp per unit spread for the four locales with spread ${\ge}0.037$: es $0.037 \to 1.01$ pp; fr $0.043 \to 1.19$; de $0.049 \to 2.09$; hi $0.195 \to 12.27$. The smallest-spread locale th (0.009) gives 0.11 pp. Comparable-coverage subsets give 1--2 pp; an out-of-sample sub-pool check (all 5 subsets of the four MTOP retrievers, 2{,}000 draws) gives mean regret 0.47 pp (max 1.6) at spread ${\le}0.05$ versus 37.8 pp at spread ${>}0.2$.
 
 \paragraph{Realistic-pool regret curve.} Among six realistic multilingual retrievers (coverage 0.30--0.91), selection regret, $E(\text{E-winner}) - E(\text{F-winner})$, grows monotonically with the pool's coverage spread (Figure~\ref{fig:regret}): ${<}0.1 \to 1.45$ pp; $0.1$--$0.2 \to 3.32$ pp; $0.2$--$0.3 \to 14.57$ pp; $0.3$--$0.5 \to 17.30$ pp; ${>}0.5 \to 29.05$ pp. The high-regret bins are exactly the sub-pools containing the low-coverage \texttt{paraphrase-MiniLM}; excluding it, the five-strong-retriever curve stays low (1.28 pp below 0.1 spread; 3.15 pp at 0.1--0.2; no sub-pool exceeds ${\approx}0.16$ spread). Inference uses per-locale bootstrap CIs over random 3--4-model sub-pools (Table~\ref{tab:perlocale}), a different quantity from full-pool regret over all six models. The 0.2--0.3 bin contains only 63 draws and is flagged.
 
-\paragraph{Independence of the regret curve.} The 1{,}600 draws reuse only 35 distinct 3--4-model subsets (642 of the 700 possible locale--seed--subset cells realized), so they are pseudo-replicates and cannot support model-pool generalization on their own. We therefore add three checks. (i) Leave-one-retriever-out: excluding any single strong retriever preserves the monotone curve (highest-spread bin 27.7--29.3 pp), so the relationship is not carried by one strong model. (ii) Excluding the low-coverage \texttt{paraphrase-MiniLM} removes every pool with spread ${>}0.2$ (maximum remaining spread 0.16), as the coverage-asymmetry account predicts; the remaining five-model curve stays at 1.3--3.1 pp. (iii) An independent sub-pool replication on MTOP (four retrievers, five locales, disjoint from the MASSIVE pool; all 5 possible subsets, 2{,}000 draws) reproduces the monotone relationship: binned mean regret 2.81, 18.68, 20.79, 26.59, 60.06 pp across the same spread bins. We claim the relationship within these pools, not a universal law.
-
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{lccc}
-\toprule
-Locale & Sub-pool mean & 95\% CI & Full pool \\
-\midrule
-am-ET & 15.97 & [14.75, 17.19] & 25--29 \\
-sw-KE & 18.75 & [17.33, 20.11] & 31--33 \\
-jv-ID & 10.36 & [9.64, 11.05] & 16--18 \\
-my-MM & 2.60 & [2.42, 2.77] & 0.8--5.5 \\
-\bottomrule
-\end{tabular}
-\caption{Selection regret (pp) by locale: mean over random 3--4-model sub-pools with paired cluster-bootstrap CIs, vs.\ the full six-model pool range. Sub-pool draws are pseudo-replicates, so inference uses the per-locale CIs.}
-\label{tab:perlocale}
-\end{table}
+\paragraph{Independence of the regret curve.} The 1{,}600 draws reuse only 35 distinct subsets, so they are pseudo-replicates; leave-one-retriever-out, excluding the low-coverage \texttt{paraphrase-MiniLM}, and an independent MTOP sub-pool replication all preserve the monotone relationship (Appendix~\ref{app:boundary}, Table~\ref{tab:perlocale}). We claim the relationship within these pools, not a universal law.
 
 \begin{figure}[t]
 \centering
@@ -466,6 +430,49 @@ sw-KE & bge-m3 & 0.849 & 0.623 & 0.258 & 0.039 & 0.529 \\
 \end{tabular}
 \caption{Seed-mean coverage decomposition for the anchor retrievers ($U=(1-C)F_{unc}$; $F=E+U$). Full table in the pairwise report.}
 \label{tab:invert}
+\end{table}
+
+\section{Boundary details}
+\label{app:boundary}
+
+\paragraph{Native-index coverage.} Table~\ref{tab:native-cov} gives per-locale coverage under the English vs.\ native index; the native index removes the coverage gap on jv/sw but not on am/my, explaining where the residual native advantage concentrates (\S\ref{sec:boundary}).
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{e5-base-v2} & \multicolumn{2}{c}{bge-m3} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Locale & en & native & en & native \\
+\midrule
+am-ET & 0.094 & 0.167 & 0.857 & 0.911 \\
+jv-ID & 0.304 & 0.877 & 0.819 & 0.916 \\
+my-MM & 0.116 & 0.149 & 0.887 & 0.927 \\
+sw-KE & 0.232 & 0.850 & 0.849 & 0.923 \\
+\bottomrule
+\end{tabular}
+\caption{Coverage $C$ at $k{=}4$ under the English vs.\ native index (MASSIVE test).}
+\label{tab:native-cov}
+\end{table}
+
+\paragraph{Per-locale regret and independence checks.} Table~\ref{tab:perlocale} reports per-locale sub-pool regret with paired cluster-bootstrap CIs. The 1{,}600 draws reuse only 35 distinct 3--4-model subsets (642 of the 700 possible locale--seed--subset cells realized), so they are pseudo-replicates and cannot support model-pool generalization on their own. Three checks address this. (i) Leave-one-retriever-out: excluding any single strong retriever preserves the monotone curve (highest-spread bin 27.7--29.3 pp). (ii) Excluding the low-coverage \texttt{paraphrase-MiniLM} removes every pool with spread ${>}0.2$ (maximum remaining spread 0.16); the remaining five-model curve stays at 1.3--3.1 pp. (iii) An independent sub-pool replication on MTOP (four retrievers, five locales, disjoint from the MASSIVE pool; all 5 possible subsets, 2{,}000 draws) reproduces the monotone relationship: binned mean regret 2.81, 18.68, 20.79, 26.59, 60.06 pp across the same spread bins.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Locale & Sub-pool mean & 95\% CI & Full pool \\
+\midrule
+am-ET & 15.97 & [14.75, 17.19] & 25--29 \\
+sw-KE & 18.75 & [17.33, 20.11] & 31--33 \\
+jv-ID & 10.36 & [9.64, 11.05] & 16--18 \\
+my-MM & 2.60 & [2.42, 2.77] & 0.8--5.5 \\
+\bottomrule
+\end{tabular}
+\caption{Selection regret (pp) by locale: mean over random 3--4-model sub-pools with paired cluster-bootstrap CIs, vs.\ the full six-model pool range.}
+\label{tab:perlocale}
 \end{table}
 
 \section{Reproducibility Details}
