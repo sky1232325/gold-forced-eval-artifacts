@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
 from src.data import LocaleData, Row, build_index_rows
 from src.retrievers import DenseRetriever
 from src.metrics import compute_cell
-V12 = ROOT/"outputs_v12"; CANON = ROOT/"outputs_probeB2"/"canonical_split"; OUT = Path(r"D:\extras_outputs")
+V12 = ROOT/"outputs_v12"; CANON = ROOT/"outputs_probeB2"/"canonical_split"; OUT = ROOT/"outputs"/"extras_outputs"
 SEEDS=[42,43,44,45,46]; KS=[2,4,8]; MULTI=["multilingual-e5-base","bge-m3"]
 def main():
     OUT.mkdir(parents=True, exist_ok=True)

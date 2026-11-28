@@ -23,7 +23,7 @@ from src.stats import paired_cluster_ci_diff
 
 V12 = ROOT / "outputs_v12"
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
-NOUT = Path(r"E:\native_outputs"); SOUT = Path(r"E:\stats_outputs")
+NOUT = ROOT/"outputs"/"native_outputs"; SOUT = ROOT/"outputs"/"stats_outputs"
 KS = [2, 4, 8]; PK = 4
 SEEDS = [42, 43, 44, 45, 46]
 MULTI = ["multilingual-e5-base", "bge-m3"]

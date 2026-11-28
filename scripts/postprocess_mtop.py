@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 p = Path(r"D:\mtop_native_out\mtop_native_report.json")
 r = json.loads(p.read_text(encoding="utf-8"))
 r.pop("boundary_confirmed", None)
@@ -12,6 +13,6 @@ dose.sort(key=lambda d: d["coverage_spread"])
 r["dose_response_5pt"] = dose
 r["boundary_statement"] = "regret scales with residual coverage spread (~40-60x spread); comparable-coverage subsets (spread<=0.05) give ~1-2 pp; th (spread 0.009) 0.11 pp"
 p.write_text(json.dumps(r, indent=2), encoding="utf-8")
-e = Path(r"E:\RouteB_experiment_summary\reports\mtop\mtop_native_report.json")
+e = Path(r"reports/\mtop\mtop_native_report.json")
 e.write_text(json.dumps(r, indent=2), encoding="utf-8")
 print(json.dumps(dose, indent=2))

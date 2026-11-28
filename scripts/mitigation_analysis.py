@@ -25,7 +25,7 @@ from src.data import Row, LocaleData, prepare_data, build_index_rows
 from src.retrievers import DenseRetriever
 from src.metrics import compute_cell
 
-OUT = Path(r"E:\mitigation_outputs")
+OUT = ROOT/"outputs"/"mitigation_outputs"
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
 V12 = ROOT / "outputs_v12"
 SEEDS = [42, 43, 44, 45, 46]

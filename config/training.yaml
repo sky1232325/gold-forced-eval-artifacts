@@ -1,0 +1,18 @@
+# Classifier training hyperparameters (mirrors protocol_v1.2.yaml `training`; fp32 in code).
+# Checkpoint rule: en-US validation FULL-SPACE accuracy (60 intents), selected once then locked.
+# Target-locale data never used for training or tuning. 3 systems x 5 seeds = 15 runs (primary);
+# held-out replication re-trains seeds 47-51 (5 more runs per system).
+training:
+  max_epochs: 5
+  lr_candidates: [0.00001, 0.00002, 0.00003]   # train_one uses [0] = 1e-5
+  lr: 0.00001
+  effective_batch_size: 32
+  max_length: 64
+  optimizer: adamw
+  weight_decay: 0.01
+  grad_clip: 1.0
+  checkpoint_rule: val_full_space_accuracy
+  precision: fp32          # no autocast / mixed precision in src/train.py
+  attn_implementation: eager
+  pooling: mean
+  head: linear

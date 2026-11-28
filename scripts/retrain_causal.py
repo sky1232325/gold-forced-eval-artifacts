@@ -6,7 +6,7 @@ present), manipulate ONLY distractor difficulty using reference bge-m3 prototype
   EASY = K-1 least-similar distractors; HARD = K-1 most-similar distractors.
 Measure gold-forced accuracy F under each. Prediction: F_easy > F_hard (paired cluster CI>0)
 => distractor difficulty CAUSALLY drives F, independent of retriever/coverage.
-Output: E:\causal_outputs\causal_report.json
+Output: outputs/causal_report.json
 """
 from __future__ import annotations
 import json, sys
@@ -23,7 +23,7 @@ from src.stats import paired_cluster_ci_diff
 from src.train import train_one, _build_model, score_rows
 
 CKPT_DIR = Path(r"E:\checkpoints")
-OUT = Path(r"E:\causal_outputs")
+OUT = ROOT/"outputs"/"causal_outputs"
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
 KS = [2, 4, 8]
 PRIMARY_K = 4

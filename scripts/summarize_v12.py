@@ -1,5 +1,6 @@
 import json, numpy as np
 from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 
 out = Path(__file__).resolve().parents[1] / "outputs_v12"
 cells = json.load(open(out / "metric_cells_phase2b.json", encoding="utf-8"))

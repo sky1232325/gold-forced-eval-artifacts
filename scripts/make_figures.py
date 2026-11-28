@@ -2,11 +2,12 @@
 No embedded titles (captions live in LaTeX). PDF+SVG."""
 import json
 from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-REP = Path(r"E:\RouteB_experiment_summary\reports")
+REP = ROOT/"reports"
 FIG = Path(r"E:\RouteB_experiment_summary\paper\figures"); FIG.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42, "svg.fonttype": "none"})
 

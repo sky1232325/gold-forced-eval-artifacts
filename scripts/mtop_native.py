@@ -1,6 +1,6 @@
 """Exp 4: MTOP native-index + qualified-subset boundary replication (val-select/test-eval).
 Pre-registered: hi/th large coverage gap -> large effect; de/es/fr medium -> medium; comparable-coverage subset <=1pp.
-Output: E:\mtop_outputs\mtop_native_report.json
+Output: outputs/mtop_native_report.json
 """
 from __future__ import annotations
 import sys, json
@@ -11,7 +11,7 @@ from src.data import canonical_dedup, build_index_rows
 from src.retrievers import DenseRetriever
 from src.metrics import compute_cell
 import mtop_experiment as me
-OUT = Path(r"E:\mtop_outputs"); SEEDS = me.SEEDS; KS = me.KS; PK = 4
+OUT = ROOT/"outputs"/"mtop_outputs"; SEEDS = me.SEEDS; KS = me.KS; PK = 4
 LOCS = ["hi", "th", "de", "es", "fr"]; MULTI = ["multilingual-e5-base", "bge-m3"]
 
 def select_val(names, K, macro_val):

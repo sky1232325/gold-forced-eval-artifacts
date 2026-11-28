@@ -22,9 +22,9 @@ from src.common import LOG, write_json
 from src.data import Row, LocaleData, prepare_data, build_index_rows, get_intent_names
 from src.retrievers import DenseRetriever
 
-OUT = Path(r"E:\llm_outputs")
+OUT = ROOT/"outputs"/"llm_outputs"
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
-MODEL = Path(r"E:\models\Qwen2.5-1.5B-Instruct")
+MODEL = ROOT/"models"
 K = 4
 BATCH = 48
 

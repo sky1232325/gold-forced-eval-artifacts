@@ -27,7 +27,7 @@ from src.data import Row, LocaleData, prepare_data, build_index_rows
 from src.retrievers import DenseRetriever
 from src.stats import paired_cluster_ci_diff
 
-OUT = Path(r"E:\mechanism_outputs")  # D盘满，输出写E盘
+OUT = ROOT/"outputs"/"mechanism_outputs"  # D盘满，输出写E盘
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
 KS = [2, 4, 8]
 PRIMARY_K = 4

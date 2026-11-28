@@ -1,5 +1,6 @@
 import json, numpy as np
 from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 
 OUT = Path(__file__).resolve().parents[1] / "outputs_probeB2"
 d = json.load(open(OUT / "probeB2_summary.json", encoding="utf-8"))

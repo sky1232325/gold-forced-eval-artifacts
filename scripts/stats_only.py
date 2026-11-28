@@ -1,5 +1,5 @@
 """Stats-only rerun: paired cluster + hierarchical v3 (shared cluster resample) on MAIN frozen pair.
-Output: E:\stats_outputs\hierarchical_report.json (overwrites v2)."""
+Output: outputs/hierarchical_report.json (overwrites v2)."""
 from __future__ import annotations
 import sys, json
 from pathlib import Path
@@ -9,7 +9,7 @@ from src.data import LocaleData, Row, build_index_rows
 from src.retrievers import DenseRetriever
 from src.metrics import per_example_vectors
 from src.stats import paired_cluster_ci_diff
-V12 = ROOT/"outputs_v12"; CANON = ROOT/"outputs_probeB2"/"canonical_split"; SOUT = Path(r"E:\stats_outputs")
+V12 = ROOT/"outputs_v12"; CANON = ROOT/"outputs_probeB2"/"canonical_split"; SOUT = ROOT/"outputs"/"stats_outputs"
 SEEDS=[42,43,44,45,46]; PK=4; MAIN_F,MAIN_E2E="e5-base-v2","multilingual-e5-base"
 def main():
     cfg = yaml.safe_load(open(ROOT/"config"/"protocol_v1.2.yaml", encoding="utf-8"))

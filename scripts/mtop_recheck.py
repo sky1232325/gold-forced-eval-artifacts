@@ -4,7 +4,7 @@ Recompute high-resource (de/es/fr) K4 Q from per-example natural_correct of the 
 winners (F=bge-base-en-v1.5, E2E=bge-m3): pooled cluster-bootstrap point/CI (seed 20261126) and
 macro-mean-over-locales. Recompute coverage K4 for bge-base-en-v1.5 / bge-m3 / e5-base-v2 so the
 dose-response pairing matches the winners. Add high-resource group back as dose-response boundary.
-Output: E:\mtop_outputs\mtop_recheck.json
+Output: outputs/mtop_recheck.json
 """
 from __future__ import annotations
 import sys
@@ -21,7 +21,7 @@ from src.metrics import compute_cell, per_example_vectors
 from src.stats import paired_cluster_ci_diff
 import mtop_experiment as me
 
-OUT = Path(r"E:\mtop_outputs")
+OUT = ROOT/"outputs"/"mtop_outputs"
 SEEDS = me.SEEDS; KS = me.KS; PK = 4
 
 

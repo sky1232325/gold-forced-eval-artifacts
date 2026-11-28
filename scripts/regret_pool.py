@@ -1,6 +1,6 @@
 """Exp 2: realistic multilingual retriever pool + regret-vs-coverage-spread curve (en-index, val-select/test-eval).
 Regret = E2E_test(E2E-winner) - E2E_test(F-winner) over random sub-pools; x-axis coverage spread (max-min C).
-Output: E:\pool_outputs\regret_report.json
+Output: outputs/regret_report.json
 """
 from __future__ import annotations
 import sys, json, itertools, random
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
 from src.data import LocaleData, Row, build_index_rows
 from src.retrievers import DenseRetriever
 from src.metrics import compute_cell
-V12 = ROOT/"outputs_v12"; CANON = ROOT/"outputs_probeB2"/"canonical_split"; OUT = Path(r"D:\pool_outputs")
+V12 = ROOT/"outputs_v12"; CANON = ROOT/"outputs_probeB2"/"canonical_split"; OUT = ROOT/"outputs"/"pool_outputs"
 SEEDS = [42,43,44,45,46]; PK = 4
 POOL = [
  {"name":"multilingual-e5-small","repo":"intfloat/multilingual-e5-small","kind":"sentence_transformers","query_prefix":"query: ","passage_prefix":"passage: "},

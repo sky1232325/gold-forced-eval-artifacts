@@ -3,7 +3,7 @@
 Uses RETAINED score matrices (outputs_v12 scores_*.npz) -- no retraining. Reference bge-m3 prototypes
 rank non-gold intents by query similarity; 5 difficulty levels = windows of K-1 distractors at
 similarity quantiles 0/.25/.5/.75/1 (easiest..hardest). Measure gold-forced F per level.
-Output: E:\causal_outputs\causal_expand_report.json (monotonic F-vs-difficulty curves + easy-hard CI).
+Output: outputs/causal_expand_report.json (monotonic F-vs-difficulty curves + easy-hard CI).
 """
 from __future__ import annotations
 import json, sys
@@ -20,7 +20,7 @@ from src.stats import paired_cluster_ci_diff
 
 V12 = ROOT / "outputs_v12"
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
-OUT = Path(r"E:\causal_outputs")
+OUT = ROOT/"outputs"/"causal_outputs"
 KS = [4]; PK = 4
 CLFS = ["xlmr_ce", "xlmr_pairwise", "mbert_ce"]
 SEEDS = [42, 43, 44]
