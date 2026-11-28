@@ -1,4 +1,5 @@
 import sys, json
+import os
 from pathlib import Path
 import torch, yaml
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
@@ -19,8 +20,8 @@ spec = next(s for s in cfg["retrievers"]["G3"]["models"] if s["name"]=="bge-m3")
 r = DenseRetriever(dict(spec, index_locale="en-US"), device="cuda")
 r.build_index(build_index_rows(en))
 res = r.retrieve(ld.test[:8], 4, max_K=8)
-tok = AutoTokenizer.from_pretrained(r"E:\models\Qwen2.5-1.5B-Instruct"); tok.padding_side="left"
-model = AutoModelForCausalLM.from_pretrained(r"E:\models\Qwen2.5-1.5B-Instruct", torch_dtype=torch.float16, attn_implementation="sdpa").to("cuda"); model.eval()
+tok = AutoTokenizer.from_pretrained(os.environ.get("QWEN_PATH", str(ROOT / "models" / "Qwen2.5-1.5B-Instruct"))); tok.padding_side="left"
+model = AutoModelForCausalLM.from_pretrained(os.environ.get("QWEN_PATH", str(ROOT / "models" / "Qwen2.5-1.5B-Instruct")), torch_dtype=torch.float16, attn_implementation="sdpa").to("cuda"); model.eval()
 if tok.pad_token_id is None: tok.pad_token=tok.eos_token
 for i,row in enumerate(ld.test[:8]):
     cand=res.topk_intents[i][:4]; cn=[names[c] for c in cand]

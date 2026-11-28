@@ -5,7 +5,7 @@ Fixes vs v1:
  Bug A: Exp2 qualified subset computed from PER-LOCALE cells (not 4-locale macro).
  Bug C: Exp3 hierarchical uses the MAIN prereg frozen K4 pair (F=e5-base-v2, E2E=multilingual-e5-base).
  Leakage check: native index built only from target-locale TRAIN; assert train/test source_id & norm_sha disjoint.
-Outputs: E:\native_outputs\native_index_report.json, E:\stats_outputs\hierarchical_report.json
+Outputs: outputs/native/native_index_report.json, outputs/stats/hierarchical_report.json
 """
 from __future__ import annotations
 import json, sys

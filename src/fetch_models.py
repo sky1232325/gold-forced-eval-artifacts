@@ -1,17 +1,18 @@
 """Fetch retriever/classifier weights from ModelScope (HF egress quota blocked hf-mirror).
 
-Downloads to D:\models and writes outputs/model_paths.json mapping HF repo -> local snapshot
+Downloads to $MODEL_ROOT (default <repo>/models) and writes outputs/model_paths.json mapping HF repo -> local snapshot
 path. The intended HF revisions remain recorded in protocol.yaml for audit; the actual
 weights source (ModelScope) is logged here as an environment adaptation. Model weights for
 these public models are identical across hubs; coverage behavior is the gate target.
 """
 import json
+import os
 from pathlib import Path
 
 from modelscope import snapshot_download
 
 OUT = Path(__file__).resolve().parent.parent / "outputs"
-CACHE = r"D:\models"
+CACHE = Path(os.environ.get("MODEL_ROOT", str(Path(__file__).resolve().parents[1] / "models")))
 
 # HF repo -> candidate ModelScope ids (first that resolves wins)
 MODELS = {

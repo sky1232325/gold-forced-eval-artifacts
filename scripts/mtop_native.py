@@ -107,6 +107,6 @@ def main():
     report["qualified_subset"] = qual
     report["per_locale_coverage_native"] = {n: {l: round(cov["native"][n][l], 3) for l in LOCS} for n in names}
     report["boundary_confirmed"] = all(abs(v["mean_adv_pp"]) <= 1.0 for v in qual.values()) if qual else None
-    (Path(r"D:\mtop_native_out")/"mtop_native_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    (OUT / "mtop_native_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(json.dumps({"K4": report["per_K"]["K4"], "qualified_subset": qual, "boundary_confirmed": report["boundary_confirmed"]}, indent=2))
 if __name__ == "__main__": main()

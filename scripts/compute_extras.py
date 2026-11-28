@@ -1,5 +1,5 @@
 """Extras: Table 2 (test seed-mean C/F/E, 4 retrievers x k{2,4,8}, en-index) +
-native multilingual-only per-seed divergence cost (MASSIVE). Outputs D:\extras_outputs\*.json"""
+native multilingual-only per-seed divergence cost (MASSIVE). Outputs outputs/extras/*.json"""
 from __future__ import annotations
 import sys, json
 from pathlib import Path

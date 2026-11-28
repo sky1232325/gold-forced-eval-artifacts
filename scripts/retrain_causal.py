@@ -1,6 +1,6 @@
 """Restore deleted xlmr_ce checkpoint (seed42) + CAUSAL mechanism intervention.
 
-Part 1: retrain xlmr_ce seed42 on en-US train, val-selected, save to E:\checkpoints.
+Part 1: retrain xlmr_ce seed42 on en-US train, val-selected, save to outputs/checkpoints.
 Part 2: causal test of weak-distractor inflation. Hold gold & coverage FIXED (gold always
 present), manipulate ONLY distractor difficulty using reference bge-m3 prototypes:
   EASY = K-1 least-similar distractors; HARD = K-1 most-similar distractors.
@@ -22,7 +22,7 @@ from src.retrievers import DenseRetriever
 from src.stats import paired_cluster_ci_diff
 from src.train import train_one, _build_model, score_rows
 
-CKPT_DIR = Path(r"E:\checkpoints")
+CKPT_DIR = ROOT / "outputs" / "checkpoints"
 OUT = ROOT/"outputs"/"causal_outputs"
 CANON = ROOT / "outputs_probeB2" / "canonical_split"
 KS = [2, 4, 8]

@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-p = Path(r"D:\mtop_native_out\mtop_native_report.json")
+p = ROOT / "outputs" / "mtop_outputs" / "mtop_native_report.json"
 r = json.loads(p.read_text(encoding="utf-8"))
 r.pop("boundary_confirmed", None)
 cov = r["per_locale_coverage_native"]; qual = r["qualified_subset"]

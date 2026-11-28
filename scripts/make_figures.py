@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 REP = ROOT/"reports"
-FIG = Path(r"E:\RouteB_experiment_summary\paper\figures"); FIG.mkdir(parents=True, exist_ok=True)
+FIG = ROOT / "paper" / "figures"; FIG.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42, "svg.fonttype": "none"})
 
 pts = json.loads((REP/"pool"/"regret_points.json").read_text(encoding="utf-8"))
