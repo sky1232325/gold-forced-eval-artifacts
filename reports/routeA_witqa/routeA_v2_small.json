@@ -1,0 +1,391 @@
+{
+  "protocol": "oracle+retrieved-context (WiTQA top-1 public runs; NOT intent top-k gold-forced)",
+  "definitions": {
+    "E": "EM(reader(natural top-1))",
+    "F": "EM(reader([gold support, natural top-1] dedup))",
+    "C_ans": "gold answer string in natural top-1",
+    "C_supp": "gold support passage == natural top-1 (normalized)",
+    "C_supp_contain": "gold support text is a substring of natural top-1 (normalized)"
+  },
+  "reader_prompt": "Read the passage and answer the question with a short entity name.\nPassage: {ctx}\nQuestion: {q}\nAnswer:",
+  "context_order": "[gold support, natural top-1]; duplicate dropped if equal",
+  "k_natural": 1,
+  "model": "D:\\models\\flan-t5-small",
+  "n": 5000,
+  "seed": 20261128,
+  "dedup_count": {
+    "BM25": 0,
+    "Contriever": 57,
+    "BGE-large": 61,
+    "GTR-large": 58,
+    "GTR-xl": 57
+  },
+  "per_retriever": {
+    "BM25": {
+      "E": 0.5067999958992004,
+      "F": 0.6141999959945679,
+      "C_ans": 0.7074000239372253,
+      "C_supp": 0.0,
+      "C_supp_contain": 0.243
+    },
+    "Contriever": {
+      "E": 0.5192000269889832,
+      "F": 0.7250000238418579,
+      "C_ans": 0.651199996471405,
+      "C_supp": 0.01140000019222498,
+      "C_supp_contain": 0.2326
+    },
+    "BGE-large": {
+      "E": 0.6632000207901001,
+      "F": 0.7161999940872192,
+      "C_ans": 0.8622000217437744,
+      "C_supp": 0.012199999764561653,
+      "C_supp_contain": 0.3808
+    },
+    "GTR-large": {
+      "E": 0.6114000082015991,
+      "F": 0.6868000030517578,
+      "C_ans": 0.8011999726295471,
+      "C_supp": 0.011599999852478504,
+      "C_supp_contain": 0.3136
+    },
+    "GTR-xl": {
+      "E": 0.6295999884605408,
+      "F": 0.6905999779701233,
+      "C_ans": 0.8281999826431274,
+      "C_supp": 0.01140000019222498,
+      "C_supp_contain": 0.3372
+    }
+  },
+  "ci95": {
+    "BM25": {
+      "E95": [
+        0.49239999055862427,
+        0.5204049944877625
+      ],
+      "F95": [
+        0.6007949709892273,
+        0.628000020980835
+      ]
+    },
+    "Contriever": {
+      "E95": [
+        0.5053949952125549,
+        0.5338050127029419
+      ],
+      "F95": [
+        0.7123950123786926,
+        0.7372050285339355
+      ]
+    },
+    "BGE-large": {
+      "E95": [
+        0.649399995803833,
+        0.6765999794006348
+      ],
+      "F95": [
+        0.703594982624054,
+        0.7289999723434448
+      ]
+    },
+    "GTR-large": {
+      "E95": [
+        0.5979949831962585,
+        0.6252049803733826
+      ],
+      "F95": [
+        0.6740000247955322,
+        0.6998000144958496
+      ]
+    },
+    "GTR-xl": {
+      "E95": [
+        0.6155949831008911,
+        0.6431999802589417
+      ],
+      "F95": [
+        0.6767950057983398,
+        0.7031999826431274
+      ]
+    }
+  },
+  "pairwise": [
+    {
+      "pair": [
+        "BM25",
+        "Contriever"
+      ],
+      "dE_pp": -1.24,
+      "dE_ci95_pp": [
+        -2.74,
+        0.22
+      ],
+      "dF_pp": -11.08,
+      "dF_ci95_pp": [
+        -12.36,
+        -9.82
+      ],
+      "E_winner": "Contriever",
+      "F_winner": "Contriever",
+      "inverted": false,
+      "regret_pp": 0.0,
+      "regret_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "near_tie_E": false,
+      "costly_inversion": false
+    },
+    {
+      "pair": [
+        "BM25",
+        "BGE-large"
+      ],
+      "dE_pp": -15.64,
+      "dE_ci95_pp": [
+        -17.16,
+        -14.22
+      ],
+      "dF_pp": -10.2,
+      "dF_ci95_pp": [
+        -11.42,
+        -8.98
+      ],
+      "E_winner": "BGE-large",
+      "F_winner": "BGE-large",
+      "inverted": false,
+      "regret_pp": 0.0,
+      "regret_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "near_tie_E": false,
+      "costly_inversion": false
+    },
+    {
+      "pair": [
+        "BM25",
+        "GTR-large"
+      ],
+      "dE_pp": -10.46,
+      "dE_ci95_pp": [
+        -11.94,
+        -8.94
+      ],
+      "dF_pp": -7.26,
+      "dF_ci95_pp": [
+        -8.48,
+        -5.98
+      ],
+      "E_winner": "GTR-large",
+      "F_winner": "GTR-large",
+      "inverted": false,
+      "regret_pp": 0.0,
+      "regret_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "near_tie_E": false,
+      "costly_inversion": false
+    },
+    {
+      "pair": [
+        "BM25",
+        "GTR-xl"
+      ],
+      "dE_pp": -12.28,
+      "dE_ci95_pp": [
+        -13.76,
+        -10.72
+      ],
+      "dF_pp": -7.64,
+      "dF_ci95_pp": [
+        -8.86,
+        -6.38
+      ],
+      "E_winner": "GTR-xl",
+      "F_winner": "GTR-xl",
+      "inverted": false,
+      "regret_pp": 0.0,
+      "regret_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "near_tie_E": false,
+      "costly_inversion": false
+    },
+    {
+      "pair": [
+        "Contriever",
+        "BGE-large"
+      ],
+      "dE_pp": -14.4,
+      "dE_ci95_pp": [
+        -15.68,
+        -13.06
+      ],
+      "dF_pp": 0.88,
+      "dF_ci95_pp": [
+        -0.12,
+        1.86
+      ],
+      "E_winner": "BGE-large",
+      "F_winner": "Contriever",
+      "inverted": true,
+      "regret_pp": 14.4,
+      "regret_ci95_pp": [
+        13.06,
+        15.68
+      ],
+      "near_tie_E": false,
+      "costly_inversion": true
+    },
+    {
+      "pair": [
+        "Contriever",
+        "GTR-large"
+      ],
+      "dE_pp": -9.22,
+      "dE_ci95_pp": [
+        -10.52,
+        -7.92
+      ],
+      "dF_pp": 3.82,
+      "dF_ci95_pp": [
+        2.74,
+        4.9
+      ],
+      "E_winner": "GTR-large",
+      "F_winner": "Contriever",
+      "inverted": true,
+      "regret_pp": 9.22,
+      "regret_ci95_pp": [
+        7.92,
+        10.52
+      ],
+      "near_tie_E": false,
+      "costly_inversion": true
+    },
+    {
+      "pair": [
+        "Contriever",
+        "GTR-xl"
+      ],
+      "dE_pp": -11.04,
+      "dE_ci95_pp": [
+        -12.3,
+        -9.68
+      ],
+      "dF_pp": 3.44,
+      "dF_ci95_pp": [
+        2.42,
+        4.46
+      ],
+      "E_winner": "GTR-xl",
+      "F_winner": "Contriever",
+      "inverted": true,
+      "regret_pp": 11.04,
+      "regret_ci95_pp": [
+        9.68,
+        12.3
+      ],
+      "near_tie_E": false,
+      "costly_inversion": true
+    },
+    {
+      "pair": [
+        "BGE-large",
+        "GTR-large"
+      ],
+      "dE_pp": 5.18,
+      "dE_ci95_pp": [
+        4.02,
+        6.4
+      ],
+      "dF_pp": 2.94,
+      "dF_ci95_pp": [
+        2.06,
+        3.92
+      ],
+      "E_winner": "BGE-large",
+      "F_winner": "BGE-large",
+      "inverted": false,
+      "regret_pp": 0.0,
+      "regret_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "near_tie_E": false,
+      "costly_inversion": false
+    },
+    {
+      "pair": [
+        "BGE-large",
+        "GTR-xl"
+      ],
+      "dE_pp": 3.36,
+      "dE_ci95_pp": [
+        2.34,
+        4.42
+      ],
+      "dF_pp": 2.56,
+      "dF_ci95_pp": [
+        1.72,
+        3.44
+      ],
+      "E_winner": "BGE-large",
+      "F_winner": "BGE-large",
+      "inverted": false,
+      "regret_pp": 0.0,
+      "regret_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "near_tie_E": false,
+      "costly_inversion": false
+    },
+    {
+      "pair": [
+        "GTR-large",
+        "GTR-xl"
+      ],
+      "dE_pp": -1.82,
+      "dE_ci95_pp": [
+        -2.82,
+        -0.8
+      ],
+      "dF_pp": -0.38,
+      "dF_ci95_pp": [
+        -1.24,
+        0.46
+      ],
+      "E_winner": "GTR-xl",
+      "F_winner": "GTR-xl",
+      "inverted": false,
+      "regret_pp": 0.0,
+      "regret_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "near_tie_E": false,
+      "costly_inversion": false
+    }
+  ],
+  "inverted_pairs": 3,
+  "costly_inversions": 3,
+  "total_pairs": 10,
+  "E_ranking": [
+    "BGE-large",
+    "GTR-xl",
+    "GTR-large",
+    "Contriever",
+    "BM25"
+  ],
+  "F_ranking": [
+    "Contriever",
+    "BGE-large",
+    "GTR-xl",
+    "GTR-large",
+    "BM25"
+  ]
+}
