@@ -7,7 +7,7 @@ Companion code and results for "Coverage Asymmetry Makes Gold-Forced Evaluation 
 - `reports/`: JSON results per experiment (see subfolders v12, v21, gen, probeB2, mtop, mechanism, mitigation, llm, causal, native, stats, pool).
 - `config/protocol_v1.2.yaml`: locked protocol (retrievers, revisions, splits, gates).
 - `figures/`: vector Figure 1 (regret dual curve) and Figure 2 (causal 5-level), PDF+SVG.
-- `references.bib`: bibliography (REIC from ACL Anthology; remaining author lists to be completed at submission).
+- `references.bib`: bibliography (REIC from ACL Anthology; full author lists verified from ACL Anthology / arXiv).
 - `SHA256SUMS.txt`: checksums of every file in this package.
 
 ## Environment
