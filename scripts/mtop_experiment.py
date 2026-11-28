@@ -28,7 +28,7 @@ from src.stats import paired_cluster_ci_diff
 from src.train import train_one, produce_scores
 
 MTOP = ROOT / "data" / "mtop" / "mtop"
-OUT = ROOT/"outputs"/"mtop_outputs"  # D盘满，输出写E盘(22GB空闲)；模型仍从D盘只读加载
+OUT = ROOT/"outputs"/"mtop_outputs"
 SEEDS = [42, 43, 44, 45, 46]
 KS = [2, 4, 8]
 PRIMARY_K = 4

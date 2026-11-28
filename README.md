@@ -25,7 +25,7 @@ Python 3.13; torch 2.6.0+cu124; transformers 5.24.1; CUDA 12.4; single RTX 4060 
 ```
 pip install -r requirements.txt
 # unpack Release assets into the repo root:
-#   scores_massive.zip -> outputs_v12/ ; scores_mtop.zip -> outputs_mtop/ ; canonical_splits.zip -> outputs_probeB2/canonical_split/
+#   scores_massive.zip -> outputs_v12/ ; scores_mtop.zip -> outputs/mtop_outputs/ ; canonical_splits.zip -> outputs_probeB2/canonical_split/
 export MODEL_ROOT=/path/to/models   # optional
 python scripts/compute_extras.py    # Table 1 raw + native divergence cost
 python scripts/regret_pool.py       # Fig 3 / Table 7
