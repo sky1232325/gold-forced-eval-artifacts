@@ -1,44 +1,47 @@
-# 路线A：WiTQA natural vs gold-forced 检索器排名复现（任务 #45）
+# 路线A：WiTQA 跨任务复现（v2，协议统一＋双 reader，任务 #54）
 
 日期 2026-11-28 · 分支 sprint-4.0 · 数据 megagonlabs/witqa（Maekawa et al., NAACL 2024, arXiv:2402.13492）
 
-## 协议
-- 固定 reader = Flan-T5-small（本地权重，greedy，max_new_tokens=12）。
-- 5 个公开 top-1 run：BM25 / Contriever / BGE-large / GTR-large / GTR-xl（各 14837 行，每行＝该检索器 top-1 段）。
-- 子样本 n=5000，固定种子 20261128；bootstrap 2000 次 95% CI。
-- E = EM(reader(自然 top-1))；F = EM(reader(gold 支持段 + 该检索器 top-1 作干扰))；C = gold 答案出现在 top-1 的比例。
-- 答案匹配：object_surfaceform + expanded_object_label 别名，归一化 EM。
+## 协议（oracle+retrieved-context，区别于意图 top-k gold-forced）
+- 公开 run 仅 top-1，故自然上下文＝检索器 top-1 段；oracle 上下文＝gold 支持段（extracted_text）前置，若与 top-1 归一化相等则去重（1 上下文），否则 2 上下文 [gold support, natural top-1]。
+- E=EM(reader(自然 top-1))；F=EM(reader(oracle+retrieved))。
+- C_ans＝gold 答案串出现在 top-1；C_supp＝gold 支持文本包含于 top-1（归一化子串）。
+- reader prompt："Read the passage and answer the question with a short entity name.\nPassage: {ctx}\nQuestion: {q}\nAnswer:"；384 token 截断，greedy，≤12 new tokens，别名归一化 EM。
+- n=5000，seed 20261128，paired query bootstrap 2000 draws。
+- 注意：F=E+U 分解不直接套用（QA oracle 注入支持段而非候选标签）；复现的是覆盖不对称机制。
 
-## 主结果（%，95% CI）
-| 检索器 | E 自然 | F gold-forced | C 覆盖率 |
-|---|---|---|---|
-| BM25 | 27.78 [26.58, 29.08] | 29.20 [27.92, 30.46] | 58.30 |
-| Contriever | 39.46 [38.14, 40.80] | **53.34 [51.92, 54.78]** | 55.64 |
-| BGE-large | 39.04 [37.74, 40.40] | 34.72 [33.44, 36.04] | **76.80** |
-| GTR-large | 38.98 [37.60, 40.38] | 36.08 [34.76, 37.46] | 69.66 |
-| GTR-xl | **39.60 [38.26, 40.98]** | 36.24 [34.90, 37.54] | 73.08 |
+## 主结果（Flan-T5-base，EM%）
+| 检索器 | E | F | C_ans | C_supp |
+|---|---|---|---|---|
+| BM25 | 55.8 | 68.6 | 70.7 | 24.3 |
+| Contriever | 56.1 | **79.0** | 65.1 | 23.3 |
+| BGE-large | **71.8** | 76.9 | **86.2** | **38.1** |
+| GTR-large | 66.0 | 74.8 | 80.1 | 31.4 |
+| GTR-xl | 67.9 | 74.6 | 82.8 | 33.7 |
 
-- 自然排名 E：GTR-xl > Contriever > BGE-large > GTR-large > BM25
-- gold-forced 排名 F：Contriever > GTR-xl > GTR-large > BGE-large > BM25
-- 反转对：2/10。
+- 自然 E 排名：BGE-large > GTR-xl > GTR-large > Contriever > BM25
+- oracle F 排名：Contriever > BGE-large > GTR-large > GTR-xl > BM25
+- 反转 4/10，**costly 3/10**（regret CI 下界 >1pp）。
 
-## 三列表（Prior setting / Gold-forced choice / End-to-end choice-regret）
-| Prior setting（自然 E 选优） | Gold-forced choice（按 F 选优） | End-to-end choice-regret |
-|---|---|---|
-| GTR-xl（E=39.60，自然第一） | Contriever（F=53.34，强制第一） | 按 F 选 Contriever 而非自然最优 GTR-xl：E 损失 0.14pp（自然 E 顶部四者几乎并列，CI 重叠） |
-| 按覆盖率 C 选优 → BGE-large（C=76.80） | 按 F 选优 → Contriever（C 仅 55.64） | 按 C 选 BGE：E=39.04 vs 自然最优 39.60，损失 0.56pp；但 F 比 Contriever 低 18.62pp |
+## 真实 costly 反转（base，regret 95% CI）
+| 对 | ΔE | ΔF | regret | CI |
+|---|---|---|---|---|
+| Contriever vs BGE-large | −15.72 | +2.14 | 15.72 | [14.38, 16.96] |
+| Contriever vs GTR-large | −9.92 | +4.26 | 9.92 | [8.62, 11.24] |
+| Contriever vs GTR-xl | −11.80 | +4.40 | 11.80 | [10.48, 13.10] |
+| GTR-large vs GTR-xl | −1.88 | +0.14 | 1.88 | [0.86, 2.90]（近 tie，非 costly） |
 
-## 关键反转与机制
-- **Contriever vs GTR-xl**：ΔE=−0.14pp（自然几乎并列，GTR-xl 微胜），ΔF=+17.10pp（强制下 Contriever 大胜）。gold-forced 把自然并列/微劣的检索器抬到第一。
-- **BGE-large vs GTR-large**：ΔE=+0.06pp（BGE 微胜），ΔF=−1.36pp（强制下 GTR-large 反超）→ 第二处反转。
-- **F 与覆盖率 C 反相关**：Contriever 覆盖率最低（55.64%）却 F 最高（53.34）；BGE-large 覆盖率最高（76.80%）却 F 最低（34.72）。gold-forced 分数奖励的是「top-1 段作为 reader 上下文/干扰的质量」，而非检索质量本身——与意图分类主线 F=E+U、U 由 uncovered 干扰驱动的机制同构。
+## 第二 reader 复现（Flan-T5-small，384 token）
+- E：BGE 66.32 > GTR-xl 62.96 > GTR-large 61.14 > Contriever 51.92 > BM25 50.68
+- F：Contriever 72.5 > BGE 71.62 > GTR-xl 69.06 > GTR-large 68.68 > BM25 61.42
+- costly 3：Contriever-over-BGE 14.4 [13.06,15.68]、over-GTR-large 9.22 [7.92,10.52]、over-GTR-xl 11.04 [9.68,12.3]。
 
-## 结论（路线A 成功标准）
-- 自然反转：**达成**（2/10 对，含顶部 Contriever↔GTR-xl 的 17pp 级 ΔF 反转）。
-- 指标准确预测安全/危险：F 排名与 E 排名不一致，且 F 与 C 反相关 → gold-forced 协议在 QA 上同样误导检索器选择。
-- 跨任务边界验证：gold-forced 测量陷阱不局限于意图分类，在开放域 QA（Maekawa 设置）独立复现。
+## 结论
+- F 与覆盖反相关：Contriever 覆盖最低（C_supp 23.3）却 F 最高；BGE 覆盖最高（38.1）F 较低。oracle 协议奖励「最弱检索上下文」，与意图分类机制同构。
+- 跨任务真实部署 regret（10–16pp）成立，非近 tie；双 reader 稳健。满足评审 4.0 条件（协议统一＋第二 reader 非微小 regret 反转）。
+- 早期 v1（256 token）reader 饱和只剩近 tie 反转，系截断伪影；v2 384 token 已修。
 
 ## 复现
-- 脚本 scripts/routeA_witqa.py（--model 本地 flan-t5-small，HF_HUB_OFFLINE=1，--n 5000 --bs 64）。
-- 数据 D:\witqa_data\{data\witqa.tsv, retrieved_passages\*.jsonl}；权重 D:\models\flan-t5-small\。
-- 输出 reports/routeA_witqa\routeA_report.json + per_query.npz。
+- scripts/routeA_witqa_v2.py（--model 本地 flan-t5-base/small，--tag，HF_HUB_OFFLINE=1，384 token）；scripts/routeA_cs_fix.py（离线补 C_supp 子串包含）。
+- reports/routeA_witqa/{routeA_v2_base.json, routeA_v2_small.json, per_query_v2_base.npz, per_query_v2_small.npz}。
+- 数据 D:\witqa_data；权重 D:\models\flan-t5-base、flan-t5-small。

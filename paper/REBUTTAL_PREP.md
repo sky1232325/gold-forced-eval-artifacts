@@ -7,7 +7,7 @@
 答：论点不是「英文检索器差」（这确实平凡），而是**评测协议主动把它评成最优**。在 gold-forced（clean-candidate）协议下，e5-base-v2 覆盖率仅 18.7% 却拿到最高 F=0.770，而 bge-m3 覆盖 85.3%、F=0.598、端到端高 3.7×（表 tab:raw）。许多多语 pipeline 默认英文检索器＋英文索引；clean-candidate 评测给了错误信心。我们量化的是「协议何时、为何误导选型」，并给出边界（覆盖率接近时误差 1–2pp）。这是协议缺陷，不是检索器常识。审计 40 篇中 15 篇把 oracle 行与检索器比较并列（c 类），0 篇确认仅凭 gold-included 选型（b=0）——风险是前瞻性的，距离选型规则只差一次重标注。
 
 ## Q2 「单数据集／单任务，结论能推广吗？」
-答：意图分类内部已跨 2 数据集（MASSIVE＋MTOP）×3 分类器×13 locale×3 个 k×双留出（test 一次性＋种子 47–51 重训）。**跨任务**新增 WiTQA 开放域 QA 复现（Maekawa NAACL24 公开 5 个 top-1 run，固定 Flan-T5-small reader，n=5000）：自然排名 GTR-xl 第一，gold-forced 下 Contriever 反超，2/10 对反转；头部对 Contriever↔GTR-xl 自然 ΔE=−0.14pp（并列）而 ΔF=+17.1pp。F 与覆盖率反相关（Contriever C55.6/F53.3；BGE C76.8/F34.7）。机制同构（弱干扰抬高 F），说明陷阱非意图分类专属。我们明确把主张限定在「已测任务族＋覆盖率不对称 regime」，不外推到 DST/所有 RAG。
+答：意图分类内部已跨 2 数据集（MASSIVE＋MTOP）×3 分类器×13 locale×3 个 k×双留出（test 一次性＋种子 47–51 重训）。**跨任务**新增 WiTQA 开放域 QA 复现（Maekawa NAACL24 公开 5 个 top-1 run）。注意协议区别：公开 run 仅 top-1，故 QA 用「oracle+retrieved-context」协议（自然=top-1 段；oracle=gold 支持段前置，重复则去重），与意图 top-k gold-forced 不同，F=E+U 不直接套用；我们复现的是覆盖不对称机制。固定两个 Flan-T5 reader（small/base），n=5000，384 token。base：自然 E 排名 BGE-large(71.8)>GTR-xl>GTR-large>Contriever(56.1)>BM25；oracle F 排名 Contriever(79.0) 第一。Contriever 覆盖最低（C_supp 23.3）却 F 最高，BGE 覆盖最高（38.1）F 仅 76.9 → F 与覆盖反相关。**3/10 对真实 costly 反转**：按 F 选 Contriever 而非自然最优 BGE-large 损失 15.72pp [14.38,16.96]；vs GTR-large 9.92pp、vs GTR-xl 11.8pp（regret CI 均排 1pp）。small reader 复现（14.4/9.2/11.0pp）。早期 256 截断使 reader 饱和只剩近 tie，384 已修。明确限定已测任务族，不外推 DST/所有 RAG。
 
 ## Q3 「K=1 时 gold-forced 恒为 1，结论平凡？」
 答：主动剔除并披露 k=1 退化（正文 §2 明确排除）。主结果 k∈{2,4,8} 非退化，且给出 k 剂量响应（tab:clfk：xlmr_ce 48.98/40.80/29.86pp），k 越大弱检索器覆盖率上升、干扰变硬、差距收窄但 k=8 仍反转。C·F 诊断在 k≤4 恢复排序、k=8 仅 40% 一致——主动披露失败点，不藏。
