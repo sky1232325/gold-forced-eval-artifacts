@@ -266,7 +266,7 @@ The inversion is governed by coverage asymmetry. Four controls establish the bou
 
 The inversion is not specific to intent classification. We replicate it on open-domain QA with the public WiTQA benchmark and retriever runs of \citet{maekawa-etal-2024-retrieval}. Because the public runs are top-one, this is an \emph{oracle+retrieved-context} protocol, distinct from the intent top-$k$ gold-forced protocol of \S\ref{sec:background}: the natural context is the retriever's top-1 passage, and the oracle context prepends the gold supporting passage (dropped when it duplicates the top-1). We fix a Flan-T5 reader and score $E{=}\mathrm{EM}$(natural) and $F{=}\mathrm{EM}$(oracle+retrieved) on 5{,}000 queries (seed 20261128), reporting two coverages: $C_{\mathrm{ans}}$ (gold answer string in the top-1) and $C_{\mathrm{supp}}$ (gold support text contained in the top-1). The prompt and context order are in Appendix~\ref{app:qa}.
 
-Table~\ref{tab:qa} (Flan-T5-base) shows the same signature as intent classification: the natural winner BGE-large ($E{=}71.8$, highest coverage $C_{\mathrm{supp}}{=}38.1$) is ranked only second under oracle forcing, while Contriever---the \emph{lowest}-coverage retriever ($C_{\mathrm{supp}}{=}23.3$)---is ranked first ($F{=}79.0$). Selecting by $F$ thus prefers Contriever over BGE-large at a deployment cost of 15.7 pp (95\% CI $[14.4, 17.0]$); 3 of 10 retriever pairs invert with regret CIs excluding 1 pp (Appendix~\ref{app:qa}, Table~\ref{tab:qa-pairs}). A second reader (Flan-T5-small) replicates the effect (Contriever-over-BGE regret 14.4 pp $[13.1, 15.7]$), so the costly inversion is not reader-specific. As in intent classification, $F$ anti-correlates with coverage: the retriever leaving the weakest retrieved context is rewarded by oracle forcing. We do not claim the intent $F=E+U$ decomposition transfers verbatim---the QA oracle injects a support passage, not a candidate label---so this is a replication of the coverage-asymmetry mechanism under its own protocol, not of the identical estimator.
+Table~\ref{tab:qa} (Flan-T5-base) shows the same signature as intent classification: the natural winner BGE-large ($E{=}71.8$, highest coverage $C_{\mathrm{supp}}{=}38.1$) is ranked only second under oracle forcing, while Contriever---the \emph{lowest}-coverage retriever ($C_{\mathrm{supp}}{=}23.3$)---is ranked first ($F{=}79.0$). Selecting by $F$ thus prefers Contriever over BGE-large at a deployment cost of 15.7 pp (95\% CI $[14.4, 17.0]$); 3 of 10 retriever pairs invert with regret CIs excluding 1 pp (Appendix~\ref{app:qa}, Table~\ref{tab:qa-pairs}). A second reader (Flan-T5-small) replicates the effect (Contriever-over-BGE regret 14.4 pp $[13.1, 15.7]$), so the costly inversion is not reader-specific; the base-reader result is robust to a 512-token context budget (Appendix~\ref{app:qa}). As in intent classification, $F$ anti-correlates with coverage: the retriever leaving the weakest retrieved context is rewarded by oracle forcing. We do not claim the intent $F=E+U$ decomposition transfers verbatim---the QA oracle injects a support passage, not a candidate label---so this is a replication of the coverage-asymmetry mechanism under its own protocol, not of the identical estimator.
 
 \begin{table}[t]
 \centering
@@ -297,7 +297,7 @@ GTR-xl & 67.9 & 74.6 & 82.8 & 33.7 \\
 
 \paragraph{Why coverage asymmetry arises.} Coverage is a property of the retriever--index pair, not of the classifier. An English-monolingual encoder embeds a target-language query into a space shaped by English text; against an English intent index, most target-language queries land far from their gold intent, and the few that land close bring along semantically distant neighbors. A multilingual encoder aligns the same query with the English index, so coverage is high and the neighbors are genuine confusions. Gold forcing deletes exactly this retriever--index signal and leaves only the neighbor difficulty, which is why the protocol can invert rankings while leaving the classifier untouched.
 
-\paragraph{What the audit implies.} The 15 comparison-plus-oracle papers place an oracle row beside retriever comparisons (Appendix~\ref{app:audit}); none of the 40 audited papers uses gold-included scores as the sole selection criterion. The risk we quantify is therefore prospective rather than documented prevalence: the diagnostic is one relabeling away from a selection rule, and the boundary statement tells a practitioner when that relabeling is safe (coverage spread below ${\approx}0.1$ in our pools) and when it is not.
+\paragraph{What the audit implies.} The 15 comparison-plus-oracle papers place an oracle row beside retriever comparisons (Appendix~\ref{app:audit}); none of the 40 audited papers was confirmed to use gold-included scores as the sole selection criterion. The risk we quantify is therefore prospective rather than documented prevalence: the diagnostic is one relabeling away from a selection rule, and the boundary statement tells a practitioner when that relabeling is safe (coverage spread below ${\approx}0.1$ in our pools) and when it is not.
 
 \section{Related Work}
 \label{sec:related}
@@ -382,7 +382,7 @@ Papers whose inference candidates are natural (no gold forcing) are excluded. Th
 \label{tab:audit}
 \end{table*}
 
-\paragraph{Full-text L0--L3 selection-protocol audit.} To move beyond snippet classification, we read the full text of the comparison-plus-oracle cases and assign a selection-protocol level: L0, oracle reported only as a separated ceiling; L1, retriever comparison and an oracle row coexist but no joint conclusion uses the oracle; L2, gold-included results enter a cross-cutting argument (bias gap, correlation, bottleneck claim), not merely a ceiling; L3, authors explicitly select a retriever or top-$k$ by gold-included scores. Table~\ref{tab:fulltext} lists the four confirmed L2 cases with verbatim evidence. We find L2${=}4$, L3${=}0$ (the remaining cases are L1, two full-text confirmed and nine provisional from snippets). No audited paper selects a retriever by gold-included scores alone, so our claim remains a prospective stress test; but the L2 cases show gold-included results already entering cross-cutting arguments, one relabeling away from a selection rule.
+\paragraph{Full-text L0--L3 selection-protocol audit.} To move beyond snippet classification, we read the full text of the comparison-plus-oracle cases and assign a selection-protocol level: L0, oracle reported only as a separated ceiling; L1, retriever comparison and an oracle row coexist but no joint conclusion uses the oracle; L2, gold-included results enter a cross-cutting argument (bias gap, correlation, bottleneck claim), not merely a ceiling; L3, authors explicitly select a retriever or top-$k$ by gold-included scores. Table~\ref{tab:fulltext} lists the four confirmed L2 cases with verbatim evidence. We find L2${=}4$, L3${=}0$ (the remaining cases are L1, two full-text confirmed and nine provisional from snippets). No audited paper was confirmed to select a retriever by gold-included scores alone, so our claim remains a prospective stress test; but the L2 cases show gold-included results already entering cross-cutting arguments, one relabeling away from a selection rule.
 
 \begin{table*}[t]
 \centering
@@ -537,7 +537,7 @@ fr & 0.975 & 0.723 \\
 
 \paragraph{Protocol.} Public WiTQA runs are top-one, so the natural context is a single retrieved passage. The oracle context is the gold supporting passage (\texttt{extracted\_text}) prepended to the natural top-1; if the two are equal after normalization the duplicate is dropped (one context), otherwise two contexts in order [gold support, natural top-1]. Reader prompt: ``Read the passage and answer the question with a short entity name.\textbackslash n Passage: \{ctx\}\textbackslash n Question: \{q\}\textbackslash n Answer:''; input truncated at 384 tokens, greedy decoding, $\le$12 new tokens, prediction matched to answer aliases by normalized exact match. $C_{\mathrm{ans}}$: gold answer string in the top-1; $C_{\mathrm{supp}}$: gold support text contained in the top-1 (normalized). This is an oracle+retrieved-context protocol, not the intent top-$k$ gold-forced protocol; the $F=E+U$ decomposition of \S\ref{sec:background} does not transfer verbatim.
 
-\paragraph{Full pairwise results (Flan-T5-base).} Table~\ref{tab:qa-pairs} reports all 10 retriever pairs with paired query-bootstrap 95\% CIs (2{,}000 draws). Regret is $E(\text{E-winner})-E(\text{F-winner})$; a pair is a \emph{costly} inversion when it inverts and its regret CI lower bound exceeds 1 pp. Three pairs are costly (Contriever over BGE-large/GTR-large/GTR-xl, 9.9--15.7 pp); the GTR-large--GTR-xl inversion is near-tied (regret CI $[0.86, 2.9]$). Flan-T5-small replicates the three costly inversions (14.4/9.2/11.0 pp). An earlier 256-token truncation saturated reader accuracy and produced only near-tied inversions; the 384-token protocol used here removes that artifact.
+\paragraph{Full pairwise results (Flan-T5-base).} Table~\ref{tab:qa-pairs} reports all 10 retriever pairs with paired query-bootstrap 95\% CIs (2{,}000 draws). Regret is $E(\text{E-winner})-E(\text{F-winner})$; a pair is a \emph{costly} inversion when it inverts and its regret CI lower bound exceeds 1 pp. Three pairs are costly (Contriever over BGE-large/GTR-large/GTR-xl, 9.9--15.7 pp); the GTR-large--GTR-xl inversion is near-tied (regret CI $[0.86, 2.9]$). Flan-T5-small replicates the three costly inversions at 384 tokens (14.4/9.2/11.0 pp). An earlier 256-token truncation saturated reader accuracy and produced only near-tied inversions; the 384-token protocol used here removes that artifact.
 
 \begin{table}[h]
 \centering
@@ -560,6 +560,24 @@ GTR-large--GTR-xl & $-1.88$ & $+0.14$ & 1.88 [0.86, 2.90] & no \\
 \end{tabular}
 \caption{All 10 WiTQA retriever pairs (Flan-T5-base, pp). $\Delta E{=}E_a{-}E_b$, $\Delta F{=}F_a{-}F_b$ for the ordered pair. Costly: inverted with regret CI lower bound $>1$ pp.}
 \label{tab:qa-pairs}
+\end{table}
+
+\paragraph{Context-budget sensitivity (512 tokens).} To test whether the costly inversions are a truncation artifact, we repeat the identical protocol---same 5{,}000 queries, seed, prompt, readers and greedy decoding---with the reader budget raised from 384 to 512 tokens (Table~\ref{tab:qa-512}). Natural top-1 passages are never truncated at either budget (mean 173--289 tokens, max 372), the gold support survives left-truncation in 99.8\% of oracle contexts, and oracle truncation at 512 is below 1.7\% for every retriever. For Flan-T5-base all three core inversions persist with \emph{unchanged} regret (15.72/9.92/11.80 pp, CIs excluding 1 pp): natural accuracy $E$ is budget-invariant and Contriever remains the $F$ winner. Flan-T5-small retains the two GTR inversions at 512 (9.22/11.04 pp) but its Contriever-over-BGE pair reverts (the 384-token $F$ margin was only 0.88 pp, a near-tie); the headline costly-inversion claim rests on the base reader, which is budget-robust. The earlier near-tie-only result at 256 tokens was therefore a reader-saturation artifact, not a property of the protocol.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Pair & base@384 & base@512 (95\% CI) & small@512 (95\% CI) \\
+\midrule
+Contriever--BGE-large & 15.72 & 15.72 [14.38, 16.96] & 0 (reverted) \\
+Contriever--GTR-large & 9.92 & 9.92 [8.62, 11.24] & 9.22 [7.92, 10.52] \\
+Contriever--GTR-xl & 11.80 & 11.80 [10.48, 13.10] & 11.04 [9.68, 12.30] \\
+\bottomrule
+\end{tabular}
+\caption{Context-budget sensitivity: deployment regret (pp) of the three core inversions at 384 vs.\ 512 reader tokens. Base-reader regret is budget-invariant; the small reader's BGE pair is a near-tie in $F$ and reverts at 512.}
+\label{tab:qa-512}
 \end{table}
 
 \end{document}

@@ -45,3 +45,10 @@
 - scripts/routeA_witqa_v2.py（--model 本地 flan-t5-base/small，--tag，HF_HUB_OFFLINE=1，384 token）；scripts/routeA_cs_fix.py（离线补 C_supp 子串包含）。
 - reports/routeA_witqa/{routeA_v2_base.json, routeA_v2_small.json, per_query_v2_base.npz, per_query_v2_small.npz}。
 - 数据 D:\witqa_data；权重 D:\models\flan-t5-base、flan-t5-small。
+## 512-token 敏感性对照（任务 #57，2026-11-29）
+固定 5000 queries/seed/prompt/readers/greedy decoding，仅 384→512。脚本 scripts/routeA_witqa_sens.py（--max_length）。
+- 输入诊断：自然 top-1 永不截断（mean 173–289，max 372 token）；gold support 左截断保留率 99.84%；512 下 oracle 截断率 <1.7%（BM25 1.66% 最高）。→ 反转非截断伪影。
+- base@512：E_rank BGE>GTR-xl>GTR-large>Contriever>BM25；F_rank Contriever>BGE>BM25>GTR-large>GTR-xl；inverted 6/10 costly 5。三核心 costly 反转全守住，regret 与 384 完全相同（E 预算不变、Contriever 仍 F 冠军）：Contriever-over-BGE 15.72[14.38,16.96]、over-GTR-large 9.92[8.62,11.24]、over-GTR-xl 11.80[10.48,13.10]，CI 下界均 >1pp。
+- small@512：inverted 2/10 costly 2。GTR 两对守住（9.22[7.92,10.52]、11.04[9.68,12.30]）；Contriever-over-BGE 翻转（384 时 F 边际仅 0.88pp 近 tie，512 下 BGE F 74.58 > Contriever 73.96）。
+- 结论：标题级 costly-inversion 主张基于 base reader，512 下完全稳固，无需撤回；small 的 BGE 对属近 tie、对预算敏感，如实报告。256 近 tie 系 reader 饱和伪影。
+- 产物：reports/routeA_witqa/routeA_v2_{base512,small512}.json＋per_query_v2_{base512,small512}.npz；主文§5.6 一句＋附录 app:qa 敏感性段＋tab:qa-512。
