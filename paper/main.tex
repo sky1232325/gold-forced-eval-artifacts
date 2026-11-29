@@ -147,7 +147,7 @@ mbert\_ce & bge-m3 & mE5 & mE5 \\
 \subsection{Mechanism}
 \label{sec:mechanism}
 
-\paragraph{Direct measurement, both coverage regimes.} Using a fixed strong reference encoder (\texttt{bge-m3}) to embed queries and per-intent prototypes, we measure distractor strength as the mean cosine similarity between the query and the distractor prototypes over the non-gold candidates each retriever selects. Table~\ref{tab:mech} reports both coverage regimes. The overall strong-minus-weak contrast is small but reliable and persists on covered queries (0.565 vs.\ 0.629); on the \emph{uncovered} queries, where the inversion actually lives, the weak retriever's distractors are weaker and its gold-forced accuracy $F_{\mathrm{unc}}$ far higher, and $F_{\mathrm{unc}}$ correlates negatively with uncovered distractor similarity across retriever$\times$locale cells. Decomposing $F = C\cdot F_{\mathrm{cov}} + (1-C)\cdot F_{\mathrm{unc}}$, the weak retriever's entire $F$ advantage comes from the uncovered component while its lower coverage works against it: the inversion is driven by $F_{\mathrm{unc}}$, not by covered-query accuracy. Gold-query similarity is comparable across retrievers (0.68--0.71 for every retriever and $k$), so the contrast lives in the distractors, and the covered contrast persists across shortlist sizes.
+\paragraph{Direct measurement, both coverage regimes.} Using a fixed reference encoder (\texttt{bge-m3}; a third-party encoder outside the pool gives the same ordering, Appendix~\ref{app:refframe}) to embed queries and per-intent prototypes, we measure distractor strength as the mean cosine similarity between the query and the distractor prototypes over the non-gold candidates each retriever selects. Table~\ref{tab:mech} reports both coverage regimes. The overall strong-minus-weak contrast is small but reliable and persists on covered queries (macro 0.565 vs.\ 0.629); on the \emph{uncovered} queries, where the inversion actually lives, the weak retriever's distractors are weaker and its gold-forced accuracy $F_{\mathrm{unc}}$ far higher, and $F_{\mathrm{unc}}$ correlates negatively with uncovered distractor similarity across retriever$\times$locale cells. Decomposing $F = C\cdot F_{\mathrm{cov}} + (1-C)\cdot F_{\mathrm{unc}}$, the weak retriever's entire $F$ advantage comes from the uncovered component while its lower coverage works against it: the inversion is driven by $F_{\mathrm{unc}}$, not by covered-query accuracy. Gold-query similarity is comparable across retrievers (0.68--0.71 for every retriever and $k$), so the contrast lives in the distractors, and the covered contrast persists across shortlist sizes.
 
 \begin{table}[t]
 \centering
@@ -156,12 +156,12 @@ mbert\_ce & bge-m3 & mE5 & mE5 \\
 \toprule
 Quantity ($k{=}4$) & e5-base-v2 & bge-m3 \\
 \midrule
-Distractor sim.\ (all queries) & 0.569 & 0.629 \\
+Distractor sim.\ (covered) & 0.569 & 0.629 \\
 Uncovered distractor sim. & 0.551 & 0.589 \\
 $F_{\mathrm{unc}}$ (macro) & 0.754 & 0.264 \\
 \bottomrule
 \end{tabular}
-\caption{Distractor strength and uncovered gold-forced accuracy, weak vs.\ strong retriever. All-query strong-minus-weak contrast 0.0458, CI $[0.0435, 0.0483]$ (1{,}221 clusters), paired by cluster and hence not the 0.060 gap of the macro means above; uncovered per-locale paired CIs $+0.060$ to $+0.082$ (all exclude zero); $r(F_{\mathrm{unc}}, \text{uncovered sim.}) = -0.68$. $F_{\mathrm{unc}}$ macro over 4 locales $\times$ 5 seeds.}
+\caption{Distractor strength and uncovered gold-forced accuracy, weak vs.\ strong retriever. Covered-query strong-minus-weak contrast 0.0458, CI $[0.0435, 0.0483]$ (1{,}221 clusters), paired by cluster and hence not the 0.060 gap of the pooled means above; uncovered per-locale paired CIs $+0.060$ to $+0.082$ (all exclude zero); $r(F_{\mathrm{unc}}, \text{uncovered sim.}) = -0.68$. Distractor rows pooled over covered queries; $F_{\mathrm{unc}}$ macro over 4 locales $\times$ 5 seeds.}
 \label{tab:mech}
 \end{table}
 
@@ -439,6 +439,27 @@ xlmr\_pairwise & 39.12 & 37.58 & 43.17 \\
 Gold forcing reveals coverage: the evaluator injected gold, so it knows whether gold was naturally covered, and $C$ is available. Two products must be distinguished. The naive $C \cdot F$ is a \emph{biased} proxy for $E$: substituting Eq.~\eqref{eq:decomp} gives $C \cdot F = C^2 F_{\mathrm{cov}} + C(1-C) F_{\mathrm{unc}}$, which double-weights coverage and retains the uncovered term. Across the four retrievers (MASSIVE test, 5 seeds) it agrees with the end-to-end winner in 100\% of seed $\times$ $k$ cells at $k{=}2$ and $k{=}4$ but only 40\% at $k{=}8$ (rank correlation 0.88), while naive $F$ selects the lower-$E$ retriever in 100\% of cells and is negatively rank-correlated with $E$ (Spearman $\rho = -0.80, -0.72, -0.64$ at $k{=}2,4,8$). At $k{=}4$ the argmax of $C\cdot F$ alternates between the two near-tied multilingual retrievers (Table~\ref{tab:raw}), so the winner is fragile but the deployment cost of either choice negligible.
 
 The correct weight is $F_{\mathrm{cov}}$, not $F$: by Eq.~\eqref{eq:exact}, $C \cdot F_{\mathrm{cov}} = E$ exactly. Because the forced and natural sets coincide on covered queries, $F_{\mathrm{cov}}$ is read directly off the covered subset of the same gold-forced run, so the correction needs no additional retrieval or classifier pass; our implementation asserts the identity for every cell, and the largest discrepancy over the 120 validation cells at $k{=}4$ is $1.1\times10^{-16}$. Two caveats bound the claim. First, the equality is per cell: macro-averaging over locales before multiplying leaves a residual gap of $-0.07$ to $+0.53$ pp across the eight retrievers, so the correction should be applied per cell and then aggregated. Second, because it is an identity, its perfect winner agreement is guaranteed by construction, not an empirical discovery; the empirical content is that the naive product fails at $k{=}8$ while the covered-subset product cannot. The practical recommendation is unchanged: report $C$ and $E$ alongside $F$.
+
+\section{Reference-frame robustness}
+\label{app:refframe}
+The distractor measurement scores prototypes with \texttt{bge-m3}, which is itself one of the compared retrievers, so the measuring stick could in principle favour it. We re-ran the identical protocol with \texttt{LaBSE} as the reference encoder; it sits outside the compared pool, and candidate sets are still produced by each retriever's own natural retrieval, so only the measuring stick changes. Table~\ref{tab:refframe} reports both frames on the same 1{,}221 paired clusters. The ordering of all four retrievers is unchanged, and the strong-minus-weak contrast is if anything larger under the third-party frame ($+0.0603$, CI $[0.0568, 0.0639]$) than under \texttt{bge-m3} ($+0.0458$, CI $[0.0435, 0.0483]$); both exclude zero. Absolute levels shift because the encoders have different similarity scales, which is why the claim rests on the paired within-frame contrast rather than on cross-frame magnitudes.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Retriever ($k{=}4$) & \texttt{bge-m3} frame & \texttt{LaBSE} frame \\
+\midrule
+e5-base-v2 & 0.569 & 0.441 \\
+bge-base-en-v1.5 & 0.582 & 0.465 \\
+multilingual-e5-base & 0.613 & 0.506 \\
+bge-m3 & 0.629 & 0.514 \\
+\bottomrule
+\end{tabular}
+\caption{Covered-query distractor strength under two reference encoders, pooled over four locales. The ordering is identical; only the scale differs.}
+\label{tab:refframe}
+\end{table}
 
 \section{Relation to retrieval-evaluation fairness}
 \label{app:related}
