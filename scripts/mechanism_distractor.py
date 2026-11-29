@@ -17,6 +17,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
+import torch
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,21 +66,37 @@ def prototypes(ref, train_rows):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--reference", default="bge-m3",
+                    help="reference encoder for prototypes/query embeddings; "
+                         "'labse' uses a third-party encoder outside the compared pool")
+    args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     cfg = yaml.safe_load(open(ROOT / "config" / "protocol_v1.2.yaml", encoding="utf-8"))
     locales = cfg["dataset"]["target_locales"]
     train_loc = cfg["dataset"]["train_locale"]
     data = load_canonical(cfg)
     specs = cfg["retrievers"]["G1"]["models"] + cfg["retrievers"]["G3"]["models"]
-    bge_spec = next(s for s in specs if s["name"] == "bge-m3")
+    if args.reference == "labse":
+        ref_name = "LaBSE"
+        ref_spec = {"name": "LaBSE", "repo": "sentence-transformers/LaBSE",
+                    "kind": "sentence_transformers", "query_prefix": "", "passage_prefix": ""}
+        out_name = "distractor_report_labse.json"
+    else:
+        ref_name = args.reference
+        ref_spec = next(s for s in specs if s["name"] == ref_name)
+        out_name = "distractor_report.json"
 
-    # Reference encoder (bge-m3): intent prototypes + per-locale query embeddings.
-    ref = DenseRetriever(dict(bge_spec, index_locale=train_loc), device="cuda")
+    # Reference encoder: intent prototypes + per-locale query embeddings.
+    ref = DenseRetriever(dict(ref_spec, index_locale=train_loc), device="cuda")
     proto = prototypes(ref, build_index_rows(data[train_loc]))
     qemb = {}
     for loc in locales:
         qemb[loc] = ref._query_emb([r.utt for r in data[loc].test])
-    LOG.info("reference prototypes + query embeddings ready")
+    LOG.info("reference=%s prototypes + query embeddings ready", ref_name)
+    del ref
+    torch.cuda.empty_cache()
 
     # Each retriever's selected candidates on test.
     tables = {}
@@ -90,6 +107,8 @@ def main():
             res = r.retrieve(data[loc].test, max(KS), max_K=max(KS))
             tables[(spec["name"], loc)] = res.topk_intents
         LOG.info("indexed %s", spec["name"])
+        del r
+        torch.cuda.empty_cache()
 
     # Distractor strength per query (covered queries only), per retriever x locale x K.
     names = [s["name"] for s in specs]
@@ -141,7 +160,8 @@ def main():
                                 draws=10000, seed=20261126)
 
     report = {
-        "design": "direct distractor-strength measurement (reference=bge-m3 prototypes)",
+        "design": f"direct distractor-strength measurement (reference={ref_name} prototypes)",
+        "reference_encoder": ref_name,
         "primary_K": PRIMARY_K,
         "macro_distractor_strength": macro,
         "strong_minus_weak_distractor_strength_K4": ci,
@@ -151,8 +171,9 @@ def main():
                           "weak retriever's distant distractors inflate gold-forced accuracy",
         "n_paired_clusters": ci.get("n_clusters"),
     }
-    write_json(OUT / "distractor_report.json", report)
-    LOG.info("MECHANISM K4 weak=%s strong=%s diff=%.4f CI=[%.4f,%.4f] confirmed=%s",
+    write_json(OUT / out_name, report)
+    LOG.info("MECHANISM ref=%s K4 weak=%s strong=%s diff=%.4f CI=[%.4f,%.4f] confirmed=%s",
+             ref_name,
              macro[weak][f"K{PRIMARY_K}"]["distractor_strength"],
              macro[strong][f"K{PRIMARY_K}"]["distractor_strength"],
              ci["point"], ci["ci_low"], ci["ci_high"], report["mechanism_confirmed"])

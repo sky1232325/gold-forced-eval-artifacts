@@ -1,0 +1,86 @@
+{
+  "ci_excludes_zero": true,
+  "design": "direct distractor-strength measurement (reference=LaBSE prototypes)",
+  "interpretation": "positive => strong retriever selects harder (closer) distractors; weak retriever's distant distractors inflate gold-forced accuracy",
+  "macro_distractor_strength": {
+    "bge-base-en-v1.5": {
+      "K2": {
+        "distractor_strength": 0.49450268121997903,
+        "gold_similarity": 0.6221876298018625,
+        "n_covered_queries": 1426
+      },
+      "K4": {
+        "distractor_strength": 0.46457778967425717,
+        "gold_similarity": 0.6174975031024807,
+        "n_covered_queries": 2184
+      },
+      "K8": {
+        "distractor_strength": 0.4395867414191431,
+        "gold_similarity": 0.6126645659146396,
+        "n_covered_queries": 3736
+      }
+    },
+    "bge-m3": {
+      "K2": {
+        "distractor_strength": 0.5382364958999222,
+        "gold_similarity": 0.645779517625468,
+        "n_covered_queries": 9044
+      },
+      "K4": {
+        "distractor_strength": 0.5138596465123427,
+        "gold_similarity": 0.6377117070935779,
+        "n_covered_queries": 10146
+      },
+      "K8": {
+        "distractor_strength": 0.4839267465068767,
+        "gold_similarity": 0.6303532087972082,
+        "n_covered_queries": 10956
+      }
+    },
+    "e5-base-v2": {
+      "K2": {
+        "distractor_strength": 0.46761104922352015,
+        "gold_similarity": 0.6146754021590043,
+        "n_covered_queries": 1568
+      },
+      "K4": {
+        "distractor_strength": 0.44050591034414316,
+        "gold_similarity": 0.6154277625805545,
+        "n_covered_queries": 2219
+      },
+      "K8": {
+        "distractor_strength": 0.4202557441158264,
+        "gold_similarity": 0.60851418651437,
+        "n_covered_queries": 3736
+      }
+    },
+    "multilingual-e5-base": {
+      "K2": {
+        "distractor_strength": 0.5277452821446819,
+        "gold_similarity": 0.647907007343964,
+        "n_covered_queries": 8599
+      },
+      "K4": {
+        "distractor_strength": 0.5058617595410867,
+        "gold_similarity": 0.6397880740465252,
+        "n_covered_queries": 9814
+      },
+      "K8": {
+        "distractor_strength": 0.4783289367441661,
+        "gold_similarity": 0.6320283217796117,
+        "n_covered_queries": 10719
+      }
+    }
+  },
+  "mechanism_confirmed": true,
+  "n_paired_clusters": 1221,
+  "primary_K": 4,
+  "reference_encoder": "LaBSE",
+  "strong_minus_weak_distractor_strength_K4": {
+    "ci_high": 0.06388764950722396,
+    "ci_low": 0.05679943334759431,
+    "draws": 10000,
+    "n_clusters": 1221,
+    "point": 0.06027789250694208
+  }
+}
