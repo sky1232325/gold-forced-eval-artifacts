@@ -147,7 +147,7 @@ mbert\_ce & bge-m3 & mE5 & mE5 \\
 \subsection{Mechanism}
 \label{sec:mechanism}
 
-\paragraph{Direct measurement, both coverage regimes.} Using a fixed strong reference encoder (\texttt{bge-m3}) to embed queries and per-intent prototypes, we measure distractor strength as the mean cosine similarity between the query and the distractor prototypes over the non-gold candidates each retriever selects. Table~\ref{tab:mech} reports both coverage regimes. On covered queries the strong-minus-weak contrast is small but reliable; on the \emph{uncovered} queries, where the inversion actually lives, the weak retriever's distractors are weaker and its gold-forced accuracy $F_{\mathrm{unc}}$ far higher, and $F_{\mathrm{unc}}$ correlates negatively with uncovered distractor similarity across retriever$\times$locale cells. Decomposing $F = C\cdot F_{\mathrm{cov}} + (1-C)\cdot F_{\mathrm{unc}}$, the weak retriever's entire $F$ advantage comes from the uncovered component while its lower coverage works against it: the inversion is driven by $F_{\mathrm{unc}}$, not by covered-query accuracy. Gold-query similarity is comparable across retrievers (0.68--0.71 for every retriever and $k$), so the contrast lives in the distractors, and the covered contrast persists across shortlist sizes.
+\paragraph{Direct measurement, both coverage regimes.} Using a fixed strong reference encoder (\texttt{bge-m3}) to embed queries and per-intent prototypes, we measure distractor strength as the mean cosine similarity between the query and the distractor prototypes over the non-gold candidates each retriever selects. Table~\ref{tab:mech} reports both coverage regimes. The overall strong-minus-weak contrast is small but reliable and persists on covered queries (0.565 vs.\ 0.629); on the \emph{uncovered} queries, where the inversion actually lives, the weak retriever's distractors are weaker and its gold-forced accuracy $F_{\mathrm{unc}}$ far higher, and $F_{\mathrm{unc}}$ correlates negatively with uncovered distractor similarity across retriever$\times$locale cells. Decomposing $F = C\cdot F_{\mathrm{cov}} + (1-C)\cdot F_{\mathrm{unc}}$, the weak retriever's entire $F$ advantage comes from the uncovered component while its lower coverage works against it: the inversion is driven by $F_{\mathrm{unc}}$, not by covered-query accuracy. Gold-query similarity is comparable across retrievers (0.68--0.71 for every retriever and $k$), so the contrast lives in the distractors, and the covered contrast persists across shortlist sizes.
 
 \begin{table}[t]
 \centering
@@ -156,12 +156,12 @@ mbert\_ce & bge-m3 & mE5 & mE5 \\
 \toprule
 Quantity ($k{=}4$) & e5-base-v2 & bge-m3 \\
 \midrule
-Covered distractor sim. & 0.569 & 0.629 \\
+Distractor sim.\ (all queries) & 0.569 & 0.629 \\
 Uncovered distractor sim. & 0.551 & 0.589 \\
 $F_{\mathrm{unc}}$ (macro) & 0.754 & 0.264 \\
 \bottomrule
 \end{tabular}
-\caption{Distractor strength and uncovered gold-forced accuracy, weak vs.\ strong retriever. Covered strong-minus-weak contrast 0.0458, CI $[0.0435, 0.0483]$ (1{,}221 clusters); uncovered per-locale paired CIs $+0.060$ to $+0.082$ (all exclude zero); $r(F_{\mathrm{unc}}, \text{uncovered sim.}) = -0.68$. $F_{\mathrm{unc}}$ macro over 4 locales $\times$ 5 seeds.}
+\caption{Distractor strength and uncovered gold-forced accuracy, weak vs.\ strong retriever. All-query strong-minus-weak contrast 0.0458, CI $[0.0435, 0.0483]$ (1{,}221 clusters); uncovered per-locale paired CIs $+0.060$ to $+0.082$ (all exclude zero); $r(F_{\mathrm{unc}}, \text{uncovered sim.}) = -0.68$. $F_{\mathrm{unc}}$ macro over 4 locales $\times$ 5 seeds.}
 \label{tab:mech}
 \end{table}
 
