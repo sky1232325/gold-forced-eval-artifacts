@@ -1,36 +1,49 @@
-# Full-text Literature Audit — L0–L3 selection-protocol levels (round 5)
+# Full-text Literature Audit — L0–L3 selection-protocol levels (round 5; full-text completion round 12)
 
 Levels (reviewer 10-day plan):
 - L0: oracle/gold-included reported ONLY as a separated upper bound/ceiling.
-- L1: retriever comparison AND an oracle row coexist, but no joint selection/conclusion uses the oracle.
-- L2: gold-included results are used in a cross-cutting argument (bias gap, correlation, bottleneck claim), not merely a ceiling.
-- L3: authors explicitly select/choose a retriever or top-k based on gold-included scores.
+- L1: retriever comparison AND an oracle row coexist, but no joint selection/conclusion uses the oracle (includes ceiling-proximity claims "we approach the oracle").
+- L2: gold-included results are used in a cross-cutting argument (bias gap, correlation, bottleneck/saturation claim, or an inference about what the diagnostic measures), not merely a ceiling or proximity-to-ceiling.
+- L3: authors explicitly select/choose a retriever or top-k (retrieval depth) based on gold-included scores.
 
 Decision gate: >=1 L3 OR >=2 L2 -> Route A (reproduce natural vs gold-forced ranking in a published setting); else Route B.
+
+**Round-12 completion:** all nine previously provisional [p] rows were fetched in full text (arXiv HTML / ACL Anthology PDF / OpenReview PDF) and the method + results sections read sentence-by-sentence for (i) whether k or the retriever is chosen by gold-included numbers and (ii) whether oracle numbers enter a cross-cutting inference. No provisional judgments remain; all 15 (c) papers are full-text confirmed.
 
 | # | Paper | Level | Evidence (verbatim / location) | Candidate construction | Author selection conclusion |
 |---|---|---|---|---|---|
 | 1 | IC-DST 2203.08568 | L1 | §2.3 "We find SBERT leads to the best result; therefore, all IC-DST results reported here use SBERT"; Table 4 oracle row "assumes prior knowledge of the gold test instance dialogue state" | natural retrievers + separate F1-oracle | selects SBERT via NATURAL JGA; oracle only upper bound |
 | 2 | Maekawa 2402.13492 | L2 | §4.3 "agreement ratios between RALM performance and passage accuracy are 85.5%,82.4%,88.5%,88.4%,88.7%, and 93.1% for BM25, Contriever, GTR-large, GTR-xl, BGE, and Oracle" | Oracle always retrieves correct passage, included in same correlation analysis | uses Oracle inside cross-cutting retrieval-error argument |
-| 16 | CrossSession 2608.27945 | L1[p] | oracle = K random same-intent siblings beside retriever comparison (snippet) | oracle condition + comparison | not full-text confirmed |
+| 16 | CrossSession 2608.27945 | L2 | §Retrievers "The oracle is not a deployable system or a ranked upper bound"; finding (3) "At low K the ordering sometimes inverts: IntentAlign-MiniLM can exceed oracle because the oracle samples same-intent siblings without ranking their diagnostic value ... the oracle is best understood as a same-intent reference condition for this prompt format rather than a strict ceiling on every metric" | oracle = K random same-intent siblings (all relevant evidence, no distractors) | retriever chosen by NATURAL Recall@K/nDCG + harmful recall; K∈{1,3,5} analysed, not oracle-selected. Subtype: diagnostic-interpretation (weakest L2) |
 | 21 | T2-RAGBench 2506.12071 | L1 | §5.2 Oracle Context row; "all SOTA models still struggle to match ... Oracle Context"; method rankings use natural NM/MRR | Oracle Context ceiling + method table | method conclusions natural; oracle ceiling |
 | 24 | AllLanguages 2604.20199 | L2 | Table 1 "comparison ... of vanilla reranking and oracle evidence estimating"; per-language Oracle−BGE/Qwen3 gap used to argue language bias; bold best among non-upper-limit | oracle evidence estimating beside rerankers | bias argument uses oracle−natural gap (cross-cutting) |
-| 25 | ConvMemory 2606.10842 | L1[p] | oracle_top10_guard "true ceiling" beside learned reranker arms (snippet) | ceiling + comparison | not full-text confirmed |
-| 26 | ContextSelection 2603.21193 | L1[p] | oracle gold paragraph = upper bound beside retriever+reranker configs (snippet) | ceiling + comparison | not full-text confirmed |
+| 25 | ConvMemory 2606.10842 | L1 | Table 3 "oracle_top10_guard (true ceiling) ... places the gold first whenever the gold is in the set"; §8.3 "the headroom that remains is bounded by ordering quality, while the headroom that is permanently lost is bounded by v1's top-10 recall" | oracle reorders the same protected top-10, gold first | v2/v1/mxbai compared by NATURAL MRR/H@1; K=10 fixed by v1 design; headroom decomposition is constructive, not oracle-score-driven |
+| 26 | ContextSelection 2603.21193 | L2 | §6.3 "Oracle contexts determine extraction limits ... hypothesis extraction is strongly constrained by context selection ... For evidence extraction, oracle contexts reveal a different bottleneck: even with perfect paragraph selection, performance remains moderate ... evidence errors are driven not only by retrieval, but also by extractor fidelity" | oracle = gold paragraph only | k∈{5,10,20} and retriever chosen by NATURAL F1; oracle used for bottleneck attribution |
 | 27 | EPR 2112.08633 | L2 | §4.4 "EPR outperforms BM25-Oracle on MTop and SMCalFlow ... illustrating that the signal ... goes beyond surface text similarity"; BM25-Oracle scores with GOLD output | BM25/LM-Oracle upper bounds + comparison | cross-cutting claim benchmarked against gold-included oracle |
-| 29 | ICR2 | L1[p] | Oracle RAG row beside SFT/RAG methods (snippet) | ceiling + comparison | not full-text confirmed |
+| 29 | ICR² 2501.08248 | L1 | contribution "Our best approach ... tightens the performance gap with the Oracle RAG while beating the other baselines"; Oracle RAG = gold-provenance baseline; confounder-ratio study (Fig 1) filters OUT gold provenance | Oracle RAG ceiling; confounders mined by query+answer concatenation (gold-aware distractor construction) | methods compared by NATURAL EM; K=200 set by context budget. Note: q+a confounder mining converges with our strong-distractor mechanism |
 | 30 | CanSmallLMs 2603.11513 | L2 | abstract "even with oracle retrieval, models <=7B fail ... 85–100%"; "any retrieval—including oracle—destroys 42–100% of previously correct parametric answers"; conclusion "RAG bottleneck is context utilization, not retrieval quality" | oracle rank-1 gold passage + BM25/Dense/Hybrid | utilization-bottleneck conclusion derived from oracle failures |
-| 31 | BERGEN | L1[p] | oracle passages beside BM25/RetroMAE/SPLADE+DeBERTa (snippet) | ceiling + comparison | not full-text confirmed |
-| 32 | GigitAI 2026.semeval-1.389 | L1[p] | Task B oracle passages vs Task C system retrieval (snippet) | oracle + comparison | not full-text confirmed |
-| 33 | IsRelevancePropagated 2502.15025 | L1[p] | Rel(Oracle) upper bound beside BM25/MonoT5 (snippet) | ceiling + comparison | not full-text confirmed |
-| 34 | FactFetchReason 2409.12941 | L1[p] | Oracle Prompt = upper bound of perfect retrieval beside BM25-R (snippet) | ceiling + comparison | not full-text confirmed |
-| 35 | BuildBench oHEaIwPv9s | L1[p] | Perfect Retrieval ablation = upper bound beside RAG/LLM-retriever (snippet) | ceiling + comparison | not full-text confirmed |
+| 31 | BERGEN 2407.01102 | L2 | Fig 5 "no clear relation between model size and performance gain by adding (perfect) retrieval ... neither model size nor performance without retrieval is generally indicative of the usefulness of adding retrieval ... The same observations hold when considering retrieval systems – instead of Oracle (not shown)" | Oracle = answer-containing passages | retriever chosen by NATURAL LLMeval (SPLADE-v3+DeBERTa best); k by natural (App E); oracle-gain heterogeneity is a generator-utilization correlation claim |
+| 32 | GigitAI 2026.semeval-1.389 | L1 | Task B "(oracle contexts)" generation; 56 retrieval configs ranked by NATURAL nDCG@5 (Task A); Table 9 passage-count ablation run on Task B (top-5 H=0.629) | Task B = organizer oracle passages (labeled) | retriever by natural nDCG@5. BORDERLINE: passage-count=5 tuned on Task-B oracle H is a generation-context-size choice on a fixed oracle list, NOT a retrieval-depth/retriever selection; labeled oracle and no coverage asymmetry across retrievers ⇒ NOT counted as L3/(b) |
+| 33 | IsRelevancePropagated 2502.15025 | L2 | RQ-1 "results obtained with an effective IR model, such as MonoT5, are statistically indistinguishable from those achieved with a perfect ranker ... improving the topical relevance ... beyond a saturation point will likely have marginal incremental effects"; "the relevant-only oracle ... almost always yields the best utilities (only outperformed by MonoT5 for small context sizes) ... it is not always the case that topical relevance ... leads to better downstream performance" | Rel(Oracle) = k judged-relevant docs; NRel = adversarial oracle | BM25/MonoT5 compared by utility; k∈{2,5,10,15}; saturation / marginal-returns inference from oracle comparison |
+| 34 | FactFetchReason 2409.12941 | L2 | "Out of 27% samples where the model made errors, ~80% of those misclassifications belong to numerical, tabular, and post-processing categories ... these misclassifications show the reasoning gaps ... where even after providing all the relevant facts, the model failed to reason" | Oracle Prompt = all gold Wikipedia articles | n_docs∈{2,4,10}, (k,n)=(5,5) chosen by NATURAL accuracy; reasoning-gap attribution from oracle errors |
+| 35 | BuildBench oHEaIwPv9s | L1 | "As expected, Perfect Retrieval sets the upper bound on validated correctness"; LLM-Assisted vs RAG vs TF-IDF ranked by NATURAL URL-Hit@5 / compilation success | Perfect Retrieval = ground-truth build instructions in prompt | retrieval strategy by natural accuracy; precision>coverage claim rests mainly on natural LLM-Assisted vs RAG comparison |
 
-[p] = provisional L1 from snippet; full-text pending. Confirmed full-text: 1,2,21,24,27,30.
+Confirmed full-text: all 15 rows (1,2,16,21,24,25,26,27,29,30,31,32,33,34,35). No [p] remain.
 
-## Counts and gate
-Confirmed L2 = 4 (rows 2,24,27,30); L3 = 0; L1 = 2 confirmed + 9 provisional.
-Gate: >=2 L2 satisfied -> **Route A** eligible. No audited paper selects a retriever by gold-forced scores alone (L3=0), so the paper's claim remains a prospective protocol stress test, now backed by concrete L2 cases where gold-included results already enter cross-cutting arguments.
+## Counts and gate (round 12)
+Confirmed **L2 = 9** (rows 2,16,24,26,27,30,31,33,34); **L1 = 6** (rows 1,21,25,29,32,35); **L3 = 0**; provisional = 0.
+Gate: >=2 L2 satisfied -> **Route A** eligible. No audited paper selects a retriever or retrieval depth by gold-forced scores (L3=0), so selection-level misuse remains a prospective protocol stress test. Conclusion-level reliance is now documented in 9/31 classifiable papers (≈29%), not 4.
+
+## Per-case threat assessment (does coverage asymmetry overturn the authors' conclusion?)
+Only **Maekawa (row 2)** is a direct hit: Oracle is one entry in a cross-retriever agreement statistic, exactly the contaminated comparison we measure, and we reproduce its WiTQA setting (§5.6).
+The other eight L2 cases use **gold-only or all-relevant oracle contexts** (no weak-distractor mixing), so coverage-asymmetry inflation of F does not overturn their conclusions:
+- EPR (27): gold-included is a beaten baseline; inflating it only makes the original claim more conservative.
+- AllLanguages (24): oracle−natural gap reflects the natural cross-lingual coverage drop.
+- CanSmallLMs (30), ContextSelection (26), FactFetchReason (34): "oracle still fails ⇒ generator/extractor bottleneck" — direction safe.
+- BERGEN (31): authors explicitly verify the same pattern with natural retrieval.
+- IsRelevancePropagated (33): oracle = relevant-only; saturation claim direction safe.
+- CrossSession (16): oracle = same-intent evidence only; "near-parity / not a strict ceiling" is reinforced, not threatened, by any oracle inflation.
+ContextSelection's hypothesis-gap attribution (coverage vs distractor difficulty) is *refined* by our decomposition, not refuted.
 
 ## Route A plan (next scheduled step)
 Primary target: Maekawa WiTQA (arXiv:2402.13492, public code+data) — reproduce per-retriever natural vs gold-forced ranking; secondary EPR (public code). Three-column deliverable: Prior setting / Gold-forced choice / End-to-end choice-regret; distinguish "original authors already mis-selected" vs "we find a latent inversion in their setting". If reproduction yields no inversion and Route B adds nothing, stop rule applies: submit safe-3.5.
