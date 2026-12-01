@@ -18,7 +18,8 @@ FIG = ROOT / "paper" / "figures"; FIG.mkdir(parents=True, exist_ok=True)
 COLW = 3.0428  # measured \columnwidth = 219.08614pt
 plt.rcParams.update({"font.size": 8, "pdf.fonttype": 42, "svg.fonttype": "none"})
 
-GOLD = "#27ae60"; WEAK = "#d5dbdb"; HARD = "#5d6d7e"
+GOLD = "#009E73"; WEAK = "#E5E8E8"; HARD = "#4D5656"
+WITH = "#D55E00"; WITHOUT = "#0072B2"
 
 def f3(x):  # half-up, matching the rounding used in the paper tables
     return str(Decimal(str(x)).quantize(Decimal("0.001"), rounding=ROUND_HALF_UP))
@@ -59,8 +60,8 @@ for i, (name, covlab, dlab, dcol, C, F, E) in enumerate(rows):
 # ---- (b) boundary curve ----
 r = json.loads((REP / "pool" / "regret_report.json").read_text(encoding="utf-8"))
 ax2 = fig.add_subplot(gs[1])
-for key, col, mk, lab in [("bins_with_minilm", "#c0392b", "o-", "with low-coverage retriever"),
-                          ("bins_without_minilm", "#2980b9", "s--", "comparable coverage")]:
+for key, col, mk, lab in [("bins_with_minilm", WITH, "o-", "with low-coverage retriever"),
+                          ("bins_without_minilm", WITHOUT, "s--", "comparable coverage")]:
     b = r[key]
     xs = [(q["spread_bin"][0] + q["spread_bin"][1]) / 2 for q in b]
     ys = [q["mean_regret_pp"] for q in b]
@@ -71,6 +72,6 @@ ax2.set_ylabel("selection regret (pp)", fontsize=8, labelpad=1)
 ax2.tick_params(labelsize=7)
 ax2.spines["top"].set_visible(False); ax2.spines["right"].set_visible(False)
 ax2.set_xlim(0, 0.7)
-ax2.legend(fontsize=7, loc="upper left", framealpha=0.9, borderpad=0.3, labelspacing=0.25)
+ax2.legend(fontsize=7, loc="upper left", framealpha=0.95, edgecolor="#cccccc", borderpad=0.3, labelspacing=0.25)
 fig.savefig(FIG / "fig0_teaser.pdf"); fig.savefig(FIG / "fig0_teaser.svg"); plt.close(fig)
 print("teaser v3 written at column width, min text 7pt")
