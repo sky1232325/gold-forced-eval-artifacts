@@ -24,7 +24,7 @@
 \maketitle
 
 \begin{abstract}
-Gold-included (oracle) candidate sets are a standard diagnostic in retrieval-augmented evaluation, but using them to \emph{compare} retrievers is confounded: a retriever with poor coverage leaves weak distractors in the shortlist, inflating gold-forced accuracy $F$ while end-to-end accuracy $E$ collapses. Across two intent datasets, three discriminative architectures and a 3B generative LLM on 13 locales, the retriever preferred by $F$ loses 25.7--65.4 pp end-to-end at $k{=}4$ across cross-lingual conditions (21.2 pp with the weakest classifier) in this stress test, confirmed by a validation-frozen test-once protocol and held-out seeds; the same signature appears in open-domain QA (10--16 pp). The inversion is robust to alternative gold-injection rules, to four independent weak/strong retriever pairs, and to a candidate-dependent listwise LLM reader, vanishing only when distractors are sampled externally rather than drawn from the retriever's own hard negatives; subset-level inference confirms the coverage-spread boundary, and a released audit tool flags unsafe oracle-only comparisons. A diagnostic control (standardizing distractors across retrievers) collapses the $F$ spread from 17.2 pp to 0, isolating distractor composition as the confound; the deployable remedy is $E=C\cdot F_{\mathrm{cov}}$, recovering $E$ exactly from a single gold-forced run, plus a reporting template. The effect is bounded by coverage asymmetry --- it replicates monolingually but attenuates ${\approx}15\times$ (2.8 pp) as coverage spread shrinks, and shrinks to a small distractor-composition residual (${\approx}1$--3 pp) among comparable-coverage retrievers. We recommend reporting coverage, covered-subset accuracy and end-to-end accuracy alongside any oracle score; distractor standardization is a diagnostic control, not a deployable comparison protocol.
+Gold-included (oracle) candidate sets are a standard diagnostic in retrieval-augmented evaluation, but using them to \emph{compare} retrievers is confounded: a retriever with poor coverage leaves weak distractors in the shortlist, inflating gold-forced accuracy $F$ while end-to-end accuracy $E$ collapses. Across two intent datasets, three discriminative architectures and a 3B generative LLM on 13 locales, the retriever preferred by $F$ loses 25.7--65.4 pp end-to-end at $k{=}4$ across cross-lingual conditions (21.2 pp with the weakest classifier) in this stress test, confirmed by a validation-frozen test-once protocol and held-out seeds; the same signature appears in open-domain QA (10--16 pp). The inversion survives alternative injection rules, four independent retriever pairs, and a candidate-dependent LLM reader, vanishing only under externally sampled negatives; subset-level inference and a released audit tool make the coverage-spread boundary actionable. A diagnostic control (standardizing distractors across retrievers) collapses the $F$ spread from 17.2 pp to 0, isolating distractor composition as the confound; the deployable remedy is $E=C\cdot F_{\mathrm{cov}}$, recovering $E$ exactly from a single gold-forced run, plus a reporting template. The effect is bounded by coverage asymmetry --- it replicates monolingually but attenuates ${\approx}15\times$ (2.8 pp) as coverage spread shrinks, and shrinks to a small distractor-composition residual (${\approx}1$--3 pp) among comparable-coverage retrievers. We recommend reporting coverage, covered-subset accuracy and end-to-end accuracy alongside any oracle score; distractor standardization is a diagnostic control, not a deployable comparison protocol.
 \end{abstract}
 
 \section{Introduction}
@@ -40,13 +40,13 @@ Task-oriented dialogue systems increasingly classify user intent with a retrieva
 
 We show that gold-forced accuracy can rank retrievers backwards. Consider a retriever with poor cross-lingual coverage. It frequently fails to retrieve the gold intent; on the queries where it does, the remaining $k{-}1$ candidates tend to be semantically distant, weak distractors, and the classifier picks gold easily. Gold-forced accuracy is therefore high. A strong retriever covers gold far more often but fills the shortlist with hard negatives that genuinely confuse the classifier, so its gold-forced accuracy is lower even though its end-to-end accuracy is far higher. Selection by gold-forced accuracy then prefers the retriever that fails in deployment.
 
-The magnitude is substantial. On MASSIVE \citep{fitzgerald-etal-2023-massive} low-resource locales at $k{=}4$, the English-monolingual retriever \texttt{e5-base-v2} covers gold on only 18.7\% of queries yet attains the highest gold-forced accuracy (0.770); the multilingual retriever \texttt{bge-m3} covers 85.3\%, scores 0.598 under gold forcing, and delivers 3.7$\times$ higher end-to-end accuracy (0.560 vs.\ 0.151). The inversion holds across two datasets, three discriminative classifier architectures and a mid-capability generative LLM, 13 target locales, three values of $k$, a validation-frozen test-once protocol and held-out seed replication.
+The magnitude is substantial: on MASSIVE \citep{fitzgerald-etal-2023-massive} low-resource locales at $k{=}4$, \texttt{e5-base-v2} covers gold on only 18.7\% of queries yet attains the highest gold-forced accuracy (0.770), while \texttt{bge-m3} covers 85.3\% and delivers 3.7$\times$ higher end-to-end accuracy (0.560 vs.\ 0.151). The inversion holds across two datasets, three discriminative architectures and a generative LLM, 13 locales, three $k$, a validation-frozen test-once protocol and held-out seeds.
 
-The mismatch is governed by coverage asymmetry. Rebuilding the index in the target language removes most of the effect; restricting the comparison to retrievers with comparable coverage reduces it to 1--2 points; and in a realistic pool of six multilingual retrievers, selection regret grows with the pool's coverage spread. A controlled intervention that varies distractor difficulty while holding candidate construction fixed, together with a natural-candidate swap at fixed coverage, supports the weak-distractor mechanism. Figure~\ref{fig:teaser} summarizes the phenomenon and its boundary.
+The mismatch is governed by coverage asymmetry: a target-language index removes most of it, comparable-coverage retrievers reduce it to 1--2 points, and realistic-pool regret grows with coverage spread. A distractor-difficulty intervention and a fixed-coverage natural swap support the weak-distractor mechanism (Figure~\ref{fig:teaser}).
 
 We make three contributions.
 (1) \textbf{Formalize and correct.} An exact account $F=E+U$, $U=(1-C)F_{unc}$, the recovery $E=C\cdot F_{\mathrm{cov}}$ from a single gold-forced run with a standard reporting template, and a diagnostic control: standardizing distractors across retrievers collapses the $F$ spread to zero, isolating distractor composition as the confound (the control is diagnostic, not a deployable protocol) (\S\ref{sec:phenomenon}, \S\ref{sec:mechanism}, \S\ref{sec:therapy}).\footnote{The accompanying selection-inversion condition is an algebraic consequence of $F=E+U$ and therefore holds by construction; it is numerically verified on all 112 retriever pairs, of which 85--89 actually invert per seed.}
-(2) \textbf{Explain.} The weak-distractor mechanism, validated by distractor-strength measurement, a 3-architecture $\times$ 3-seed $\times$ 5-level intervention, a fixed-coverage natural swap replicated across four independent weak/strong pairs, robustness to three alternative gold-injection rules, a classifier-free outlier baseline, and $k$/coverage dose-responses across two datasets, three classifiers and 13 locales (\S\ref{sec:mechanism}--\S\ref{sec:generalization}, Appendix~\ref{app:robust}).
+(2) \textbf{Explain.} The weak-distractor mechanism, validated by distractor-strength measurement, a 3-architecture $\times$ 3-seed $\times$ 5-level intervention, a fixed-coverage natural swap replicated across four retriever pairs and three injection rules, a classifier-free outlier baseline, and $k$/coverage dose-responses across two datasets, three classifiers and 13 locales (\S\ref{sec:mechanism}--\S\ref{sec:generalization}, Appendix~\ref{app:robust}).
 (3) \textbf{Delimit and audit.} The coverage-asymmetry boundary (native-index controls, comparable-coverage subsets, realistic-pool regret with subset-level inference, monolingual replication), a cross-task replication on open-domain QA, an L0--L3 audit of 40 papers separating selection-level misuse (none confirmed) from conclusion-level reliance (nine cases), and a released coverage-audit tool (\S\ref{sec:boundary}--\S\ref{sec:qa}, \S\ref{sec:related}, Appendix~\ref{app:robust}).
 
 No audited paper was confirmed to select retrievers by gold-included scores alone, and the systems cited above evaluate under natural candidates. This paper is therefore a controlled stress test of a protocol that is one relabeling away from such use, not a report of documented failures.
@@ -82,7 +82,7 @@ Table~\ref{tab:raw} reports raw $C$, $F$ and $E$ for all four retrievers at $k \
 \item \texttt{e5-base-v2} (English mono): $C{=}0.187$, $F{=}0.770$ (highest), $E{=}0.151$ (collapse).
 \item \texttt{bge-m3} (multilingual): $C{=}0.853$, $F{=}0.598$, $E{=}0.560$.
 \end{itemize}
-The English-monolingual retriever covers gold on only 18.7\% of queries yet attains the highest gold-forced accuracy; its end-to-end accuracy collapses. The multilingual retriever covers gold 4.6$\times$ more often, scores lower under gold forcing, and delivers 3.7$\times$ higher end-to-end accuracy. Gold-forced selection prefers the retriever that fails in deployment, and the inversion holds at every $k \in \{2,4,8\}$. Reading Table~\ref{tab:raw} across $k$, the $F$ ordering is stable (\texttt{e5-base-v2} highest at every $k$) while the weak retriever's coverage rises from 0.13 ($k{=}2$) to 0.31 ($k{=}8$) and its distractors harden, narrowing the end-to-end gap from 48.98 to 29.86 pp. All selection decisions in this paper are frozen on validation before test evaluation; the two multilingual retrievers' test $E$ differ by only 0.002 at $k{=}4$, so their relative order does not affect any conclusion. The same trap governs the choice of $k$ itself: for \texttt{e5-base-v2}, $F$ peaks at $k{=}2$ (0.878) while $E$ peaks at $k{=}8$ (0.232), so tuning shortlist size by gold-forced accuracy selects $k{=}2$ and forfeits 11.6 pp of deployable accuracy.
+The English-monolingual retriever covers gold on only 18.7\% of queries yet attains the highest gold-forced accuracy; its end-to-end accuracy collapses. The multilingual retriever covers gold 4.6$\times$ more often, scores lower under gold forcing, and delivers 3.7$\times$ higher end-to-end accuracy. Gold-forced selection prefers the retriever that fails in deployment, and the inversion holds at every $k \in \{2,4,8\}$: the $F$ ordering is stable while the weak retriever's coverage rises from 0.13 ($k{=}2$) to 0.31 ($k{=}8$), narrowing the end-to-end gap from 48.98 to 29.86 pp. All selection decisions are frozen on validation before test evaluation; the two multilingual retrievers' test $E$ differ by only 0.002 at $k{=}4$, so their order does not affect any conclusion. The same trap governs $k$: for \texttt{e5-base-v2}, $F$ peaks at $k{=}2$ (0.878) while $E$ peaks at $k{=}8$ (0.232), so tuning shortlist size by $F$ selects $k{=}2$ and forfeits 11.6 pp.
 
 \begin{table}[t]
 \centering
@@ -126,7 +126,7 @@ bge-m3 & 8 & 0.921 & 0.539 & 0.527 \\
 \subsection{Main effect and replication}
 \label{sec:main}
 
-The gold-forced winner differs from the end-to-end winner on 5/5 seeds at every $k$. At $k{=}4$, the retriever rejected by gold forcing leads end-to-end by 40.80 pp, 95\% CI $[39.61, 41.98]$. Per-seed advantages are stable: 40.25--41.25 pp at $k{=}4$, 48.28--49.55 pp at $k{=}2$, and 29.35--30.26 pp at $k{=}8$. Coverage and end-to-end quality are strongly rank-correlated (Spearman $\rho{=}0.806$ over the 48 retriever$\times$locale$\times k$ cells; we treat this as descriptive, since the cells share queries and seeds and are not independent units). The hierarchical bootstrap gives 40.80 pp, CI $[39.59, 42.03]$, consistent with the paired interval. Held-out seeds 47--51 with re-trained classifiers replicate the effect: 41.09 pp, CI $[39.94, 42.24]$, with per-seed advantages 40.70--41.36 pp and the same coverage--quality correlation ($\rho{=}0.806$). The inversion is not a seed artifact.
+The gold-forced winner differs from the end-to-end winner on 5/5 seeds at every $k$. At $k{=}4$ the retriever rejected by gold forcing leads end-to-end by 40.80 pp (95\% CI $[39.61, 41.98]$); the hierarchical bootstrap agrees ($[39.59, 42.03]$). Coverage and end-to-end quality are strongly rank-correlated (Spearman $\rho{=}0.806$ over 48 retriever$\times$locale$\times k$ cells; descriptive, as the cells share queries and seeds). Held-out seeds 47--51 with re-trained classifiers replicate the effect: 41.09 pp, CI $[39.94, 42.24]$. The inversion is not a seed artifact.
 
 \paragraph{Selection dynamics.} The identity of the end-to-end winner varies with $k$ and the classifier, but the inversion does not depend on it. Table~\ref{tab:winners} lists the validation-frozen winners: the gold-forced winner is \texttt{e5-base-v2} in all nine classifier $\times$ $k$ cells, while the end-to-end winner is \texttt{bge-m3} at $k{=}2$ and \texttt{multilingual-e5-base} at $k{=}4,8$ for the XLM-R cross-encoder, with minor variation for the other architectures. The two multilingual retrievers are nearly tied end-to-end (Table~\ref{tab:raw}), so the inversion is a property of the monolingual-vs-multilingual coverage gap, not of a particular multilingual checkpoint.
 
@@ -149,7 +149,7 @@ mbert\_ce & bge-m3 & mE5 & mE5 \\
 \subsection{Mechanism}
 \label{sec:mechanism}
 
-\paragraph{Direct measurement, both coverage regimes.} Using a fixed reference encoder (\texttt{bge-m3}; a third-party encoder outside the pool gives the same ordering, Appendix~\ref{app:refframe}) to embed queries and per-intent prototypes, we measure distractor strength as the mean cosine similarity between the query and the distractor prototypes over the non-gold candidates each retriever selects. Table~\ref{tab:mech} reports both coverage regimes. The overall strong-minus-weak contrast is small but reliable and persists on covered queries (macro 0.565 vs.\ 0.629; pooled e5 0.569, Table~\ref{tab:mech}); on the \emph{uncovered} queries, where the inversion actually lives, the weak retriever's distractors are weaker and its gold-forced accuracy $F_{\mathrm{unc}}$ far higher, and $F_{\mathrm{unc}}$ correlates negatively with uncovered distractor similarity across retriever$\times$locale cells. Decomposing $F = C\cdot F_{\mathrm{cov}} + (1-C)\cdot F_{\mathrm{unc}}$, the weak retriever's entire $F$ advantage comes from the uncovered component while its lower coverage works against it: the inversion is driven by $F_{\mathrm{unc}}$, not by covered-query accuracy. Gold-query similarity is comparable across retrievers (0.68--0.71), so the contrast lives in the distractors. The local slope is ${\approx}13$ pp per 0.01 cosine, a two-point contrast between the anchor retrievers rather than a fitted dose-response (Appendix~\ref{app:therapy}).
+\paragraph{Direct measurement, both coverage regimes.} Using a fixed reference encoder (\texttt{bge-m3}; a third-party encoder outside the pool gives the same ordering, Appendix~\ref{app:refframe}) to embed queries and per-intent prototypes, we measure distractor strength as the mean cosine similarity between the query and the distractor prototypes over the non-gold candidates each retriever selects. Table~\ref{tab:mech} reports both coverage regimes. The overall strong-minus-weak contrast is small but reliable and persists on covered queries (macro 0.565 vs.\ 0.629, Table~\ref{tab:mech}); on the \emph{uncovered} queries, where the inversion actually lives, the weak retriever's distractors are weaker and its gold-forced accuracy $F_{\mathrm{unc}}$ far higher, and $F_{\mathrm{unc}}$ correlates negatively with uncovered distractor similarity across retriever$\times$locale cells. Decomposing $F = C\cdot F_{\mathrm{cov}} + (1-C)\cdot F_{\mathrm{unc}}$, the weak retriever's entire $F$ advantage comes from the uncovered component while its lower coverage works against it: the inversion is driven by $F_{\mathrm{unc}}$, not by covered-query accuracy. Gold-query similarity is comparable across retrievers (0.68--0.71), so the contrast lives in the distractors (local slope ${\approx}13$ pp per 0.01 cosine; Appendix~\ref{app:therapy}).
 
 \begin{table}[t]
 \centering
@@ -283,9 +283,9 @@ GTR-xl & 67.9 & 74.6 & 82.8 & 33.7 \\
 \section{Discussion}
 \label{sec:discussion}
 
-\paragraph{What gold-forced evaluation still measures.} Gold-forced accuracy isolates classifier discrimination conditional on the shortlist and remains informative as a labeled ceiling, the role most audited papers use it in (Appendix~\ref{app:audit}). The failure is specific to comparing retrievers by $F$: the conditioning set changes with $R$, conflating classifier behavior with retriever-induced distractor difficulty. The English-index cross-lingual setting maximizes this asymmetry (a stress test, not typical deployment); native indices attenuate it (40.80 $\to$ 24.15 pp) and comparable-coverage pools shrink it to ${\approx}1$--3 pp (\S\ref{sec:boundary}).
+\paragraph{What gold-forced evaluation still measures.} Gold-forced accuracy isolates classifier discrimination conditional on the shortlist and remains informative as a labeled ceiling, the role most audited papers use it in (Appendix~\ref{app:audit}). The failure is specific to comparing retrievers by $F$: the conditioning set changes with $R$, conflating classifier behavior with retriever-induced distractor difficulty. The English-index cross-lingual setting maximizes this asymmetry (a stress test, not typical deployment); native indices attenuate it (40.80 $\to$ 24.15 pp) and comparable-coverage pools shrink it to ${\approx}1$--3 pp.
 
-\paragraph{Implications for protocol design.} Report coverage and end-to-end accuracy alongside $F$. From a gold-forced run alone, $C\cdot F_{\mathrm{cov}}$ recovers $E$ exactly per cell (\S\ref{sec:mechanism}); apply it per retriever$\times$locale$\times k$ cell \emph{before} macro-averaging (averaging first leaves a ${\le}0.53$ pp gap). The naive $C\cdot F$ does not recover $E$ (winner agreement 40\% at $k{=}8$); coverage alone agrees with the $E$-winner only 60\% at $k{=}4$ on the eight-retriever validation pool, and a selector comparison (Appendix~\ref{app:selector}) confirms $F$ is the only high-regret rule on the test pool. We recommend the reporting template of Appendix~\ref{app:report}. The audit found no selection-level misuse but nine conclusion-level cases (Appendix~\ref{app:audit}): selection misuse is prospective, conclusion reliance already here.
+\paragraph{Implications for protocol design.} Report coverage and end-to-end accuracy alongside $F$. From a gold-forced run alone, $C\cdot F_{\mathrm{cov}}$ recovers $E$ exactly per cell (\S\ref{sec:mechanism}); apply it per retriever$\times$locale$\times k$ cell \emph{before} macro-averaging (averaging first leaves a ${\le}0.53$ pp gap). The naive $C\cdot F$ does not recover $E$ (winner agreement 40\% at $k{=}8$); coverage alone agrees with the $E$-winner only 60\% at $k{=}4$ on the eight-retriever validation pool, and $F$ is the only high-regret selection rule (Appendix~\ref{app:selector}). We recommend the reporting template of Appendix~\ref{app:report}. The audit found no selection-level misuse but nine conclusion-level cases (Appendix~\ref{app:audit}): selection misuse is prospective, conclusion reliance already here.
 
 \section{Related Work}
 \label{sec:related}
@@ -299,7 +299,7 @@ GTR-xl & 67.9 & 74.6 & 82.8 & 33.7 \\
 \paragraph{Fairness of retrieval evaluation.} Retrieval comparisons can also be unfair through corpus leakage \citep{lassance-clinchant-2023-tale} or metric choice \citep{alinejad-etal-2024-evaluating,leto-etal-2024-toward,samuel-etal-2026-beyond}, but under natural candidates; gold forcing instead rebuilds the candidate set per retriever (Appendix~\ref{app:related}). Metrics computed on system-dependent candidate sets are known to be inconsistent across systems \citep{krichene-rendle-2020-sampled}; gold forcing is the oracle analogue of this sampling confound.
 
 \section{Conclusion}
-Gold-forced rankings misrank retrievers under large coverage asymmetry (25.7--65.4 pp at $k{=}4$), replicating on open-domain QA and monolingual English, but shrink to a ${\approx}1$--3 pp distractor-composition residual among comparable-coverage retrievers. A diagnostic control (standardizing distractors) removes the inversion by construction ($F$ spread $17.2\to0$ pp); $E=C\cdot F_{\mathrm{cov}}$ recovers end-to-end accuracy from a single gold-forced run. Below coverage spread ${\approx}0.1$ the ranking is safe to ${\approx}1$--3 points in our pools; above it, report $C$, $F_{\mathrm{cov}}$ and $E$ (Appendix~\ref{app:report}). The inversion is robust across four independent weak/strong retriever pairs and three alternative gold-injection rules (vanishing only when negatives are sampled externally), and subset-level inference together with a released coverage-audit tool make the boundary actionable (Appendix~\ref{app:robust}).
+Gold-forced rankings misrank retrievers under large coverage asymmetry (25.7--65.4 pp at $k{=}4$), replicating on QA and monolingual English but shrinking to ${\approx}1$--3 pp among comparable-coverage retrievers. Standardizing distractors removes the inversion by construction; $E=C\cdot F_{\mathrm{cov}}$ recovers end-to-end accuracy from one gold-forced run. Below coverage spread ${\approx}0.1$ the ranking is safe to ${\approx}1$--3 points in our pools; above it, report $C$, $F_{\mathrm{cov}}$ and $E$. The effect survives four retriever pairs, alternative injection rules, and a candidate-dependent LLM reader (Appendices~\ref{app:report},~\ref{app:robust}).
 
 \section*{Limitations}
 
@@ -478,12 +478,12 @@ Applying our coding scheme to these four: Lassance and Samuel are excluded (natu
 \FloatBarrier
 \section{Selection-inversion condition}
 \label{app:invert}
-With $U=(1-C)F_{unc}$ the identity $F=E+U$ holds per query (max abs.\ error $5.9\times10^{-8}$), so $F_i-F_j=(E_i-E_j)+(U_i-U_j)$ and a gold-forced inversion occurs exactly when the uncovered-inflation difference outweighs the end-to-end difference. The condition holds by construction and is numerically verified on all 112 pairs; the empirical result is that 85--89 of 112 pairs invert per seed. Table~\ref{tab:invert} gives the seed-mean decomposition for the two anchor retrievers; the full 8-retriever $\times$ 4-locale table and all 28 pairwise rows are in \texttt{reports/mechanism/pairwise\_condition\_report.json}. For jv-ID, bge-m3 vs e5-base-v2: $\Delta E=+29.73$pp, $\Delta U=-41.80$pp, margin $+12.07$pp $\Rightarrow$ inversion with end-to-end regret 29.73pp.
+With $U=(1-C)F_{unc}$ the identity $F=E+U$ holds per query (max abs.\ error $5.9\times10^{-8}$), so $F_i-F_j=(E_i-E_j)+(U_i-U_j)$ and a gold-forced inversion occurs exactly when the uncovered-inflation difference outweighs the end-to-end difference. The condition holds by construction and is numerically verified on all 112 pairs; the empirical result is that 85--89 of 112 pairs invert per seed. Table~\ref{tab:invert} gives the seed-mean decomposition for the two anchor retrievers; the full 8-retriever $\times$ 4-locale table and all 28 pairwise rows are in \texttt{pairwise\_condition\_report.json} (under \texttt{reports/mechanism/}). For jv-ID, bge-m3 vs e5-base-v2: $\Delta E{=}{+}29.73$pp, $\Delta U{=}{-}41.80$pp, margin ${+}12.07$pp, hence inversion with end-to-end regret 29.73pp.
 
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{llccccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{llccccc}
 \toprule
 Locale & Retriever & $C$ & $F_{cov}$ & $F_{unc}$ & $U$ & $E$ \\
 \midrule
@@ -496,7 +496,7 @@ jv-ID & bge-m3 & 0.819 & 0.649 & 0.251 & 0.046 & 0.531 \\
 sw-KE & e5-base-v2 & 0.232 & 0.847 & 0.680 & 0.522 & 0.197 \\
 sw-KE & bge-m3 & 0.849 & 0.623 & 0.258 & 0.039 & 0.529 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Seed-mean coverage decomposition for the anchor retrievers ($U=(1-C)F_{unc}$; $F=E+U$). Full table in the pairwise report.}
 \label{tab:invert}
 \end{table}
@@ -557,9 +557,13 @@ my-MM & 2.60 & [2.42, 2.77] & 0.8--5.5 \\
 
 \paragraph{Prototypes and distractor strength.} Reference encoder bge-m3; intent prototype = L2-normalized mean of English train utterance embeddings for that intent; distractor strength = mean cosine(query embedding, prototype[distractor]) over the non-gold candidates actually selected. Difficulty levels = windows of $k{-}1$ non-gold intents at similarity quantiles 0/.25/.5/.75/1 (easiest to hardest).
 
+\begin{sloppypar}
 \paragraph{Generative baseline prompt.} Qwen2.5-1.5B-Instruct and Qwen2.5-3B-Instruct via their chat template (identical prompt); system: ``You are an intent classifier. Reply with exactly one intent name from the candidates, nothing else.''; user: ``Utterance: \{utt\}\textbackslash n Candidate intents: \{names\}\textbackslash n Intent:''; input truncated at 256 tokens, greedy decoding, prediction matched to candidate names.
+\end{sloppypar}
 
-\paragraph{Generative size sweep.} Both generative classifiers use the identical protocol of \S\ref{sec:boundary} (four retrievers, English index, four low-resource locales, $k{=}4$, 2{,}974 test queries per locale). Qwen2.5-3B-Instruct macro $(C,F,E)$: \texttt{bge-base-en-v1.5} $(0.184,0.406,0.105)$, \texttt{e5-base-v2} $(0.187,0.480,0.121)$, \texttt{multilingual-e5-base} $(0.825,0.418,0.420)$, \texttt{bge-m3} $(0.853,0.399,0.407)$; $F$-winner \texttt{e5-base-v2}, $E$-winner \texttt{multilingual-e5-base}, regret 29.85 pp. The 1.5B baseline gives $F\in[0.412,0.423]$ with coincident winners. Reports: \texttt{reports/llm/llm\_report.json} (1.5B) and \texttt{reports/llm/llm\_report\_qwen25-3b.json} (3B); script \texttt{scripts/llm\_classifier\_sweep.py}.
+\begin{sloppypar}
+\paragraph{Generative size sweep.} Both generative classifiers use the identical protocol of \S\ref{sec:boundary} (four retrievers, English index, four low-resource locales, $k{=}4$, 2{,}974 test queries per locale). Qwen2.5-3B-Instruct macro $(C,F,E)$: \texttt{bge-base-en-v1.5} $(0.184,0.406,0.105)$, \texttt{e5-base-v2} $(0.187,0.480,0.121)$, \texttt{multilingual-e5-base} $(0.825,0.418,0.420)$, \texttt{bge-m3} $(0.853,0.399,0.407)$; $F$-winner \texttt{e5-base-v2}, $E$-winner \texttt{multilingual-e5-base}, regret 29.85 pp. The 1.5B baseline gives $F\in[0.412,0.423]$ with coincident winners. Reports: \texttt{llm\_report.json} (1.5B) and \texttt{llm\_report\_qwen25-3b.json} (3B) under \texttt{reports/llm/}; script \texttt{llm\_classifier\_sweep.py}.
+\end{sloppypar}
 
 \paragraph{Sub-pool inference.} The 1{,}600 regret draws are 40 draws $\times$ 2 sizes $\times$ 5 seeds $\times$ 4 locales over only 35 distinct 3--4-model subsets; they are pseudo-replicates. Of the $4\times5\times35=700$ possible locale--seed--subset cells, 642 are actually realized by the random draws (the deduplicated count reported in \S\ref{sec:boundary}); the remainder were never sampled. Inference therefore uses per-locale bootstrap CIs, leave-one-retriever-out curves, and an independent MTOP sub-pool replication (Appendix~\ref{app:stats} and repository reports). We also redo the inference with the distinct subset as the sampling unit: over all 35 MASSIVE subsets the subset-mean regret is 11.87 pp (subset-bootstrap 95\% CI $[8.99, 14.73]$); subsets with coverage spread $\le 0.1$ average 1.06 pp and those in $[0.3,0.5)$ average 19.31 pp. MTOP has only 5 distinct subsets (subset-mean 38.98 pp, CI $[35.84, 40.94]$), so its subset-level interval is descriptive. The ${\approx}0.1$ spread boundary is therefore a descriptive range within the measured pools, not a universal threshold (Appendix~\ref{app:robust}).
 
@@ -598,7 +602,7 @@ fr & 0.975 & 0.723 \\
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lcccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
 \toprule
 Pair & $\Delta E$ & $\Delta F$ & Regret (95\% CI) & Costly \\
 \midrule
@@ -613,7 +617,7 @@ BGE-large--GTR-large & $+5.80$ & $+2.12$ & 0 & no \\
 BGE-large--GTR-xl & $+3.92$ & $+2.26$ & 0 & no \\
 GTR-large--GTR-xl & $-1.88$ & $+0.14$ & 1.88 [0.86, 2.90] & no \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{All 10 WiTQA retriever pairs (Flan-T5-base, pp). $\Delta E{=}E_a{-}E_b$, $\Delta F{=}F_a{-}F_b$ for the ordered pair. Costly: inverted with regret CI lower bound $>1$ pp.}
 \label{tab:qa-pairs}
 \end{table}
@@ -624,7 +628,7 @@ GTR-large--GTR-xl & $-1.88$ & $+0.14$ & 1.88 [0.86, 2.90] & no \\
 \centering
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{tabular}{lccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lccc}
 \toprule
 Pair & base@384 & base@512 & small@512 \\
 \midrule
@@ -632,7 +636,7 @@ BGE-large & 15.72 & 15.72 [14.38, 16.96] & 0 (reverted) \\
 GTR-large & 9.92 & 9.92 [8.62, 11.24] & 9.22 [7.92, 10.52] \\
 GTR-xl & 11.80 & 11.80 [10.48, 13.10] & 11.04 [9.68, 12.30] \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Context-budget sensitivity: deployment regret (pp, 95\% CI) of the three Contriever-over-X inversions at 384 vs.\ 512 reader tokens. Base-reader regret is budget-invariant; the small reader's BGE pair is a near-tie in $F$ and reverts at 512.}
 \label{tab:qa-512}
 \end{table}
@@ -647,7 +651,7 @@ The generative gold-forced prompt appends the gold candidate last, and the WiTQA
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lcccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
 \toprule
 Pair & $\Delta F$ prep. & app. & rand. & regret (all orders) \\
 \midrule
@@ -655,7 +659,7 @@ Contriever--BGE-large & 2.14 & 1.20 & 0.80 & 15.72 [14.38, 16.96] \\
 Contriever--GTR-large & 4.26 & 3.54 & 3.32 & 9.92 [8.62, 11.24] \\
 Contriever--GTR-xl & 4.40 & 3.62 & 3.66 & 11.80 [10.48, 13.10] \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{WiTQA position control (Flan-T5-base, 512 tokens, $n{=}5{,}000$). $\Delta F$ is the oracle-accuracy margin (pp) of the $F$-winner over the $E$-winner under prepend / append / per-query random placement; regret (pp, 95\% CI) is order-invariant because $E$ does not depend on oracle placement. All three inversions persist under every order.}
 \label{tab:pos-qa}
 \end{table}
@@ -665,7 +669,7 @@ Contriever--GTR-xl & 4.40 & 3.62 & 3.66 & 11.80 [10.48, 13.10] \\
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lcccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
 \toprule
 Retriever & $F$ last & first & random & $E$ (all) \\
 \midrule
@@ -674,7 +678,7 @@ Retriever & $F$ last & first & random & $E$ (all) \\
 \texttt{bge-base-en-v1.5} & 0.406 & 0.595 & 0.483 & 0.105 \\
 \texttt{bge-m3} & 0.399 & 0.469 & 0.427 & 0.407 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Generative position control (Qwen2.5-3B-Instruct, MASSIVE low-resource, $K{=}4$, $n{=}2{,}974$/locale). Oracle accuracy $F$ under last / first / per-query random gold placement; end-to-end $E$ is position-invariant. The $F$-winner (\texttt{e5-base-v2}) and $E$-winner (\texttt{multilingual-e5-base}) are unchanged across orders, so the 29.85 pp regret is identical.}
 \label{tab:pos-gen}
 \end{table}
@@ -758,7 +762,7 @@ sw-KE & 77.86 & 85.87 & 50.91 & 67.95 \\
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lcc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcc}
 \toprule
 Locale & unc: weak$-$strong (pp) & cov: weak$-$strong (pp) \\
 \midrule
@@ -767,7 +771,7 @@ jv-ID & 15.48 [14.03, 17.00] & 3.81 [2.41, 5.25] \\
 my-MM & 21.38 [20.09, 22.70] & 8.32 [5.21, 11.49] \\
 sw-KE & 17.04 [15.65, 18.46] & 8.01 [5.96, 10.06] \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Paired cluster-bootstrap contrasts (pp, 95\% CI) for the distractor-difficulty effect at fixed coverage. The uncovered effect is large and reliable on every locale; the covered effect is smaller but positive and reliable on all four. Contrasts are paired by (query, seed) and cluster-bootstrapped over parallel-utterance clusters; each paired point equals the corresponding cell-mean difference in Table~\ref{tab:swap2x2}.}
 \label{tab:swap2x2-ci}
 \end{table}
@@ -805,7 +809,7 @@ Table~\ref{tab:selector} compares five selection rules by deployment regret (pp,
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lccccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lccccc}
 \toprule
 Pool & $F$ & $C\cdot F$ & recall@$k$ & $E$ & $C\cdot F_{\mathrm{cov}}$ \\
 \midrule
@@ -814,7 +818,7 @@ MASSIVE $k{=}4$ & 41.09 & 0.00 & 0.18 & 0 & 0.00 \\
 MASSIVE $k{=}8$ & 29.93 & 0.19 & 0.41 & 0 & 0.00 \\
 MTOP $k{=}4$ & 41.44 & 0.00 & 0.00 & 0 & 0.00 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Selection regret (pp) by rule on the four-retriever test pool. $E$ is the oracle (zero regret by definition). $F$ misranks on every pool; recall@$k$ and $C\cdot F_{\mathrm{cov}}$ stay below 0.5 pp.}
 \label{tab:selector}
 \end{table}
@@ -827,7 +831,7 @@ An alternative explanation for the high uncovered gold-forced accuracy $F_{\math
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lccc}
 \toprule
 Retriever & $F_{\mathrm{unc}}$ outlier & $F_{\mathrm{unc}}$ classifier & explained \\
 \midrule
@@ -835,7 +839,7 @@ Retriever & $F_{\mathrm{unc}}$ outlier & $F_{\mathrm{unc}}$ classifier & explain
 \texttt{bge-m3} & 0.339 & 0.258 & 131\% \\
 \texttt{paraphrase-MiniLM} & 0.196 & 0.570 & 34.4\% \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Classifier-free outlier baseline vs.\ trained classifier on uncovered queries (MASSIVE macro, $k{=}4$, seed 42). The outlier rule reproduces less than half of the weak retriever's $F_{\mathrm{unc}}$, so the inversion is not mere outlier detection.}
 \label{tab:outlier}
 \end{table}
@@ -870,7 +874,7 @@ e5-base / LaBSE & 16.53 & 6.04 \\
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lccc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lccc}
 \toprule
 Injection rule & $F$-winner & $E$-winner & regret (pp) \\
 \midrule
@@ -879,7 +883,7 @@ replace lowest-score & e5-base & bge-m3 & 40.91 \\
 random position & e5-base & bge-m3 & 40.91 \\
 external-sampled negatives & bge-m3 & bge-m3 & 0.00 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Gold-injection rule robustness (MASSIVE anchor, $k{=}4$, five seeds). The inversion is robust to replace-lowest and random-position but disappears with external negatives, confirming it is driven by the retriever's natural hard negatives.}
 \label{tab:r3rules}
 \end{table}
