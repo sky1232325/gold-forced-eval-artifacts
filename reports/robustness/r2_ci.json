@@ -1,0 +1,30 @@
+{
+  "e5-base-v2__vs__bge-m3": {
+    "unc_mean": 19.1,
+    "unc_ci": [
+      18.39,
+      19.79
+    ]
+  },
+  "bge-base-en-v1.5__vs__multilingual-e5-base": {
+    "unc_mean": 11.58,
+    "unc_ci": [
+      10.95,
+      12.26
+    ]
+  },
+  "paraphrase-multilingual-MiniLM-L12-v2__vs__multilingual-e5-large": {
+    "unc_mean": 9.25,
+    "unc_ci": [
+      8.37,
+      10.18
+    ]
+  },
+  "e5-base-v2__vs__LaBSE": {
+    "unc_mean": 16.53,
+    "unc_ci": [
+      15.84,
+      17.22
+    ]
+  }
+}

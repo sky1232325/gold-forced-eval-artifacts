@@ -24,7 +24,7 @@
 \maketitle
 
 \begin{abstract}
-Gold-included (oracle) candidate sets are a standard diagnostic in retrieval-augmented evaluation, but using them to \emph{compare} retrievers is confounded: a retriever with poor coverage leaves weak distractors in the shortlist, inflating gold-forced accuracy $F$ while end-to-end accuracy $E$ collapses. Across two intent datasets, three discriminative architectures and a 3B generative LLM on 13 locales, the retriever preferred by $F$ loses 25.7--65.4 pp end-to-end at $k{=}4$ across cross-lingual conditions (21.2 pp with the weakest classifier) in this stress test, confirmed by a validation-frozen test-once protocol and held-out seeds; the same signature appears in open-domain QA (10--16 pp). The inversion survives alternative injection rules, four independent retriever pairs, and a candidate-dependent LLM reader, vanishing only under externally sampled negatives; subset-level inference and a released audit tool make the coverage-spread boundary actionable. A diagnostic control (standardizing distractors across retrievers) collapses the $F$ spread from 17.2 pp to 0, isolating distractor composition as the confound; the deployable remedy is $E=C\cdot F_{\mathrm{cov}}$, recovering $E$ exactly from a single gold-forced run, plus a reporting template. The effect is bounded by coverage asymmetry --- it replicates monolingually but attenuates ${\approx}15\times$ (2.8 pp) as coverage spread shrinks, and shrinks to a small distractor-composition residual (${\approx}1$--3 pp) among comparable-coverage retrievers. We recommend reporting coverage, covered-subset accuracy and end-to-end accuracy alongside any oracle score; distractor standardization is a diagnostic control, not a deployable comparison protocol.
+Gold-included (oracle) candidate sets are a standard diagnostic in retrieval-augmented evaluation, but using them to \emph{compare} retrievers is confounded: a retriever with poor coverage leaves weak distractors in the shortlist, inflating gold-forced accuracy $F$ while end-to-end accuracy $E$ collapses. Across two intent datasets, three discriminative architectures and a 3B generative LLM on 13 locales, the retriever preferred by $F$ loses 25.7--65.4 pp end-to-end at $k{=}4$ across cross-lingual conditions (21.2 pp with the weakest classifier) in this stress test, confirmed by a validation-frozen test-once protocol and held-out seeds; the same signature appears in open-domain QA (10--16 pp). The inversion survives alternative injection rules, four distinct retriever pairs, and a candidate-dependent LLM reader (full test set), vanishing only under externally sampled negatives; subset-level inference and a released audit tool make the coverage-spread boundary actionable. A diagnostic control (standardizing distractors across retrievers) collapses the $F$ spread from 17.2 pp to 0, isolating distractor composition as the confound; the deployable remedy is $E=C\cdot F_{\mathrm{cov}}$, recovering $E$ exactly from a single gold-forced run, plus a reporting template. The effect is bounded by coverage asymmetry --- it replicates monolingually but attenuates ${\approx}15\times$ (2.8 pp) as coverage spread shrinks, and shrinks to a small distractor-composition residual (${\approx}1$--3 pp) among comparable-coverage retrievers. We recommend reporting coverage, covered-subset accuracy and end-to-end accuracy alongside any oracle score; distractor standardization is a diagnostic control, not a deployable comparison protocol.
 \end{abstract}
 
 \section{Introduction}
@@ -646,21 +646,21 @@ GTR-xl & 11.80 & 11.80 [10.48, 13.10] & 11.04 [9.68, 12.30] \\
 \label{app:position}
 The generative gold-forced prompt appends the gold candidate last, and the WiTQA oracle prepends the gold passage. Neither placement is required by the identity, so we test whether the inversions are position artifacts rather than coverage effects.
 
-\paragraph{QA oracle placement.} We re-run the Flan-T5-base reader at 512 tokens (oracle truncation $<1.7\%$, so placement is not confounded with context length) with the oracle context \emph{appended} (natural$+$gold) and with per-query \emph{counterbalanced} prepend/append (seed 20261130), holding queries, seed, prompt and greedy decoding fixed. Table~\ref{tab:pos-qa} reports the three core inversions. The $F$ ranking keeps Contriever first under all three orders, and because end-to-end $E$ is order-invariant the deployment regrets are identical to the prepend protocol (15.72/9.92/11.80 pp, CIs unchanged). The Contriever--BGE $F$ margin narrows from 2.14 pp (prepend) to 1.2 pp (append) and 0.8 pp (random) but stays positive: the costly inversion is position-robust, not a prepend artifact.
+\paragraph{QA oracle placement.} We re-run the Flan-T5-base reader at 512 tokens (oracle truncation $<1.7\%$, so placement is not confounded with context length) with the oracle context \emph{appended} (natural$+$gold) and with per-query \emph{counterbalanced} prepend/append (seed 20261130), holding queries, seed, prompt and greedy decoding fixed. Table~\ref{tab:pos-qa} reports the three core inversions, all at 512 tokens with paired query-bootstrap CIs on $\Delta F$. Because end-to-end $E$ is order-invariant the deployment regrets are identical under all three orders and significant (15.72/9.92/11.80 pp, CIs unchanged). The Contriever--GTR $F$ margins are significant under every order; the Contriever--BGE $F$ margin is a near-tie (0.42 pp prepend, 95\% CI $[-0.42, 1.28]$; 1.20 append; 0.80 random), so its $F$-ranking alone is not individually robust, but the costly deployment inversion is. The effect is position-robust in deployment regret, not a prepend artifact.
 
 \begin{table}[htbp]
 \centering
 \small
 \resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
 \toprule
-Pair & $\Delta F$ prep. & app. & rand. & regret (all orders) \\
+Pair & $\Delta F$ prep. [CI] & $\Delta F$ app. [CI] & $\Delta F$ rand. [CI] & regret [CI] \\
 \midrule
-Contriever--BGE-large & 2.14 & 1.20 & 0.80 & 15.72 [14.38, 16.96] \\
-Contriever--GTR-large & 4.26 & 3.54 & 3.32 & 9.92 [8.62, 11.24] \\
-Contriever--GTR-xl & 4.40 & 3.62 & 3.66 & 11.80 [10.48, 13.10] \\
+Contriever--BGE-large & 0.42 [$-$0.42, 1.28] & 1.20 [0.36, 2.04] & 0.80 [$-$0.06, 1.66] & 15.72 [14.38, 16.96] \\
+Contriever--GTR-large & 3.18 [2.22, 4.10] & 3.54 [2.62, 4.46] & 3.32 [2.38, 4.26] & 9.92 [8.62, 11.24] \\
+Contriever--GTR-xl & 3.28 [2.36, 4.18] & 3.62 [2.72, 4.50] & 3.66 [2.74, 4.62] & 11.80 [10.48, 13.10] \\
 \bottomrule
 \end{tabular}}
-\caption{WiTQA position control (Flan-T5-base, 512 tokens, $n{=}5{,}000$). $\Delta F$ is the oracle-accuracy margin (pp) of the $F$-winner over the $E$-winner under prepend / append / per-query random placement; regret (pp, 95\% CI) is order-invariant because $E$ does not depend on oracle placement. All three inversions persist under every order.}
+\caption{WiTQA position control (Flan-T5-base, 512 tokens, $n{=}5{,}000$; all columns at 512). $\Delta F$ is the oracle-accuracy margin (pp, 95\% paired query-bootstrap CI) of the $F$-winner over the $E$-winner under prepend / append / per-query random placement; regret (pp, 95\% CI) is order-invariant because $E$ does not depend on oracle placement. The GTR margins are significant under every order; the BGE $F$ margin is a near-tie, but the deployment regret is robust.}
 \label{tab:pos-qa}
 \end{table}
 
@@ -804,7 +804,7 @@ selection regret & $E(\text{best})-E(\text{selected})$ \\
 \FloatBarrier
 \section{Selector comparison}
 \label{app:selector}
-Table~\ref{tab:selector} compares five selection rules by deployment regret (pp, macro over locales, mean over seeds 42--46) on the four-retriever test pool. $F$ is the only rule with large regret; recall@$k$ (coverage) and the corrected $C\cdot F_{\mathrm{cov}}$ are near-optimal, confirming that coverage alone is already a good selector and that the corrected product matches the end-to-end oracle. The eight-retriever validation pool (\S\ref{sec:boundary}) is harder: coverage alone agrees with the $E$-winner only 60\% at $k{=}4$ there. Estimator note: the $F$-regret values here (41.09 at MASSIVE $k{=}4$, 41.44 on MTOP) are the mean over seeds of the per-seed, locale-macro regret, whereas the 40.80 pp in \S\ref{sec:main} is the paired cluster-bootstrap point estimate on the anchor; the small difference is aggregation/estimator choice, not an inconsistency.
+Table~\ref{tab:selector} compares five selection rules by deployment regret (pp, macro over locales, mean over seeds 42--46) on the four-retriever test pool. $F$ is the only rule with large regret; recall@$k$ (coverage) and the corrected $C\cdot F_{\mathrm{cov}}$ are near-optimal, confirming that coverage alone is already a good selector and that the corrected product matches the end-to-end oracle. The eight-retriever validation pool (\S\ref{sec:boundary}) is harder: coverage alone agrees with the $E$-winner only 60\% at $k{=}4$ there. Estimator note: the $F$-regret values here (41.09 at MASSIVE $k{=}4$, 41.44 on MTOP) are the mean over seeds of the per-seed, locale-macro regret; the 40.91 pp anchor baseline in Appendix~\ref{app:robust} is the locale-macro of the seed-mean end-to-end difference (averaging order reversed); and the 40.80 pp in \S\ref{sec:main} is the paired cluster-bootstrap point estimate on the anchor. The small differences are aggregation/estimator choice, not an inconsistency.
 
 \begin{table}[htbp]
 \centering
@@ -850,22 +850,22 @@ For the weak retriever \texttt{e5-base-v2}, the outlier rule reproduces only 44.
 \section{Robustness: retriever pairs, injection rules, subsets, and a released audit tool}
 \label{app:robust}
 
-\paragraph{R2: the mechanism across independent weak/strong pairs.} The $2\times2$ swap of \S\ref{sec:mechanism} uses \texttt{e5-base-v2}/\texttt{bge-m3}; we repeat it for three further independent weak/strong pairs drawn from the eight-retriever cache (MASSIVE anchor, $k{=}4$, seeds 42--46). Table~\ref{tab:r2pairs} reports the weak-minus-strong distractor contrast at fixed uncovered and covered coverage. The uncovered contrast is positive for all four pairs (9.3--19.1 pp) and the covered contrast is positive for all four (2.3--7.3 pp): the weak-distractor mechanism is not specific to one retriever pair.
+\paragraph{R2: the mechanism across distinct weak/strong pairs.} The $2\times2$ swap of \S\ref{sec:mechanism} uses \texttt{e5-base-v2}/\texttt{bge-m3}; we repeat it for three further weak/strong pairs drawn from the eight-retriever cache (MASSIVE anchor, $k{=}4$, seeds 42--46; two of the four pairs share \texttt{e5-base-v2} as the weak member, so the pairs are distinct but not fully independent). Table~\ref{tab:r2pairs} reports the weak-minus-strong distractor contrast at fixed uncovered and covered coverage, with paired query-bootstrap CIs on the uncovered contrast. The uncovered contrast is positive and excludes zero for all four pairs (9.3--19.1 pp) and the covered contrast is positive for all four (2.3--7.3 pp): the weak-distractor mechanism is not specific to one retriever pair.
 
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{lcc}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcc}
 \toprule
-Weak / strong pair & uncovered $\Delta$ & covered $\Delta$ \\
+Weak / strong pair & uncovered $\Delta$ [CI] & covered $\Delta$ \\
 \midrule
-e5-base / bge-m3 & 19.09 & 7.25 \\
-bge-base-en / mE5-base & 11.58 & 6.20 \\
-MiniLM / mE5-large & 9.26 & 2.29 \\
-e5-base / LaBSE & 16.53 & 6.04 \\
+e5-base / bge-m3 & 19.10 [18.39, 19.79] & 7.25 \\
+bge-base-en / mE5-base & 11.58 [10.95, 12.26] & 6.20 \\
+MiniLM / mE5-large & 9.25 [8.37, 10.18] & 2.29 \\
+e5-base / LaBSE & 16.53 [15.84, 17.22] & 6.04 \\
 \bottomrule
-\end{tabular}
-\caption{Weak-minus-strong distractor contrast (pp, macro over four locales, five seeds) at fixed coverage, for four independent weak/strong retriever pairs. Positive = weak distractors easier. Direction is consistent across all pairs.}
+\end{tabular}}
+\caption{Weak-minus-strong distractor contrast (pp, macro over four locales, five seeds) at fixed coverage, for four distinct weak/strong retriever pairs (two share \texttt{e5-base-v2} as weak). Uncovered 95\% paired query-bootstrap CIs exclude zero for all pairs; positive = weak distractors easier.}
 \label{tab:r2pairs}
 \end{table}
 
@@ -888,7 +888,7 @@ external-sampled negatives & bge-m3 & bge-m3 & 0.00 \\
 \label{tab:r3rules}
 \end{table}
 
-\paragraph{R1: a candidate-dependent (listwise) reader.} The discriminative classifiers above are order- and set-invariant, so $E=C\cdot F_{\mathrm{cov}}$ holds by construction. To test whether the inversion is merely an artifact of that invariance, we score the anchor with a candidate-\emph{dependent} listwise reader (Qwen2.5-3B-Instruct, which reads the query and the full candidate list and emits one intent; 150-query subsample per locale, seed 42). The inversion survives: $F$ prefers \texttt{e5-base-v2} (0.432 vs.\ 0.325) while end-to-end $E2E=C\cdot A$ prefers \texttt{bge-m3} (0.450 vs.\ 0.132), a 31.8 pp regret. Reporting covered-only conditional accuracy instead of $E2E$ would misleadingly favor the weak retriever's small, easy covered subset --- exactly the coverage confound. The inversion is therefore not reducible to classifier set-invariance; it persists under a scorer that attends to the candidate set, and $E=C\cdot F_{\mathrm{cov}}$ still holds exactly on covered rows.
+\paragraph{R1: a candidate-dependent (listwise) reader.} The discriminative classifiers above are order- and set-invariant, so $E=C\cdot F_{\mathrm{cov}}$ holds by construction. To test whether the inversion is merely an artifact of that invariance, we score the anchor with a candidate-\emph{dependent} listwise reader (Qwen2.5-3B-Instruct, which reads the query and the full candidate list and emits one intent) on the \textbf{full test set} (2{,}974 queries per locale $\times$ 4 locales, $k{=}4$). The reader is zero-shot and deterministic, so classifier training seeds do not apply; the interval is a paired query-bootstrap over queries (macro over locales). The inversion survives: $F$ prefers \texttt{e5-base-v2} (0.434 vs.\ 0.321) while end-to-end $E2E=C\cdot A$ prefers \texttt{bge-m3} (0.427 vs.\ 0.119), a \textbf{30.8 pp} regret (95\% CI $[29.9, 31.8]$). Reporting covered-only conditional accuracy instead of $E2E$ would misleadingly favor the weak retriever's small, easy covered subset --- exactly the coverage confound. The inversion is therefore not reducible to classifier set-invariance; it persists under a scorer that attends to the candidate set, and $E=C\cdot F_{\mathrm{cov}}$ still holds exactly on covered rows.
 
 \paragraph{S: subset-level inference.} Treating each distinct retriever subset as the sampling unit (rather than each draw), the 35 MASSIVE subsets give a subset-mean regret of 11.87 pp (subset-bootstrap 95\% CI $[8.99,14.73]$); binned by subset-mean coverage spread, $\le0.1$ averages 1.06 pp (9 subsets), $[0.1,0.2)$ 3.26 pp (6), and $[0.3,0.5)$ 19.31 pp (20). MTOP has only 5 subsets (mean 38.98 pp, CI $[35.84,40.94]$), reported as descriptive. The ${\approx}0.1$ safe-spread boundary is thus a descriptive range within the measured pools.
 
