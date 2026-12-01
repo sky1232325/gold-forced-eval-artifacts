@@ -1,0 +1,254 @@
+{
+  "design": "2x2 swap, seeds 42-46 averaged; paired point = mean-of-differences over (seed,query) = difference-of-cell-means; cluster bootstrap over unique source_ids",
+  "primary_K": 4,
+  "per_locale": {
+    "am-ET": {
+      "cell_means_pct": {
+        "cov_weak": 80.98,
+        "cov_strong": 72.08,
+        "unc_weak": 78.98,
+        "unc_strong": 56.49,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_weak": 1225,
+        "cov_strong": 1225,
+        "unc_weak": 13475,
+        "unc_strong": 13475,
+        "unc_weak_natural": 13475
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "point": 0.08897959183673469,
+          "ci_low": 0.045714285714285714,
+          "ci_high": 0.13224489795918368,
+          "n_clusters": 245,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_strong": {
+          "point": 0.22486085343228202,
+          "ci_low": 0.21098330241187385,
+          "ci_high": 0.23851762523191092,
+          "n_clusters": 2695,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "point": 0.7897588126159555,
+          "ci_low": 0.7768460111317255,
+          "ci_high": 0.8023747680890538,
+          "n_clusters": 2695,
+          "draws": 10000
+        }
+      },
+      "verify": {
+        "cov_weak_minus_cov_strong": {
+          "paired_point_pp": 8.9,
+          "cell_mean_diff_pp": 8.9,
+          "match": true,
+          "n_common_keys": 1225,
+          "n_clusters": 245
+        },
+        "unc_weak_minus_unc_strong": {
+          "paired_point_pp": 22.49,
+          "cell_mean_diff_pp": 22.49,
+          "match": true,
+          "n_common_keys": 13475,
+          "n_clusters": 2695
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "paired_point_pp": 78.98,
+          "cell_mean_diff_pp": 78.98,
+          "match": true,
+          "n_common_keys": 13475,
+          "n_clusters": 2695
+        }
+      }
+    },
+    "my-MM": {
+      "cell_means_pct": {
+        "cov_weak": 85.41,
+        "cov_strong": 77.1,
+        "unc_weak": 87.9,
+        "unc_strong": 66.52,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_weak": 1515,
+        "cov_strong": 1515,
+        "unc_weak": 13150,
+        "unc_strong": 13150,
+        "unc_weak_natural": 13150
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "point": 0.08316831683168317,
+          "ci_low": 0.05214521452145215,
+          "ci_high": 0.11485148514851486,
+          "n_clusters": 303,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_strong": {
+          "point": 0.21384030418250952,
+          "ci_low": 0.20091254752851712,
+          "ci_high": 0.22699619771863117,
+          "n_clusters": 2630,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "point": 0.8790114068441065,
+          "ci_low": 0.8688973384030418,
+          "ci_high": 0.889277566539924,
+          "n_clusters": 2630,
+          "draws": 10000
+        }
+      },
+      "verify": {
+        "cov_weak_minus_cov_strong": {
+          "paired_point_pp": 8.32,
+          "cell_mean_diff_pp": 8.31,
+          "match": true,
+          "n_common_keys": 1515,
+          "n_clusters": 303
+        },
+        "unc_weak_minus_unc_strong": {
+          "paired_point_pp": 21.38,
+          "cell_mean_diff_pp": 21.38,
+          "match": true,
+          "n_common_keys": 13150,
+          "n_clusters": 2630
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "paired_point_pp": 87.9,
+          "cell_mean_diff_pp": 87.9,
+          "match": true,
+          "n_common_keys": 13150,
+          "n_clusters": 2630
+        }
+      }
+    },
+    "jv-ID": {
+      "cell_means_pct": {
+        "cov_weak": 80.24,
+        "cov_strong": 76.43,
+        "unc_weak": 66.62,
+        "unc_strong": 51.15,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_weak": 4150,
+        "cov_strong": 4150,
+        "unc_weak": 10345,
+        "unc_strong": 10345,
+        "unc_weak_natural": 10345
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "point": 0.038072289156626506,
+          "ci_low": 0.024096385542168676,
+          "ci_high": 0.05253012048192771,
+          "n_clusters": 830,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_strong": {
+          "point": 0.15476075398743355,
+          "ci_low": 0.14025857902368297,
+          "ci_high": 0.17003383276945383,
+          "n_clusters": 2069,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "point": 0.6662155630739488,
+          "ci_low": 0.6485258579023683,
+          "ci_high": 0.6835186080231996,
+          "n_clusters": 2069,
+          "draws": 10000
+        }
+      },
+      "verify": {
+        "cov_weak_minus_cov_strong": {
+          "paired_point_pp": 3.81,
+          "cell_mean_diff_pp": 3.81,
+          "match": true,
+          "n_common_keys": 4150,
+          "n_clusters": 830
+        },
+        "unc_weak_minus_unc_strong": {
+          "paired_point_pp": 15.48,
+          "cell_mean_diff_pp": 15.47,
+          "match": true,
+          "n_common_keys": 10345,
+          "n_clusters": 2069
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "paired_point_pp": 66.62,
+          "cell_mean_diff_pp": 66.62,
+          "match": true,
+          "n_common_keys": 10345,
+          "n_clusters": 2069
+        }
+      }
+    },
+    "sw-KE": {
+      "cell_means_pct": {
+        "cov_weak": 85.87,
+        "cov_strong": 77.86,
+        "unc_weak": 67.95,
+        "unc_strong": 50.91,
+        "unc_weak_natural": 0.0
+      },
+      "n_cells": {
+        "cov_weak": 3220,
+        "cov_strong": 3220,
+        "unc_weak": 11415,
+        "unc_strong": 11415,
+        "unc_weak_natural": 11415
+      },
+      "paired_ci": {
+        "cov_weak_minus_cov_strong": {
+          "point": 0.08012422360248447,
+          "ci_low": 0.05962732919254658,
+          "ci_high": 0.10062111801242236,
+          "n_clusters": 644,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_strong": {
+          "point": 0.1703898379325449,
+          "ci_low": 0.1565484012264564,
+          "ci_high": 0.18458169075777486,
+          "n_clusters": 2283,
+          "draws": 10000
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "point": 0.6794568550153307,
+          "ci_low": 0.6628098992553657,
+          "ci_high": 0.6961016206745511,
+          "n_clusters": 2283,
+          "draws": 10000
+        }
+      },
+      "verify": {
+        "cov_weak_minus_cov_strong": {
+          "paired_point_pp": 8.01,
+          "cell_mean_diff_pp": 8.01,
+          "match": true,
+          "n_common_keys": 3220,
+          "n_clusters": 644
+        },
+        "unc_weak_minus_unc_strong": {
+          "paired_point_pp": 17.04,
+          "cell_mean_diff_pp": 17.04,
+          "match": true,
+          "n_common_keys": 11415,
+          "n_clusters": 2283
+        },
+        "unc_weak_minus_unc_weak_natural": {
+          "paired_point_pp": 67.95,
+          "cell_mean_diff_pp": 67.95,
+          "match": true,
+          "n_common_keys": 11415,
+          "n_clusters": 2283
+        }
+      }
+    }
+  }
+}

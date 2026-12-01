@@ -1,0 +1,87 @@
+{
+  "K": 4,
+  "rule": "pick candidate with lowest mean cosine to other candidates (semantic outlier)",
+  "retrievers": {
+    "e5-base-v2": {
+      "per_locale": {
+        "am-ET": {
+          "n_uncovered": 2695,
+          "F_unc_outlier": 0.2556586270871985,
+          "F_unc_classifier": 0.8040816326530612
+        },
+        "jv-ID": {
+          "n_uncovered": 2069,
+          "F_unc_outlier": 0.3837602706621556,
+          "F_unc_classifier": 0.6839052682455292
+        },
+        "my-MM": {
+          "n_uncovered": 2630,
+          "F_unc_outlier": 0.28973384030418253,
+          "F_unc_classifier": 0.8836501901140684
+        },
+        "sw-KE": {
+          "n_uncovered": 2283,
+          "F_unc_outlier": 0.4410862899693386,
+          "F_unc_classifier": 0.6846254927726675
+        }
+      },
+      "F_unc_outlier_macro": 0.34255975700571883,
+      "F_unc_classifier_macro": 0.7640656459463316,
+      "fraction_explained": 0.4483381222845614
+    },
+    "bge-m3": {
+      "per_locale": {
+        "am-ET": {
+          "n_uncovered": 425,
+          "F_unc_outlier": 0.3270588235294118,
+          "F_unc_classifier": 0.25882352941176473
+        },
+        "jv-ID": {
+          "n_uncovered": 539,
+          "F_unc_outlier": 0.33766233766233766,
+          "F_unc_classifier": 0.26159554730983303
+        },
+        "my-MM": {
+          "n_uncovered": 337,
+          "F_unc_outlier": 0.3026706231454006,
+          "F_unc_classifier": 0.26112759643916916
+        },
+        "sw-KE": {
+          "n_uncovered": 449,
+          "F_unc_outlier": 0.38752783964365256,
+          "F_unc_classifier": 0.24944320712694878
+        }
+      },
+      "F_unc_outlier_macro": 0.33872990599520064,
+      "F_unc_classifier_macro": 0.2577474700719289,
+      "fraction_explained": 1.314192942032262
+    },
+    "paraphrase-multilingual-MiniLM-L12-v2": {
+      "per_locale": {
+        "am-ET": {
+          "n_uncovered": 1980,
+          "F_unc_outlier": 0.1202020202020202,
+          "F_unc_classifier": 0.6671717171717172
+        },
+        "jv-ID": {
+          "n_uncovered": 1428,
+          "F_unc_outlier": 0.20168067226890757,
+          "F_unc_classifier": 0.5406162464985994
+        },
+        "my-MM": {
+          "n_uncovered": 572,
+          "F_unc_outlier": 0.2517482517482518,
+          "F_unc_classifier": 0.4527972027972028
+        },
+        "sw-KE": {
+          "n_uncovered": 2082,
+          "F_unc_outlier": 0.21085494716618636,
+          "F_unc_classifier": 0.6205571565802114
+        }
+      },
+      "F_unc_outlier_macro": 0.1961214728463415,
+      "F_unc_classifier_macro": 0.5702855807619327,
+      "fraction_explained": 0.34390045875666797
+    }
+  }
+}

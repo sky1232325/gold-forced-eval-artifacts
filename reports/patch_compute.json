@@ -1,0 +1,46 @@
+{
+  "identity_test_set": {
+    "MASSIVE": {
+      "n_test_cells": 240,
+      "max_residual_E_minus_C_Fcov": 1.1102230246251565e-16
+    },
+    "MTOP": {
+      "n_test_cells": 100,
+      "max_residual_E_minus_C_Fcov": 1.1102230246251565e-16
+    }
+  },
+  "selector_regret_pp": {
+    "MASSIVE": {
+      "k2": {
+        "F": 48.98,
+        "C*F": 0.0,
+        "recall@k": 0.0,
+        "E": 0.0,
+        "C*F_cov": 0.0
+      },
+      "k4": {
+        "F": 41.09,
+        "C*F": 0.0,
+        "recall@k": 0.18,
+        "E": 0.0,
+        "C*F_cov": 0.0
+      },
+      "k8": {
+        "F": 29.93,
+        "C*F": 0.19,
+        "recall@k": 0.41,
+        "E": 0.0,
+        "C*F_cov": 0.0
+      }
+    },
+    "MTOP": {
+      "k4": {
+        "F": 41.44,
+        "C*F": 0.0,
+        "recall@k": 0.0,
+        "E": 0.0,
+        "C*F_cov": 0.0
+      }
+    }
+  }
+}
