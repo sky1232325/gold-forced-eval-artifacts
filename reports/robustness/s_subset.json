@@ -1,0 +1,524 @@
+{
+  "MASSIVE": {
+    "n_subsets": 35,
+    "subset_regret_mean_pp": 11.87,
+    "subset_regret_ci95": [
+      8.99,
+      14.73
+    ],
+    "subset_regret_max_pp": 20.58,
+    "bins_by_subset_spread": [
+      {
+        "bin": [
+          0,
+          0.1
+        ],
+        "n_subsets": 9,
+        "mean_regret_pp": 1.06
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "n_subsets": 6,
+        "mean_regret_pp": 3.26
+      },
+      {
+        "bin": [
+          0.3,
+          0.5
+        ],
+        "n_subsets": 20,
+        "mean_regret_pp": 19.31
+      }
+    ],
+    "subsets": [
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "multilingual-e5-large"
+        ],
+        "n": 3,
+        "mean_regret_pp": 2.0494283792871557,
+        "mean_spread": 0.07136852723604573,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "bge-m3"
+        ],
+        "n": 3,
+        "mean_regret_pp": 1.0137861466039013,
+        "mean_spread": 0.06783792871553465,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "LaBSE"
+        ],
+        "n": 3,
+        "mean_regret_pp": 3.243106926698051,
+        "mean_spread": 0.117182246133154,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 17.605917955615332,
+        "mean_spread": 0.3345662407531943,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-large",
+          "bge-m3"
+        ],
+        "n": 3,
+        "mean_regret_pp": 2.094821788836584,
+        "mean_spread": 0.07977471418964358,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-large",
+          "LaBSE"
+        ],
+        "n": 3,
+        "mean_regret_pp": 3.2380632145258907,
+        "mean_spread": 0.117182246133154,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-large",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 18.890383322125086,
+        "mean_spread": 0.36600537995965027,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "bge-m3",
+          "LaBSE"
+        ],
+        "n": 3,
+        "mean_regret_pp": 3.453261600537997,
+        "mean_spread": 0.117182246133154,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 17.614324142568933,
+        "mean_spread": 0.36247478143913914,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 20.403496973772697,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "bge-m3"
+        ],
+        "n": 3,
+        "mean_regret_pp": -0.052118359112306445,
+        "mean_spread": 0.03984532616005376,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "LaBSE"
+        ],
+        "n": 3,
+        "mean_regret_pp": 0.5716207128446538,
+        "mean_spread": 0.07725285810356419,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 18.771015467383997,
+        "mean_spread": 0.36600537995965027,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "bge-m3",
+          "LaBSE"
+        ],
+        "n": 3,
+        "mean_regret_pp": 0.6775386684599866,
+        "mean_spread": 0.07725285810356419,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 17.81607262945528,
+        "mean_spread": 0.36247478143913914,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 20.242098184263618,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-large",
+          "bge-m3",
+          "LaBSE"
+        ],
+        "n": 3,
+        "mean_regret_pp": 0.6052454606590452,
+        "mean_spread": 0.057750504371217204,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-large",
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 18.816408876933423,
+        "mean_spread": 0.37441156691324806,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-large",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 20.15635507733692,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "bge-m3",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 3,
+        "mean_regret_pp": 20.581708137188972,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "bge-m3"
+        ],
+        "n": 4,
+        "mean_regret_pp": 2.007397444519166,
+        "mean_spread": 0.07977471418964358,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "LaBSE"
+        ],
+        "n": 4,
+        "mean_regret_pp": 3.1355077336919974,
+        "mean_spread": 0.117182246133154,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 18.802958977807666,
+        "mean_spread": 0.36600537995965027,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "bge-m3",
+          "LaBSE"
+        ],
+        "n": 4,
+        "mean_regret_pp": 3.243106926698051,
+        "mean_spread": 0.117182246133154,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 17.767316745124415,
+        "mean_spread": 0.36247478143913914,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-base",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 20.193342299932752,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-large",
+          "bge-m3",
+          "LaBSE"
+        ],
+        "n": 4,
+        "mean_regret_pp": 3.2380632145258907,
+        "mean_spread": 0.117182246133154,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-large",
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 18.848352387357096,
+        "mean_spread": 0.37441156691324806,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "multilingual-e5-large",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 20.188298587760592,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-small",
+          "bge-m3",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 20.403496973772697,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "bge-m3",
+          "LaBSE"
+        ],
+        "n": 4,
+        "mean_regret_pp": 0.5716207128446538,
+        "mean_spread": 0.07725285810356419,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "bge-m3",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 18.728984532616003,
+        "mean_spread": 0.37441156691324806,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "multilingual-e5-large",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 20.053799596503026,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-base",
+          "bge-m3",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 20.242098184263618,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      },
+      {
+        "subset": [
+          "multilingual-e5-large",
+          "bge-m3",
+          "LaBSE",
+          "paraphrase-multilingual-MiniLM-L12-v2"
+        ],
+        "n": 4,
+        "mean_regret_pp": 20.15635507733692,
+        "mean_spread": 0.41181909885675855,
+        "n_cells": 20
+      }
+    ]
+  },
+  "MTOP": {
+    "n_subsets": 5,
+    "subset_regret_mean_pp": 38.98,
+    "subset_regret_ci95": [
+      35.84,
+      40.94
+    ],
+    "subset_regret_max_pp": 41.38,
+    "bins_by_subset_spread": [
+      {
+        "bin": [
+          0.3,
+          0.5
+        ],
+        "n_subsets": 2,
+        "mean_regret_pp": 36.12
+      },
+      {
+        "bin": [
+          0.5,
+          1.0
+        ],
+        "n_subsets": 3,
+        "mean_regret_pp": 40.89
+      }
+    ],
+    "subsets": [
+      {
+        "subset": [
+          "bge-base-en-v1.5",
+          "e5-base-v2",
+          "multilingual-e5-base"
+        ],
+        "n": 3,
+        "mean_regret_pp": 39.5826598255229,
+        "mean_spread": 0.4831745632984938,
+        "n_cells": 25
+      },
+      {
+        "subset": [
+          "bge-base-en-v1.5",
+          "e5-base-v2",
+          "bge-m3"
+        ],
+        "n": 3,
+        "mean_regret_pp": 40.6721774372858,
+        "mean_spread": 0.5043342676787816,
+        "n_cells": 25
+      },
+      {
+        "subset": [
+          "bge-base-en-v1.5",
+          "multilingual-e5-base",
+          "bge-m3"
+        ],
+        "n": 3,
+        "mean_regret_pp": 41.37926909441442,
+        "mean_spread": 0.5043342676787816,
+        "n_cells": 25
+      },
+      {
+        "subset": [
+          "e5-base-v2",
+          "multilingual-e5-base",
+          "bge-m3"
+        ],
+        "n": 3,
+        "mean_regret_pp": 32.659707387400346,
+        "mean_spread": 0.41004851413365806,
+        "n_cells": 25
+      },
+      {
+        "subset": [
+          "bge-base-en-v1.5",
+          "e5-base-v2",
+          "multilingual-e5-base",
+          "bge-m3"
+        ],
+        "n": 4,
+        "mean_regret_pp": 40.60906672409372,
+        "mean_spread": 0.5043342676787816,
+        "n_cells": 25
+      }
+    ]
+  }
+}

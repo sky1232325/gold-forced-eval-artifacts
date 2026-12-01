@@ -1,0 +1,146 @@
+{
+  "e5-base-v2__vs__bge-m3": {
+    "per_locale": {
+      "am-ET": {
+        "cov_s": 72.08,
+        "cov_w": 80.98,
+        "unc_s": 56.49,
+        "unc_w": 78.98
+      },
+      "my-MM": {
+        "cov_s": 77.1,
+        "cov_w": 85.41,
+        "unc_s": 66.52,
+        "unc_w": 87.9
+      },
+      "jv-ID": {
+        "cov_s": 76.43,
+        "cov_w": 80.24,
+        "unc_s": 51.15,
+        "unc_w": 66.62
+      },
+      "sw-KE": {
+        "cov_s": 77.86,
+        "cov_w": 85.87,
+        "unc_s": 50.91,
+        "unc_w": 67.95
+      }
+    },
+    "macro": {
+      "cov_s": 75.87,
+      "cov_w": 83.12,
+      "unc_s": 56.27,
+      "unc_w": 75.36
+    },
+    "unc_weak_minus_strong": 19.09,
+    "cov_weak_minus_strong": 7.25
+  },
+  "bge-base-en-v1.5__vs__multilingual-e5-base": {
+    "per_locale": {
+      "am-ET": {
+        "cov_s": 80.32,
+        "cov_w": 88.91,
+        "unc_s": 57.51,
+        "unc_w": 67.28
+      },
+      "my-MM": {
+        "cov_s": 79.42,
+        "cov_w": 87.55,
+        "unc_s": 68.3,
+        "unc_w": 85.54
+      },
+      "jv-ID": {
+        "cov_s": 77.62,
+        "cov_w": 80.24,
+        "unc_s": 52.85,
+        "unc_w": 63.17
+      },
+      "sw-KE": {
+        "cov_s": 75.82,
+        "cov_w": 81.28,
+        "unc_s": 54.83,
+        "unc_w": 63.83
+      }
+    },
+    "macro": {
+      "cov_s": 78.3,
+      "cov_w": 84.5,
+      "unc_s": 58.37,
+      "unc_w": 69.95
+    },
+    "unc_weak_minus_strong": 11.58,
+    "cov_weak_minus_strong": 6.2
+  },
+  "paraphrase-multilingual-MiniLM-L12-v2__vs__multilingual-e5-large": {
+    "per_locale": {
+      "am-ET": {
+        "cov_s": 81.13,
+        "cov_w": 84.79,
+        "unc_s": 50.97,
+        "unc_w": 66.9
+      },
+      "my-MM": {
+        "cov_s": 76.97,
+        "cov_w": 77.81,
+        "unc_s": 45.66,
+        "unc_w": 48.25
+      },
+      "jv-ID": {
+        "cov_s": 75.79,
+        "cov_w": 76.49,
+        "unc_s": 44.97,
+        "unc_w": 51.79
+      },
+      "sw-KE": {
+        "cov_s": 78.28,
+        "cov_w": 82.22,
+        "unc_s": 50.56,
+        "unc_w": 62.24
+      }
+    },
+    "macro": {
+      "cov_s": 78.04,
+      "cov_w": 80.33,
+      "unc_s": 48.04,
+      "unc_w": 57.3
+    },
+    "unc_weak_minus_strong": 9.26,
+    "cov_weak_minus_strong": 2.29
+  },
+  "e5-base-v2__vs__LaBSE": {
+    "per_locale": {
+      "am-ET": {
+        "cov_s": 72.91,
+        "cov_w": 78.98,
+        "unc_s": 58.28,
+        "unc_w": 78.98
+      },
+      "my-MM": {
+        "cov_s": 78.08,
+        "cov_w": 86.35,
+        "unc_s": 69.04,
+        "unc_w": 87.9
+      },
+      "jv-ID": {
+        "cov_s": 77.38,
+        "cov_w": 79.85,
+        "unc_s": 53.32,
+        "unc_w": 66.62
+      },
+      "sw-KE": {
+        "cov_s": 78.59,
+        "cov_w": 85.96,
+        "unc_s": 54.69,
+        "unc_w": 67.95
+      }
+    },
+    "macro": {
+      "cov_s": 76.74,
+      "cov_w": 82.78,
+      "unc_s": 58.83,
+      "unc_w": 75.36
+    },
+    "unc_weak_minus_strong": 16.53,
+    "cov_weak_minus_strong": 6.04
+  }
+}

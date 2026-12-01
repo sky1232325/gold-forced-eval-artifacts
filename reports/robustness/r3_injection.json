@@ -1,0 +1,98 @@
+{
+  "baseline": {
+    "per_retriever": {
+      "e5-base-v2": {
+        "F": 0.77,
+        "E": 0.1505
+      },
+      "bge-m3": {
+        "F": 0.5981,
+        "E": 0.5596
+      },
+      "bge-base-en-v1.5": {
+        "F": 0.7228,
+        "E": 0.1467
+      },
+      "multilingual-e5-base": {
+        "F": 0.6172,
+        "E": 0.5584
+      }
+    },
+    "F_winner": "e5-base-v2",
+    "E_winner": "bge-m3",
+    "inversion": true,
+    "regret_pp": 40.91
+  },
+  "replace_lowest": {
+    "per_retriever": {
+      "e5-base-v2": {
+        "F": 0.7481,
+        "E": 0.1505
+      },
+      "bge-m3": {
+        "F": 0.5943,
+        "E": 0.5596
+      },
+      "bge-base-en-v1.5": {
+        "F": 0.7053,
+        "E": 0.1467
+      },
+      "multilingual-e5-base": {
+        "F": 0.6112,
+        "E": 0.5584
+      }
+    },
+    "F_winner": "e5-base-v2",
+    "E_winner": "bge-m3",
+    "inversion": true,
+    "regret_pp": 40.91
+  },
+  "random_pos": {
+    "per_retriever": {
+      "e5-base-v2": {
+        "F": 0.77,
+        "E": 0.1505
+      },
+      "bge-m3": {
+        "F": 0.5981,
+        "E": 0.5596
+      },
+      "bge-base-en-v1.5": {
+        "F": 0.7228,
+        "E": 0.1467
+      },
+      "multilingual-e5-base": {
+        "F": 0.6172,
+        "E": 0.5584
+      }
+    },
+    "F_winner": "e5-base-v2",
+    "E_winner": "bge-m3",
+    "inversion": true,
+    "regret_pp": 40.91
+  },
+  "external_neg": {
+    "per_retriever": {
+      "e5-base-v2": {
+        "F": 0.8273,
+        "E": 0.1505
+      },
+      "bge-m3": {
+        "F": 0.841,
+        "E": 0.5596
+      },
+      "bge-base-en-v1.5": {
+        "F": 0.8323,
+        "E": 0.1467
+      },
+      "multilingual-e5-base": {
+        "F": 0.8397,
+        "E": 0.5584
+      }
+    },
+    "F_winner": "bge-m3",
+    "E_winner": "bge-m3",
+    "inversion": false,
+    "regret_pp": 0.0
+  }
+}

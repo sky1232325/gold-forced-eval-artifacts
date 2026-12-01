@@ -1,0 +1,85 @@
+{
+  "WiTQA (Table 14, gold-included)": {
+    "coverage_spread": 0.234,
+    "comparison_safe": false,
+    "verdict": "NOT safe: report E2E / natural conditional accuracy",
+    "rows": [
+      {
+        "retriever": "BM25",
+        "C": 0.648,
+        "F": 0.662,
+        "F_cov": null,
+        "C_times_F_cov": 0.429,
+        "E": 0.373
+      },
+      {
+        "retriever": "mE5-base",
+        "C": 0.872,
+        "F": 0.593,
+        "F_cov": null,
+        "C_times_F_cov": 0.5171,
+        "E": 0.487
+      },
+      {
+        "retriever": "Contriever-BGE",
+        "C": 0.882,
+        "F": 0.61,
+        "F_cov": null,
+        "C_times_F_cov": 0.538,
+        "E": 0.514
+      },
+      {
+        "retriever": "LaBSE",
+        "C": 0.785,
+        "F": 0.596,
+        "F_cov": null,
+        "C_times_F_cov": 0.4679,
+        "E": 0.438
+      }
+    ]
+  },
+  "MASSIVE (Table 1, gold-forced)": {
+    "coverage_spread": 0.671,
+    "comparison_safe": false,
+    "verdict": "NOT safe: report E2E / natural conditional accuracy",
+    "rows": [
+      {
+        "retriever": "bge-base-en",
+        "C": 0.181,
+        "F": 0.97,
+        "F_cov": null,
+        "C_times_F_cov": 0.1756,
+        "E": 0.146
+      },
+      {
+        "retriever": "e5-base",
+        "C": 0.189,
+        "F": 0.979,
+        "F_cov": null,
+        "C_times_F_cov": 0.185,
+        "E": 0.151
+      },
+      {
+        "retriever": "mE5-base",
+        "C": 0.832,
+        "F": 0.631,
+        "F_cov": null,
+        "C_times_F_cov": 0.525,
+        "E": 0.502
+      },
+      {
+        "retriever": "bge-m3",
+        "C": 0.852,
+        "F": 0.628,
+        "F_cov": null,
+        "C_times_F_cov": 0.5351,
+        "E": 0.508
+      }
+    ]
+  },
+  "audit_coverage_reporting": {
+    "n_c_papers": 15,
+    "n_reporting_per_retriever_coverage_at_k": 0,
+    "note": "None of the 15 gold-included (c) papers tabulates per-retriever coverage@k, so a reader cannot certify F-only comparison safety from the published table; the tool flags such tables 'coverage not reported'."
+  }
+}

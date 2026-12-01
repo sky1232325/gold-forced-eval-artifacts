@@ -1,0 +1,38 @@
+{
+  "model": "Qwen2.5-3B-Instruct (listwise reader)",
+  "n_per_cell": 150,
+  "per_retriever": {
+    "e5-base-v2": {
+      "F": 0.43166666666666664,
+      "E": 0.6929824561403509,
+      "nF": 600,
+      "nE": 114
+    },
+    "bge-m3": {
+      "F": 0.325,
+      "E": 0.5192307692307693,
+      "nF": 600,
+      "nE": 520
+    }
+  },
+  "F_winner": "e5-base-v2",
+  "E_winner": "e5-base-v2",
+  "inversion": true,
+  "regret_pp": 31.83,
+  "per_retriever_deployment": {
+    "e5-base-v2": {
+      "C": 0.19,
+      "A_covered": 0.693,
+      "F": 0.4317,
+      "E2E": 0.1317
+    },
+    "bge-m3": {
+      "C": 0.8667,
+      "A_covered": 0.5192,
+      "F": 0.325,
+      "E2E": 0.45
+    }
+  },
+  "E2E_winner": "bge-m3",
+  "note": "E2E=C*A (miss counted wrong); conditional covered-only A is biased toward the weak retriever easy covered subset"
+}
