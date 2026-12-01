@@ -1,13 +1,8 @@
-"""M7 generative-classifier sweep: identical protocol to the Qwen2.5-1.5B-Instruct baseline
-(llm_classifier.py), only the classifier model changes. Same 4 retrievers x English index x
-MASSIVE low-resource test (sw-KE/am-ET/my-MM/jv-ID), K=4, same prompt / 256-token truncation /
-greedy decoding / candidate-name matching. Tests whether the gold-forced inversion persists
-with a generative LLM of sufficient discrimination (the mid-capability gap left open by the
-weak 1.5B baseline).
-
-Usage:
-    python scripts/llm_classifier_sweep.py --model /path/to/Qwen2.5-3B-Instruct --tag qwen25-3b --batch 16
-Output: outputs/llm_outputs/llm_report_<tag>.json  (relative to repo root)
+"""M7 generative sweep: identical protocol to llm_classifier.py (Qwen2.5-1.5B baseline),
+only the classifier model changes. Same 4 retrievers x en-index x MASSIVE low-resource
+test (sw/am/my/jv), K=4, same prompt / truncation / greedy decoding / name matching.
+Usage: python llm_classifier_sweep.py --model E:\models\Qwen2.5-3B-Instruct --tag qwen25-3b --batch 16
+Output: E:/llm_outputs/llm_report_<tag>.json
 """
 from __future__ import annotations
 
@@ -74,10 +69,13 @@ def match_intent(text, cand_names, name2idx):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True, help="local path or HF id of a causal LM")
-    ap.add_argument("--tag", required=True, help="short classifier tag used in the output filename")
+    ap.add_argument("--model", required=True)
+    ap.add_argument("--tag", required=True)
     ap.add_argument("--batch", type=int, default=16)
+    ap.add_argument("--gold-position", choices=["last", "first", "random"], default="last",
+                    help="position of the gold candidate in the forced prompt (last=original protocol)")
     args = ap.parse_args()
+    pos_rng = np.random.default_rng(20261130)
     OUT.mkdir(parents=True, exist_ok=True)
     cfg = yaml.safe_load(open(ROOT / "config" / "protocol_v1.2.yaml", encoding="utf-8"))
     locales = cfg["dataset"]["target_locales"]
@@ -122,7 +120,13 @@ def main():
                 cov = g in cand
                 nat_names = [intent_names[c] for c in cand]
                 non_gold = [c for c in cand if c != g][:K - 1]
-                forced_cand = non_gold + [g]
+                if args.gold_position == "last":
+                    forced_cand = non_gold + [g]
+                elif args.gold_position == "first":
+                    forced_cand = [g] + non_gold
+                else:
+                    forced_cand = non_gold + [g]
+                    pos_rng.shuffle(forced_cand)
                 forced_names = [intent_names[c] for c in forced_cand]
                 nat_prompts.append(build_prompt(tok, row.utt, nat_names))
                 forced_prompts.append(build_prompt(tok, row.utt, forced_names))
@@ -150,6 +154,7 @@ def main():
     wf = max(macro, key=lambda n: macro[n]["F"])
     we = max(macro, key=lambda n: macro[n]["E2E"])
     report = {"classifier": args.tag, "model_path": args.model, "K": K,
+              "gold_position": args.gold_position,
               "macro": macro, "per_locale": per_locale, "F_winner": wf, "E2E_winner": we,
               "divergence": wf != we,
               "advantage_pp": (macro[we]["E2E"] - macro[wf]["E2E"]) * 100.0,
