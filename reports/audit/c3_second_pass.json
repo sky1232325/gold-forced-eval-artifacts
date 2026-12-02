@@ -1,0 +1,102 @@
+{
+ "pass": "second, evidence-only (verbatim quotes + candidate construction; first-pass labels hidden)",
+ "annotator": "same as first pass (test-retest, NOT independent IAA)",
+ "rows": [
+  {
+   "row": 1,
+   "second_pass": "L1",
+   "first_pass": "L1",
+   "agree": true
+  },
+  {
+   "row": 2,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 16,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 21,
+   "second_pass": "L1",
+   "first_pass": "L1",
+   "agree": true
+  },
+  {
+   "row": 24,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 25,
+   "second_pass": "L1",
+   "first_pass": "L1",
+   "agree": true
+  },
+  {
+   "row": 26,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 27,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 29,
+   "second_pass": "L1",
+   "first_pass": "L1",
+   "agree": true
+  },
+  {
+   "row": 30,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 31,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 32,
+   "second_pass": "L1",
+   "first_pass": "L1",
+   "agree": true
+  },
+  {
+   "row": 33,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 34,
+   "second_pass": "L2",
+   "first_pass": "L2",
+   "agree": true
+  },
+  {
+   "row": 35,
+   "second_pass": "L1",
+   "first_pass": "L1",
+   "agree": true
+  }
+ ],
+ "agreement": "15/15",
+ "counts": {
+  "L2": 9,
+  "L1": 6,
+  "L3": 0
+ }
+}
